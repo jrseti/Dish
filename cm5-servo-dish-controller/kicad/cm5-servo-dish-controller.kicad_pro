@@ -857,12 +857,20 @@
         "pattern": "/power-input/V_IN_P"
       },
       {
+        "netclass": "V_IN",
+        "pattern": "/power-input/V_IN_SW"
+      },
+      {
         "netclass": "PWR_3A",
         "pattern": "/5V"
       },
       {
         "netclass": "VBUS",
         "pattern": "/CM5/usb/VBUS"
+      },
+      {
+        "netclass": "VBUS",
+        "pattern": "/CM5/usb/USB_5V2"
       },
       {
         "netclass": "PWR_1A",
@@ -1022,7 +1030,7 @@
         "uuid": "c1285fbe-5f56-49a8-9041-410713cbe619"
       }
     ],
-    "used_designators": "TP41-43,PS1",
+    "used_designators": "PS1,TP41-43,TP48",
     "variants": []
   },
   "sheets": [
@@ -1069,6 +1077,10 @@
     [
       "588e6858-0fe3-41af-96b0-2f025e1a9578",
       "I2C"
+    ],
+    [
+      "00436c56-b892-40a5-b1ff-eeab7b8d2108",
+      "usb_vbus"
     ]
   ],
   "text_variables": {},

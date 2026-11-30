@@ -5334,6 +5334,17 @@
 		)
 		(uuid "be33db06-3c3c-4019-bc0e-55bda4f30698")
 	)
+	(text "Target impedance EP0, EP1, EP2, EP3: 100 Ω ±10% differential."
+		(exclude_from_sim no)
+		(at 168.148 159.004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0cd3ea7c-e78e-4897-b16a-423d0ff11cba")
+	)
 	(text "Ethernet ESD"
 		(exclude_from_sim no)
 		(at 167.386 39.878 0)
@@ -5345,7 +5356,7 @@
 		)
 		(uuid "1ec0c020-9baa-4e45-95d9-e6e11a994516")
 	)
-	(text "Use JLC's impedance calculator for the stackup to get \nwidth and gap for 100 Ω (Ethernet) and 90 Ω (USB) differential \non the outer layers. Put those values into ETH_100_OHM and USB_90_OHM.\nOrder with impedance control enabled, so JLC adjusts to the target."
+	(text "Impedance classes, attached by the net-class flags on the CM5 sheet:\nETH_100_OHM, EP0-EP3, 100 Ω differential: 0.11 mm width, 0.13 mm gap.\nUSB_90_OHM, the 14 USB2 / USB3 nets, 90 Ω differential: 0.15 mm width, 0.15 mm gap.\nOrder with impedance control enabled, so JLC adjusts to the target."
 		(exclude_from_sim no)
 		(at 168.148 149.352 0)
 		(effects
@@ -5377,9 +5388,9 @@
 		)
 		(uuid "695a0353-7b33-4a33-ab36-250d1d02e917")
 	)
-	(text "Clamps all four pairs on the CM5 side of the magnetics. \nPlace both at RJ1.\n\nSame clamps as the CM4 design (TPD4EUSB30 on all pairs).\nTPD4EUSB30 IO abs max is 0 to 6 V (TI p.4), so EP lines must stay\n>= 0 V. MDI DC level is set inside the CM5's on-module PHY\n(not published; CT is AC-grounded only).\nFirst boards: scope each EP line to GND at the clamps\nat 1000/100/10 (ethtool -s eth0 speed N duplex full\nautoneg off). Minimum must be >= 0 V (no undershoot below GND)."
+	(text "Clamps all four pairs on the CM5 side of the magnetics.\nPlace both at RJ1.\nRaspberry Pi's CM5 reference wiring (CM5 datasheet 2.2.1,\nFigure 2; also on the CM4 IO board, same BCM54210PE PHY):\nTPD4EUSB30 on all pairs, centre taps to GND by 100 nF only.\nIO abs max is 0 to 6 V (TI SLVSAC2F p.3), so EP lines must\nstay >= 0 V. The PHY sets the MDI DC level; not published.\nFirst boards: scope each EP line to GND at the clamps\nat 1000/100/10 (ethtool -s eth0 speed N duplex full\nautoneg off). Minimum must be >= 0 V (no undershoot)."
 		(exclude_from_sim no)
-		(at 177.038 116.078 0)
+		(at 177.038 117.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5390,7 +5401,7 @@
 	)
 	(text "Route EP0-EP3 as 100R differential pairs, matched within 0.15mm.\nKeep the RJ1 chassis/shield area clear of the signal ground pour.\n"
 		(exclude_from_sim no)
-		(at 43.942 161.036 0)
+		(at 43.942 163.068 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5399,9 +5410,9 @@
 		)
 		(uuid "a418a2b2-bb89-42f8-bb6c-6cd946be2a67")
 	)
-	(text "CM5 Ethernet_nLED pins are active-low 3.3V sinks, IOL 8mA @ VOL 0.4V.\nETH_LEDG = activity (green, RJ1 pin 11 anode / 12 cathode).\nETH_LEDY = link speed (yellow, pin 14 anode / 13 cathode).\nR10/R11 220R gives ~4.5mA through the LED. That is below the 8mA limit.\n"
+	(text "CM5 Ethernet_nLED pins are active-low 3.3V sinks, IOL 8mA @ VOL 0.4V.\nETH_LEDG = activity (green, RJ1 pin 11 anode / 12 cathode).\nETH_LEDY = link speed (yellow, pin 14 anode / 13 cathode).\nR10/R11 220R gives ~4.5mA through the LED. That is below the 8mA limit.\nWorst case ~6mA (3.465V, VOL 0.4V, LED VF 1.8-2.8V at 20mA, HR911130A p.2)."
 		(exclude_from_sim no)
-		(at 43.942 154.94 0)
+		(at 43.942 153.924 0)
 		(effects
 			(font
 				(size 1.27 1.27)
