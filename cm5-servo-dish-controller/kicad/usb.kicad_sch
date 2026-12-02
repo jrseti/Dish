@@ -330,7 +330,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:0402WGF1202TCE"
+		(symbol "MyParts:0402WGF5102TCE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -353,7 +353,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "12kΩ"
+			(property "Value" "51kΩ"
 				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -374,7 +374,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF1202TCE.pdf"
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF5102TCE.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -385,7 +385,7 @@
 					)
 				)
 			)
-			(property "Description" "-55℃~+155℃ 12kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(property "Description" "-55℃~+155℃ 51kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -418,7 +418,7 @@
 					)
 				)
 			)
-			(property "MPN" "0402WGF1202TCE"
+			(property "MPN" "0402WGF5102TCE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -440,7 +440,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C25752"
+			(property "LCSC Part" "C25794"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -473,7 +473,7 @@
 					)
 				)
 			)
-			(symbol "0402WGF1202TCE_0_1"
+			(symbol "0402WGF5102TCE_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -486,7 +486,7 @@
 					)
 				)
 			)
-			(symbol "0402WGF1202TCE_1_1"
+			(symbol "0402WGF5102TCE_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1194,254 +1194,6 @@
 						)
 					)
 					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:AP22653W6-7"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AP22653W6-7"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:SOT95P280X145-6N"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/AP22653W6-7.pdf"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-40℃~+85℃ 1 2.1A 3V~5.5V 65mΩ Active High High Side Switch Short-Circuit  Protection(SCP), Over Voltage Protection, Undervoltage Protection(UVP), Overcurrent Protection(OCP), Overtemperature protection (OTP) SOT-26 Power Distribution Switches ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "DIODES"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "AP22653W6-7"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C2158037"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD SOT-23-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Power Distribution Switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "AP22653W6-7_0_1"
-				(circle
-					(center -10.16 3.81)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN/~{EN}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "~{FAULT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "ILIM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2654,6 +2406,301 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MyParts:TPS2557DRBR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS2557DRBR"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:SON65P300X300X100-9N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/TPS2557DRBR.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB power switch, 2.5-6.5V, 5A, 22mOhm (35mOhm max over temperature), adjustable current limit 1.1-5A (RILIM 20-187k), active-high enable, open-drain fault (9ms deglitch), thermal shutdown, VSON-8 3x3mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS2557DRBR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C130056"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD VSON-8 3x3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "USB power distribution switch high-side current limit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS2557DRBR_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS2557DRBR_1_1"
+				(pin power_in line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "ILIM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "~{FAULT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:Earth"
 			(power global)
 			(pin_numbers
@@ -2946,18 +2993,6 @@
 		(uuid "a05573eb-9e1f-46b7-ad30-7582ef63ded7")
 	)
 	(rectangle
-		(start 20.32 163.83)
-		(end 139.7 195.58)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "d3ec970b-91bc-403c-abe5-9ec656f77816")
-	)
-	(rectangle
 		(start 20.32 25.4)
 		(end 139.7 99.06)
 		(stroke
@@ -2992,17 +3027,6 @@
 		)
 		(uuid "1631eb4d-0043-44d5-a4b7-8b1965a7058d")
 	)
-	(text "U25 on the usb_vbus sheet holds USB_5V2 at 5.25 V, so VBUS at USB1 stays\nabove 4.75 V (USB 3.2) whatever the 5V rail does within 4.75-5.25 V.\nC6 stays on 5 V: see its note in the switch block."
-		(exclude_from_sim no)
-		(at 21.82 189.23 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "3ab9042f-c50b-40ca-b604-22e634b6de7b")
-	)
 	(text "U2 = port 0, U3 = port 1. Flow-through clamps: each line enters on\nthe left pin and leaves on the right pin of the same name. Place at USB1.\nThe CM5 has its own USB 3.0 controllers: the pairs come straight from\nthe module (pins 128-142 and 157-171). TX is AC-coupled on the module\n(CM5 datasheet Table 4), so there are no coupling caps here. RX is\nAC-coupled in the attached device.\nRoute every pair as 90 Ω differential, P/N matched within 0.1 mm. P/N of\na SuperSpeed pair may be swapped; D+/D- may not (CM5 datasheet 2.4)."
 		(exclude_from_sim no)
 		(at 22.86 81.28 0)
@@ -3036,7 +3060,7 @@
 		)
 		(uuid "b1d26e51-4d1b-4b50-bcd6-3c3f30ff87db")
 	)
-	(text "U6 AP22653 switches and protects USB_5V2 to both\nUSB-A ports. EN is VBUS_EN from the CM5 (pin 111,\nactive high); R7 holds it off while the CM5 is\nunpowered or booting.\nR9 12k sets the limit to about 2.2 A (2.0-2.4 A),\nshared by the two ports: both can draw 0.9 A.\nFAULT is open-drain, pulled up by R8 to 3V3_CM5,\nread by the CM5 on GPIO25 (low = over-current).\nC7-C12: VBUS hold-up capacitance. D1 clamps VBUS.\nVBUS at USB1 must stay within 4.75-5.5 V (USB 3.2,\nTable 11-2, downstream port). U6 is fed from\nUSB_5V2 (5.10-5.40 V, sheet usb_vbus): 5.10 V\nminus 0.02 V (USB_5V2 run), 0.24 V in U6 and\n0.04 V of copper at 1.8 A gives 4.80 V."
+	(text "U6 TPS2557 switches and protects the 5 V to both\nUSB-A ports. EN is VBUS_EN from the CM5 (pin 111,\nactive high); R7 holds it off while the CM5 is\nunpowered or booting. EP (pad 9) is GND.\nR9 51k sets the limit to 2.16 A (1.90-2.39 A), shared\nby the two ports: both can draw 0.9 A.\nFAULT is open-drain, pulled up by R8 to 3V3_CM5,\nread by the CM5 on GPIO25 (low = over-current or\nover-temperature, 9 ms deglitch).\nC7-C12: VBUS hold-up capacitance. D1 clamps VBUS.\nVBUS at USB1 must stay within 4.75-5.5 V (USB 3.2,\nTable 11-2, downstream port). Worst case at 1.8 A:\n4.94 V at TP14, minus 0.01 V to U6, 0.07 V in U6\n(35 mOhm hot) and 0.04 V of copper, gives 4.82 V.\nU6 has no over-voltage cut-off: U23 (power-input)\nopens the 5V rail at 5.47-5.72 V (U6: 7 V max)."
 		(exclude_from_sim no)
 		(at 220.98 137.16 0)
 		(effects
@@ -3046,17 +3070,6 @@
 			(justify left top)
 		)
 		(uuid "c1b95595-1cb5-41de-8707-95f6ce106ae9")
-	)
-	(text "USB VBUS supply"
-		(exclude_from_sim no)
-		(at 21.82 165.33 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "d12b016b-182d-43f4-b9b2-5dc1c3008e3d")
 	)
 	(text "C6 (5 V to GND): bridges the 5 V plane and the In2 ground island (GND_USB3_1_ref)\nwhere USB3_1_D leaves it. The USB3_1 SuperSpeed pairs reference ground on both layers:\nIn1 on top, the island on the bottom, with GND vias beside their layer-change vias."
 		(exclude_from_sim no)
@@ -3138,16 +3151,16 @@
 		(uuid "2151c7dc-49cb-4c7e-a0e0-060c065ad543")
 	)
 	(junction
+		(at 167.64 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e17b485-9664-43b4-9235-4be092c55837")
+	)
+	(junction
 		(at 227.33 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "359db804-122f-473b-be32-ef6fbf8831d8")
-	)
-	(junction
-		(at 48.26 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b459aa8-1b30-43e0-ab0c-bf78afbbdc46")
 	)
 	(junction
 		(at 167.64 137.16)
@@ -3210,6 +3223,12 @@
 		(uuid "dad62e96-0576-4349-b152-a5a2778bd901")
 	)
 	(junction
+		(at 175.26 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db89cb6c-6ccd-407f-82fd-824a141731fa")
+	)
+	(junction
 		(at 242.57 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3220,6 +3239,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e2a2ff20-606d-4535-9bc2-7b4f50bfbdee")
+	)
+	(junction
+		(at 173.99 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed86ab41-faa4-4031-b259-1c153e465696")
 	)
 	(junction
 		(at 219.71 132.08)
@@ -3242,6 +3267,16 @@
 	(no_connect
 		(at 54.61 142.24)
 		(uuid "b9e5f429-131c-4e5b-84b9-04fd64565292")
+	)
+	(wire
+		(pts
+			(xy 181.61 137.16) (xy 173.99 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0034fbaf-0700-47f7-b4a8-d1080141f81f")
 	)
 	(wire
 		(pts
@@ -3295,16 +3330,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 137.16) (xy 167.64 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09d33962-e4ec-4dff-aef3-4032ea8811dc")
-	)
-	(wire
-		(pts
 			(xy 54.61 149.86) (xy 52.07 149.86)
 		)
 		(stroke
@@ -3325,7 +3350,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 124.46) (xy 182.88 124.46)
+			(xy 167.64 124.46) (xy 175.26 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3362,16 +3387,6 @@
 			(type default)
 		)
 		(uuid "137ea302-931d-45cf-ace7-980db63edb7a")
-	)
-	(wire
-		(pts
-			(xy 35.56 177.8) (xy 48.26 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "184bbdc1-486a-4e0c-83ab-94b1d86de5ef")
 	)
 	(wire
 		(pts
@@ -3485,13 +3500,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 177.8) (xy 101.6 177.8)
+			(xy 193.04 134.62) (xy 193.04 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "38a51bfd-5ea4-48c1-934e-66c227700b6f")
+		(uuid "3be39374-ac63-48fd-a9bf-e26a20381130")
 	)
 	(wire
 		(pts
@@ -3705,16 +3720,6 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 177.8) (xy 60.96 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ceab7cb-b46e-4669-a7ec-52ac4972f986")
-	)
-	(wire
-		(pts
 			(xy 80.01 149.86) (xy 105.41 149.86)
 		)
 		(stroke
@@ -3825,6 +3830,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 137.16) (xy 167.64 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98401ccd-d082-446b-accf-728db50124c8")
+	)
+	(wire
+		(pts
 			(xy 203.2 127) (xy 208.28 127)
 		)
 		(stroke
@@ -3882,6 +3897,16 @@
 			(type default)
 		)
 		(uuid "aa43325f-91e7-4cd7-8a03-627a8a4f1185")
+	)
+	(wire
+		(pts
+			(xy 175.26 124.46) (xy 182.88 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1c1978-dddc-475e-9256-1177a49063e7")
 	)
 	(wire
 		(pts
@@ -3992,6 +4017,16 @@
 			(type default)
 		)
 		(uuid "c564948e-cfca-485f-a710-efcc947b61ae")
+	)
+	(wire
+		(pts
+			(xy 167.64 132.08) (xy 175.26 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c568bbf7-7bf8-4d07-9214-5b1394afdf68")
 	)
 	(wire
 		(pts
@@ -4313,16 +4348,6 @@
 		)
 		(uuid "87b772db-2920-4bea-9ae9-7733967e48ab")
 	)
-	(label "USB_5V2"
-		(at 101.6 177.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ae02826-ec29-4f06-815a-cda376668fd4")
-	)
 	(label "USB3_0_TX_N"
 		(at 82.55 43.18 0)
 		(effects
@@ -4342,16 +4367,6 @@
 			(justify right bottom)
 		)
 		(uuid "9ffc7156-6edd-4c73-9fb4-e339a9e5492b")
-	)
-	(label "USB_5V2"
-		(at 157.48 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a1091fe9-b9ae-4d38-9da4-78a072363340")
 	)
 	(label "VBUS"
 		(at 267.97 124.46 0)
@@ -4473,6 +4488,17 @@
 		)
 		(uuid "fd59bfa5-88b2-4e07-b59a-9486c6066b22")
 	)
+	(hierarchical_label "5V"
+		(shape input)
+		(at 157.48 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04ad7636-835a-47c0-9b9f-e20c9ba6f46a")
+	)
 	(hierarchical_label "USB3_1_D_N"
 		(shape bidirectional)
 		(at 52.07 127 180)
@@ -4571,17 +4597,6 @@
 			(justify right)
 		)
 		(uuid "aaf9a79e-cd96-4eb7-b17f-038eb7417340")
-	)
-	(hierarchical_label "5V"
-		(shape input)
-		(at 35.56 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b123c699-a6ad-4c08-b430-648e1d6ab6ad")
 	)
 	(hierarchical_label "USB3_1_TX_N"
 		(shape input)
@@ -4893,6 +4908,84 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 193.04 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09dbe467-80b0-44ab-afaf-efbee5c005ae")
+		(property "Reference" "#PWR194"
+			(at 193.04 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 193.04 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38fca4d4-a72c-452b-b413-9469cc819f7d")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
+					(reference "#PWR194")
 					(unit 1)
 				)
 			)
@@ -6903,6 +6996,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 173.99 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "98ba8a24-3d1c-4525-93ff-6ea3b19caa1c")
+		(property "Reference" "TP56"
+			(at 173.99 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 173.99 139.068 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 173.99 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8a2f9c0-2262-41bb-99bc-e43cd667fe3a")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
+					(reference "TP56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MyParts:CL21B106KPQNNNE")
 		(at 234.95 128.27 270)
 		(unit 1)
@@ -7275,7 +7445,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:AP22653W6-7")
+		(lib_id "MyParts:TPS2557DRBR")
 		(at 193.04 127 0)
 		(unit 1)
 		(body_style 1)
@@ -7296,7 +7466,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AP22653W6-7"
+		(property "Value" "TPS2557DRBR"
 			(at 182.5 120.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7307,7 +7477,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MyParts:SOT95P280X145-6N"
+		(property "Footprint" "MyParts:SON65P300X300X100-9N"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7318,7 +7488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/AP22653W6-7.pdf"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/TPS2557DRBR.pdf"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7329,7 +7499,7 @@
 				)
 			)
 		)
-		(property "Description" "-40℃~+85℃ 1 2.1A 3V~5.5V 65mΩ Active High High Side Switch Short-Circuit  Protection(SCP), Over Voltage Protection, Undervoltage Protection(UVP), Overcurrent Protection(OCP), Overtemperature protection (OTP) SOT-26 Power Distribution Switches ROHS"
+		(property "Description" "USB power switch, 2.5-6.5V, 5A, 22mOhm (35mOhm max over temperature), adjustable current limit 1.1-5A (RILIM 20-187k), active-high enable, open-drain fault (9ms deglitch), thermal shutdown, VSON-8 3x3mm"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7340,7 +7510,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "DIODES"
+		(property "Manufacturer" "TI"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7351,7 +7521,7 @@
 				)
 			)
 		)
-		(property "MPN" "AP22653W6-7"
+		(property "MPN" "TPS2557DRBR"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7362,7 +7532,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2158037"
+		(property "LCSC Part" "C130056"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7373,7 +7543,7 @@
 				)
 			)
 		)
-		(property "Pkg Type" "SMD SOT-23-6"
+		(property "Pkg Type" "SMD VSON-8 3x3"
 			(at 193.04 127 0)
 			(hide yes)
 			(show_name no)
@@ -7385,22 +7555,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "21fa2381-6af2-4e5a-9305-0e9bccabf217")
+			(uuid "e7fe17ed-e499-45e2-9a1d-6513fc521a2f")
 		)
 		(pin "2"
-			(uuid "8cfb4d92-36d7-4cdb-a51e-63c419573472")
+			(uuid "6d654c0f-89c4-413f-9319-13e1cbad2419")
 		)
 		(pin "3"
-			(uuid "1d45ded2-0657-4b3c-a5e5-abbfcf7648eb")
+			(uuid "a2e65572-93a2-4e29-926f-fea4417ad98d")
 		)
 		(pin "4"
-			(uuid "3cde7636-4354-4602-b414-65bf9ac49977")
+			(uuid "7efc5b99-70af-41a1-931a-011a8e99e0b4")
 		)
 		(pin "5"
-			(uuid "450eec11-22eb-4892-bd7b-744d6be381f2")
+			(uuid "debdbdc2-7796-4de3-bc86-70e1750aff9e")
 		)
 		(pin "6"
-			(uuid "cfb38b1d-faf9-4a34-893b-124d581ae005")
+			(uuid "ead29129-6922-458a-a8e3-77b5217b79d7")
+		)
+		(pin "7"
+			(uuid "0273006c-6760-40ac-a158-f1e8b8a7f53c")
+		)
+		(pin "8"
+			(uuid "90c9052c-5b1c-4193-9923-5fe3a953b255")
+		)
+		(pin "9"
+			(uuid "c24afd4a-b5d5-48a0-8e15-25d8b3a7d189")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
@@ -7709,84 +7888,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3bec553-e0da-4f4c-be9d-55f07d910618")
-		(property "Reference" "#PWR166"
-			(at 48.26 191.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 48.26 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 48.26 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 48.26 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e09fe6be-6b1e-4c7a-8c3a-3496f94acdd5")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
-					(reference "#PWR166")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 191.77 60.96 270)
 		(unit 1)
 		(body_style 1)
@@ -7942,7 +8043,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:0402WGF1202TCE")
+		(lib_id "MyParts:0402WGF5102TCE")
 		(at 208.28 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -7963,7 +8064,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12kΩ"
+		(property "Value" "51kΩ"
 			(at 209.896 141.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7985,7 +8086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF1202TCE.pdf"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF5102TCE.pdf"
 			(at 208.28 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -7996,7 +8097,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 12kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 51kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 208.28 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8029,7 +8130,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1202TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 208.28 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8051,7 +8152,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25752"
+		(property "LCSC Part" "C25794"
 			(at 208.28 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8589,7 +8690,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:CL05B104KO5NNNC_ALT")
-		(at 48.26 181.61 0)
+		(at 175.26 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8599,7 +8700,7 @@
 		(dnp no)
 		(uuid "f41bffdb-5cce-498d-85a1-bb9bbd8da1ae")
 		(property "Reference" "C6"
-			(at 48.26 174.54 0)
+			(at 175.26 121.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8609,7 +8710,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 48.26 176.24 0)
+			(at 175.26 122.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8619,7 +8720,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:CAPC1005X55N"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8630,7 +8731,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/CL05B104KO5NNNC.pdf"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8641,7 +8742,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8652,7 +8753,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8663,7 +8764,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8775,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8685,7 +8786,7 @@
 			)
 		)
 		(property "Voltage Rating" "16V"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8696,7 +8797,7 @@
 			)
 		)
 		(property "LCSC Part" "C1525"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8707,7 +8808,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0402"
-			(at 48.26 181.61 0)
+			(at 175.26 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9100,72 +9201,6 @@
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
 					(reference "C9")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 60.96 173.99)
-		(size 30.48 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "00436c56-b892-40a5-b1ff-eeab7b8d2108")
-		(property "Sheetname" "usb_vbus"
-			(at 60.96 173.2784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "usb_vbus.kicad_sch"
-			(at 60.96 184.7346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "5V" input
-			(at 60.96 177.8 180)
-			(uuid "928b1287-395c-40e2-89d9-f03730d6e9a9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "USB_5V2" output
-			(at 91.44 177.8 0)
-			(uuid "ab9d893c-96a2-41f0-ba98-cefe7ad93765")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968"
-					(page "12")
 				)
 			)
 		)

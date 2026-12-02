@@ -5,8 +5,8 @@
 	(uuid "7b2c9d14-5e3f-4a6b-8c1d-2e4f6a8b0c11")
 	(paper "A4")
 	(title_block
-		(title "5 V input")
-		(date "2026-11-28")
+		(title "24 V input")
+		(date "2026-11-29")
 		(rev "1.1")
 		(company "JRSeti")
 	)
@@ -291,6 +291,202 @@
 				)
 			)
 			(symbol "0402WGF1003TCE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:0402WGF1051TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1.05kΩ"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC1005X40N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF1051TCE.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 1.05kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF1051TCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C474080"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF1051TCE_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0402WGF1051TCE_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -918,594 +1114,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:0402WGF5101TCE"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 1.778 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "5.1kΩ"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 0.8 0.8)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:RESC1005X40N"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF5101TCE.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "±1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "0402WGF5101TCE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage Rating" "50V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C25905"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD 0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0402WGF5101TCE_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0402WGF5101TCE_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:0402WGF6802TCE"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 1.778 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "68kΩ"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 0.8 0.8)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:RESC1005X40N"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF6802TCE.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-55℃~+155℃ 68kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "±1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "0402WGF6802TCE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage Rating" "50V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C36871"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD 0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0402WGF6802TCE_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0402WGF6802TCE_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:0402WGF9100TCE"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 1.778 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "910Ω"
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(effects
-					(font
-						(size 0.8 0.8)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:RESC1005X40N"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF9100TCE.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-55℃~+155℃ 910Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "UNI-ROYAL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance" "±1%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "0402WGF9100TCE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage Rating" "50V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C44933"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD 0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0402WGF9100TCE_0_1"
-				(rectangle
-					(start -1.016 2.54)
-					(end 1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0402WGF9100TCE_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MyParts:0805G"
 			(pin_numbers
 				(hide yes)
@@ -1721,6 +1329,222 @@
 					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:BZT52C15"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BZT52C15"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:SOD3716X135N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/BZT52C15.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+150℃ 350mW 14.25V~15.75V 15V 30Ω SOD-123 Zener Diodes ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "hongjiacheng"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BZT52C15"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C19077412"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN_1" "BZT52C15"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD SOD-123"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Zener diode 15V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BZT52C15_0_1"
+				(polyline
+					(pts
+						(xy -2.03 2.03) (xy -1.27 1.52) (xy -1.27 -1.52) (xy -0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.78) (xy -1.27 0) (xy 1.27 -1.78) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2199,7 +2023,217 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:CL05B104KO5NNNC"
+		(symbol "MyParts:CC0603KRX7R0BB223"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.032 1.668 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "22nF"
+				(at 2.032 -0.3782 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "MyParts:CAPC1608X95N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/CC0603KRX7R0BB223.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22nF 100V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CC0603KRX7R0BB223"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "100V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C313105"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CC0603KRX7R0BB223_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CC0603KRX7R0BB223_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:CL21A106KAYNNNE"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2221,7 +2255,7 @@
 					)
 				)
 			)
-			(property "Value" "100nF"
+			(property "Value" "10uF"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2231,7 +2265,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MyParts:CAPC1005X55N"
+			(property "Footprint" "MyParts:CAPC2012X145N"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2242,7 +2276,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/CL05B104KO5NNNC.pdf"
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/CL21A106KAYNNNE.pdf"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2253,7 +2287,7 @@
 					)
 				)
 			)
-			(property "Description" "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2275,7 +2309,7 @@
 					)
 				)
 			)
-			(property "MPN" "CL05B104KO5NNNC"
+			(property "MPN" "CL21A106KAYNNNE"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2286,7 +2320,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C1525"
+			(property "LCSC Part" "C15850"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2308,7 +2342,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "16V"
+			(property "Voltage Rating" "25V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2319,7 +2353,7 @@
 					)
 				)
 			)
-			(property "Pkg Type" "SMD 0402"
+			(property "Pkg Type" "SMD 0805"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2341,10 +2375,10 @@
 					)
 				)
 			)
-			(symbol "CL05B104KO5NNNC_0_1"
+			(symbol "CL21A106KAYNNNE_0_1"
 				(polyline
 					(pts
-						(xy -0.51 0) (xy -2.54 0)
+						(xy -1.27 0) (xy -0.51 0)
 					)
 					(stroke
 						(width 0)
@@ -2356,7 +2390,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.51 -2.03) (xy -0.51 2.03)
+						(xy -0.51 2.03) (xy -0.51 -2.03)
 					)
 					(stroke
 						(width 0)
@@ -2380,7 +2414,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 0) (xy 0.51 0)
+						(xy 0.51 0) (xy 1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -2391,7 +2425,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -3.81 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -2409,7 +2443,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 3.81 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -2999,20 +3033,20 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:SA11AM101A19R15XXX"
+		(symbol "MyParts:RT0402BRD07102KL"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 0.254)
+				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
+			(property "Reference" "R"
+				(at 1.778 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3022,19 +3056,18 @@
 					(justify left)
 				)
 			)
-			(property "Value" "100uF"
-				(at 0.635 -2.54 0)
+			(property "Value" "102kΩ"
+				(at 0 0 90)
 				(show_name no)
-				(do_not_autoplace no)
+				(do_not_autoplace yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 0.8 0.8)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "MyParts:CAPMP7343X310N"
-				(at 0.9652 -3.81 0)
+			(property "Footprint" "MyParts:RESC1005X40N"
+				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3044,7 +3077,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C135491.html"
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/RT0402BRD07102KL.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3055,7 +3088,7 @@
 					)
 				)
 			)
-			(property "Description" "-55℃~+105℃ 100uF 15mΩ@100kHz 2000hrs@105℃ 2.5A@100kHz 10V Polarized Polymer ±20% SMD,7.3x4.3mm Polymer Aluminum Capacitors ROHS"
+			(property "Description" "-55℃~+155℃ 102kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3066,7 +3099,7 @@
 					)
 				)
 			)
-			(property "MPN" "SA11AM101A19R15XXX"
+			(property "Manufacturer" "YAGEO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3077,7 +3110,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±20%"
+			(property "Tolerance" "±0.1%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3088,7 +3121,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "10V"
+			(property "MPN" "RT0402BRD07102KL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3099,7 +3132,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "AISHI"
+			(property "Voltage Rating" "50V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3110,7 +3143,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C135491"
+			(property "LCSC Part" "C852473"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3121,7 +3154,7 @@
 					)
 				)
 			)
-			(property "Pkg Type" "SMD EIA-7343 (D case)"
+			(property "Pkg Type" "SMD 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3132,7 +3165,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "cap capacitor"
+			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3143,69 +3176,23 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SA11AM101A19R15XXX_0_1"
+			(symbol "RT0402BRD07102KL_0_1"
 				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
 					)
 				)
 			)
-			(symbol "SA11AM101A19R15XXX_1_1"
+			(symbol "RT0402BRD07102KL_1_1"
 				(pin passive line
 					(at 0 3.81 270)
-					(length 2.794)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -3223,7 +3210,7 @@
 				)
 				(pin passive line
 					(at 0 -3.81 90)
-					(length 2.794)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -3242,7 +3229,203 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:SI7137DP-T1-GE3"
+		(symbol "MyParts:RT0402BRD0728KL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "28kΩ"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC1005X40N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/RT0402BRD0728KL.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 28kΩ 50V 63mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±0.1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RT0402BRD0728KL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C852686"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RT0402BRD0728KL_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RT0402BRD0728KL_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:SQJ457EP-T1_GE3"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -3262,7 +3445,7 @@
 					)
 				)
 			)
-			(property "Value" "SI7137DP"
+			(property "Value" "SQJ457EP"
 				(at 6.35 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3272,7 +3455,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MyParts:SON127P615X515X120-9N"
+			(property "Footprint" "MyParts:TO127P615X114-5N"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3283,7 +3466,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/mosfets_vishay-intertech-si7137dp-t1-ge3_C784367.html"
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/SQJ457EP-T1_GE3.pdf"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3294,7 +3477,7 @@
 					)
 				)
 			)
-			(property "Description" "P-channel MOSFET 20V 60A 2.5mOhm@4.5V TrenchFET Gen III, PowerPAK SO-8 (5x6)"
+			(property "Description" "P-channel MOSFET -60V 36A 25mOhm@-10V 35mOhm@-4.5V, Vgs +/-20V, AEC-Q101, PowerPAK SO-8L"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3316,7 +3499,7 @@
 					)
 				)
 			)
-			(property "MPN" "SI7137DP-T1-GE3"
+			(property "MPN" "SQJ457EP-T1_GE3"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3327,7 +3510,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C784367"
+			(property "LCSC Part" "C511548"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3338,7 +3521,7 @@
 					)
 				)
 			)
-			(property "Pkg Type" "SMD PowerPAK SO-8 5x6"
+			(property "Pkg Type" "SMD PowerPAK SO-8L"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3360,7 +3543,7 @@
 					)
 				)
 			)
-			(symbol "SI7137DP-T1-GE3_0_1"
+			(symbol "SQJ457EP-T1_GE3_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -3482,7 +3665,7 @@
 					)
 				)
 			)
-			(symbol "SI7137DP-T1-GE3_1_1"
+			(symbol "SQJ457EP-T1_GE3_1_1"
 				(circle
 					(center 1.651 0)
 					(radius 2.794)
@@ -3601,260 +3784,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(hide yes)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(hide yes)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(hide yes)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(hide yes)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:SMCJ6.0A"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMCJ6.0A"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:DIOM7959X262N"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_brightking-smcj6-0a-tr13_C310065.html"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "TVS unidirectional 1.5kW, 6V stand-off, 6.67V min breakdown, 10.3V clamp, SMC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Brightking"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SMCJ6.0A/TR13"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C310065"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD SMC (DO-214AB)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TVS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMCJ6.0A_0_1"
-				(polyline
-					(pts
-						(xy -2.29 2.29) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.25 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.52) (xy -1.27 0) (xy 1.27 1.78) (xy 1.27 -1.52)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4610,245 +4539,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MyParts:TPS3700DDCR"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPS3700DDCR"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:SOT95P280X110-6N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/TPS3700DDCR.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Window comparator for over/undervoltage detection, 1.8V-18V, 400mV threshold 1% over temperature, 5.5mV hysteresis, open-drain outputs, SOT-23-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "TI"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "TPS3700DDCR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C33002"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD SOT-23-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "voltage monitor window comparator overvoltage"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS3700DDCR_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS3700DDCR_1_1"
-				(pin open_collector line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "OUTA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "INA+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "INB-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUTB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MyParts:XC-7_5x20_FuseHolder"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5337,7 +5027,7 @@
 		)
 		(uuid "0b5339a4-ff1f-4e83-9dec-860cbc32295a")
 	)
-	(text "+5 V\nGND"
+	(text "+24 V\nGND"
 		(exclude_from_sim no)
 		(at 57.56 58.49 0)
 		(effects
@@ -5348,7 +5038,7 @@
 		)
 		(uuid "0c1efe05-ef50-48a3-89fe-ddf1ff5d9e5a")
 	)
-	(text "Supply: 5 V DC from a Mean Well DDR-60L-5 DIN-rail converter. The converter is not on this board. It converts and\nisolates the 48 V battery (18-75 V in, 5 V 12 A out, 4 kVdc input to output). There is no 48 V on this board.\nWiring: DDR-60L-5 +Vo (terminals 3, 4) to J6 pin 1, -Vo (terminals 1, 2) to J6 pin 2. Fuse the 48 V feed to the\nconverter separately. Board load budget: 5 A (25 W), under half of the converter's rating.\n\n5 V setting: the converter output adjusts from 4.5 V to 5.5 V. F2, Q1, Q2, U23 and the cable drop about 0.25 V at 5 A.\n    With the board running, adjust the converter until TP14 reads 5.10 V. TP14 must stay within 4.75-5.25 V (CM5 limits).\n    With SW1 off, TP13 must read 5.35 V or less, so that U24 (trips at 5.57 V minimum) never trips in normal use.\n\nF2  5x20 mm fuse in a PCB holder (XC-7, LCSC C3131, rated 6.3 A). The fuse is fitted by hand, not by the assembler.\n    Fuse: Littelfuse 021806.3MXP (LCSC C142706): 6.3 A time-lag, glass, 7.6 mOhm. Do not fit a larger fuse: 6.3 A is\n    the holder's limit. The converter limits its output to 12.6-16.2 A (constant current), 2.0 to 2.6 times the fuse\n    rating. Into a short F2 opens slowly: within 2 minutes at 13.2 A, and it may not open at 12.6 A. The converter's\n    current limit protects J6 to U23 (U23 limits the 5V rail to 6.3 A): size the copper from J6 through F2, Q1, Q2 for 16 A.\nQ1  SI7137DP P-channel MOSFET (20 V, 2.5 mOhm at 4.5 V): reverse-polarity protection. With J6 pin 1 positive the body\n    diode lifts the source, the gate is at GND through SW1, and Q1 turns on. With the supply reversed the gate and\n    source are both near 0 V, so Q1 stays off and blocks: nothing reaches the board and F2 does not blow.\nQ2  Second SI7137DP, back to back with Q1 (sources joined): the on/off switch. Q1 alone cannot switch the board off,\n    because its body diode conducts. SW1 2-3 closed = ON (gates to GND). SW1 2-1 = OFF: R14 holds both gates at the\n    sources. The converter stays powered when SW1 is off. Q1 + Q2 drop about 25 mV and dissipate 0.13 W at 5 A.\n    The gates see the full input voltage: the gate rating is 12 V, and D2 clamps below that.\nD2 SMCJ6.0A 1.5 kW TVS: 6 V stand-off (above the converter's 5.5 V maximum setting), 6.67 V minimum breakdown,\n    10.3 V clamp. It absorbs cable ringing when the supply is connected live and protects the Q1/Q2 gates and U23's\n    input (28 V max). It sits after Q1/Q2 so that a reversed supply cannot forward-bias it. It cannot keep the 5V rail\n    below the CM5's 6.0 V limit: U24 and U23 disconnect the rail instead (see the note on the right).\nC15/C16 100 uF 10 V polymer, C17 10 uF: bulk capacitance on V_IN_SW, the input of U23. They damp the cable so that\n    load steps do not lift V_IN_SW to U24's trip point. C18-C20 10 uF: on the 5V rail. All are after Q1, so a reversed\n    supply never reaches the polarized parts. The converter allows up to 6800 uF of external capacitance.\n\nJ6 pin 2 is board GND. The converter isolates it from the battery negative. GND is tied to CHASSIS on the top sheet."
+	(text "Supply: 24 V DC from a Mean Well DDR-60L-24 DIN-rail converter. The converter is not on this board. It\n    converts and isolates the 48 V battery (18-75 V in, 24 V 2.5 A out, 4 kVdc input to output). There is no\n    48 V on this board. Wiring: DDR-60L-24 +Vo (terminals 3, 4) to J6 pin 1, -Vo (terminals 1, 2) to J6 pin 2.\n    Fuse the 48 V feed to the converter separately. Leave the converter at 24 V (it adjusts from 21.6 V to\n    28 V). Board load budget: 5 A at 5 V (25 W), which is 1.2 A at J6, under half of the converter's rating.\n\nJ6 surge level: 15 A peak (10/1000 us), from any 24 V supply, with the board switched on: the design does\n    not rely on the DDR-60L-24's current limit. D15 on the buck_5v sheet (SMCJ28A, 1.5 kW) then holds V_IN_SW\n    at 39.4 V or less at 25 C (34.4 V maximum breakdown + 0.33 Ohm x 15 A), 40.8 V at 60 C ambient and\n    41.2 V if D15 starts at 70 C (breakdown +0.1 %/C), under the 42 V absolute maximum of U26. The pulse\n    reaches D15 through F2, Q1 and Q2: about 0.16 A2s, far below what a 2.5 A time-lag fuse needs to melt,\n    and Q1 / Q2 are rated 60 V and 100 A pulsed. Above about 18 A (at 60 C) V_IN_SW can pass 42 V: a supply\n    or cable run that can deliver more needs its own surge protection ahead of J6. With SW1 off, Q2 is open\n    and D15 is behind it: Q2 then blocks the surge up to its 60 V rating.\n\n5 V rail: made on this board by U26 on the buck_5v sheet, 5.10 V (5.04-5.16 V), from any input between 18 V\n    and 28 V. The cable, F2, Q1 and Q2 no longer take from the CM5's margin, and nothing is adjusted at\n    installation. TP14 reads 4.94-5.21 V from 5 A down to no load (CM5 limits: 4.75-5.25 V).\n\nF2  5x20 mm fuse in a PCB holder (XC-7, LCSC C3131, rated 6.3 A). The fuse is fitted by hand, not by the\n    assembler. Fuse: Littelfuse 021802.5MXP (LCSC C142705): 2.5 A time-lag, glass. J6 carries 1.2 A at 24 V\n    with a 5 A board load, 1.5 A at 21.6 V and 6 A. The DDR-60L-24 limits its output to 2.6-3.4 A (constant\n    current), too little to open F2: into a short the converter's own limit protects the wiring, and F2 only\n    opens on a supply that can deliver more. Size the copper from J6 through F2, Q1, Q2 for 3.4 A.\nQ1  SQJ457EP P-channel MOSFET (60 V, 25 mOhm at 10 V): reverse-polarity protection. With J6 pin 1 positive the\n    body diode lifts the source, R73 pulls the gate down, and Q1 turns on. With the supply reversed the gate\n    and source are both near 0 V, so Q1 stays off and blocks: nothing reaches the board and F2 does not blow.\nQ2  Second SQJ457EP, back to back with Q1 (sources joined): the on/off switch. Q1 alone cannot switch the\n    board off, because its body diode conducts. SW1 2-3 = ON: SW1 is open, R73 47k pulls both gates down, and\n    R14 with D16 holds VGS at 15 V (gate rating 20 V). SW1 2-1 = OFF: SW1 ties the gates to the sources. SW1\n    is rated 24 V: wired this way it sees 15 V at most and carries 0.5 mA. The converter stays powered when\n    SW1 is off. Q1 + Q2 drop about 70 mV and dissipate 0.1 W at 1.4 A. C89 22 nF from gate to drain sets\n    Q2's switch-on to about 18 V/ms (0.41 mA through R73 into C89), so the 120 uF on V_IN_SW charges at\n    about 2.2 A instead of tens of amperes. C89 is rated 100 V: with SW1 off it sees V_IN_P, up to 60 V.\nbuck_5v sheet: D15 SMCJ28A surge clamp and C77 100 uF on V_IN_SW, U26 LM61460 (24 V to 5.1 V, 6 A), C15/C16 2\n    x 100 uF and D2 SMCJ6.0A on its output 5V_BUCK. All of them are after Q1, so a reversed supply never\n    reaches the clamps or the polarized capacitors.\nC17 10 uF 25 V: at U23's input (TI: rated at least twice VIN). C18-C20 10 uF: on the 5V rail.\n\nJ6 pin 2 is board GND. The converter isolates it from the battery negative. GND is tied to CHASSIS on the top\n    sheet."
 		(exclude_from_sim no)
 		(at 55.88 107.95 0)
 		(effects
@@ -5359,7 +5049,7 @@
 		)
 		(uuid "186ea055-1511-4795-bb7f-94b366852106")
 	)
-	(text "Fuse, reverse-polarity protection, on/off switch, surge clamp, bulk capacitors, eFuse with over-voltage cut-off"
+	(text "24 V input: fuse, reverse polarity, on/off switch, 5.1 V buck (sheet buck_5v), eFuse with over-voltage cut-off"
 		(exclude_from_sim no)
 		(at 54.84 45.95 0)
 		(effects
@@ -5370,7 +5060,7 @@
 		)
 		(uuid "5ca16921-ecb3-4334-b219-9e6d4728e54d")
 	)
-	(text "5 VDC Input"
+	(text "24 VDC Input"
 		(exclude_from_sim no)
 		(at 20 16 0)
 		(effects
@@ -5381,7 +5071,7 @@
 		)
 		(uuid "88946937-5f56-4df3-bb5a-158902954fdf")
 	)
-	(text "SW1 2-3 closed = ON (gates to GND)\nSW1 2-1 = OFF (pin 1 open, R14 holds the gates at the sources)"
+	(text "SW1 2-3 = ON (pin 3 is open: R73 pulls the gates down, D16 limits VGS to 15 V)\nSW1 2-1 closed = OFF (gates tied to the sources)"
 		(exclude_from_sim no)
 		(at 55.88 93.345 0)
 		(effects
@@ -5403,7 +5093,7 @@
 		)
 		(uuid "c2a707a5-d30b-443b-868f-7c5d90dcffcb")
 	)
-	(text "F2 FUSE - BUY SEPARATELY (the assembler fits only the holder):\nLittelfuse 021806.3MXP: 5x20 mm glass, T6.3A 250 V, time-lag\nLCSC C142706; DigiKey / Mouser / Farnell: 021806.3MXP\nEquivalents: Bel Fuse 5ST 6.3-R, Eaton Bussmann S506-6.3-R\nTime-lag (T) only, never above 6.3 A (holder limit). Keep spares."
+	(text "F2 FUSE - BUY SEPARATELY (the assembler fits only the holder):\nLittelfuse 021802.5MXP: 5x20 mm glass, T2.5A 250 V, time-lag\nLCSC C142705; DigiKey / Mouser / Farnell: 021802.5MXP\nEquivalents: Bel Fuse 5ST 2.5-R, Eaton Bussmann S506-2.5-R\nTime-lag (T) only, never above 2.5 A. Keep spares."
 		(exclude_from_sim no)
 		(at 55.88 84.455 0)
 		(effects
@@ -5414,7 +5104,7 @@
 		)
 		(uuid "cfa1ac76-d5a2-4100-a7c9-13a8c35b1fd8")
 	)
-	(text "U23 TPS25970A eFuse and U24 TPS3700 detector keep the 5V rail below the 6.0 V absolute\n    maximum of the CM5 (datasheet table 7) and of U6 (AP22653 p.4). D2 cannot do that: it\n    only conducts from 6.67 V.\n\nOver-voltage: U24 compares V_IN_SW x R69 / (R68 + R69) with 400 mV. Above 5.73 V\n    (5.57-5.90 V worst case) OUTB pulls U23 EN low and the 5V rail is off within about 40 us\n    (U24 18 us, U23 19 us). U23 restarts with soft start once V_IN_SW falls below 5.65 V\n    (5.44 V minimum). This covers a converter that fails high: the DDR-60L-5's own\n    over-voltage shutdown is 5.75-7 V.\nU23 OVLO is tied off (OVLO to GND). Its fixed 8 % hysteresis would put the restart near\n    5.2 V, below the normal V_IN_SW at light load, so one spike could leave the board off\n    until it is power-cycled.\nUVLO: R65 / R66 put EN/UVLO at 1.2 V when V_IN_SW reaches 4.0 V.\nCurrent limit: R70 910 Ohm sets ILIM = 5747 / R70 = 6.3 A (5.7-7.0 A). Above ILIM for longer\n    than the C70 blanking time (0.9 ms) U23 limits the current, then shuts down on\n    temperature and retries (A variant: auto-retry).\nSoft start: C69 2.7 nF sets 1.2 V/ms, 4.2 ms to 5.1 V. Inrush = load capacitance x 1.2 V/ms\n    (0.2 A per 150 uF).\nU23 drops 50 mV at 5 A (9.8 mOhm). ~{FLT} is not used: when U23 faults, the STM32 loses its\n    supply too.\nTest points: TP44 V_IN_SW. TP45 EN/UVLO: above 1.2 V = on, near 0 V = U24 tripped.\n    TP46 ILM, the load current monitor: 105.5 uA/A x R70 = 96 mV/A (0.48 V at 5 A).\n    Use a 10x probe there: ILM must see less than 50 pF. TP47 U24 INB-: 400 mV at the\n    trip point."
+	(text "U23 TPS25970A eFuse keeps the 5V rail below the 6.0 V absolute maximum of the CM5\n    (datasheet table 7; U6 TPS2557 is rated to 7 V). The case to cover is U26 failing\n    with its high-side switch shorted: 24 V into 5V_BUCK. D2 (buck_5v sheet) only\n    conducts from 6.67 V; it holds 5V_BUCK near 10 V, inside U23's 28 V rating,\n    while U23 disconnects the rail.\n\nOver-voltage: U23 OVLO sees 5V_BUCK x R75 / (R74 + R75), 0.1 % resistors. Above 5.57 V\n    (5.47-5.72 V worst case: OVLO threshold 1.183-1.228 V, resistors, pin leakage) U23\n    opens in 1.2 us. A shorted U26 lifts 5V_BUCK by an estimated 0.2 V/us at that point,\n    so the 5V rail can pass the trip point by about 0.25 V for a microsecond: 5.97 V at most.\n    Normal 5V_BUCK is 5.16 V at most (5.21 V with no load), 0.26 V below the lowest trip.\n    U23 closes again only below 5.11 V (4.98-5.22 V), so after a trip it may stay off\n    until the 24 V input is cycled. Only a failed buck can trip it.\nUVLO: R65 / R66 put EN/UVLO at 1.2 V when 5V_BUCK reaches 4.0 V.\nCurrent limit: R70 1.05k sets ILIM = 5747 / R70 = 5.47 A (4.97-5.90 A: -8.3 / +6.7 %\n    from the datasheet table, 1 % resistor). The lowest limit is about the 5 A load\n    budget; the highest is below U26's 6 A rating, so U23 limits an overload before it\n    is drawn from U26. Above ILIM for longer than the C70 blanking time (0.9 ms) U23\n    limits the current, then shuts down on temperature and retries (A variant: auto-retry).\nSoft start: C69 2.7 nF sets 1.2 V/ms, 4.2 ms to 5.1 V. Inrush = load capacitance x\n    1.2 V/ms (0.2 A per 150 uF).\nU23 drops 50 mV at 5 A (9.8 mOhm). ~{FLT} is not used: when U23 faults, the STM32\n    loses its supply too.\nTest points: TP44 5V_BUCK. TP45 EN/UVLO: above 1.2 V = on. TP46 ILM, the load\n    current monitor: 105.5 uA/A x R70 = 111 mV/A (0.55 V at 5 A). Use a 10x probe\n    there: ILM must see less than 50 pF."
 		(exclude_from_sim no)
 		(at 182.88 107.95 0)
 		(effects
@@ -5444,16 +5134,10 @@
 		(uuid "1777c71d-2b1e-49e7-86f0-b5659ad31b97")
 	)
 	(junction
-		(at 177.8 59.69)
+		(at 142.24 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2baecd59-1ea6-4149-85e4-8d2626bf507a")
-	)
-	(junction
-		(at 193.04 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48988e66-2355-48e3-9b25-81ef8783ddca")
+		(uuid "2f1f66d2-5386-4d83-9dfd-8bc81458a5fe")
 	)
 	(junction
 		(at 246.38 59.69)
@@ -5462,28 +5146,10 @@
 		(uuid "5cc88897-da1b-4ef0-b876-0fea3faaa6a7")
 	)
 	(junction
-		(at 182.88 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ffd9004-b061-4ac9-94cb-9fbeebeacc84")
-	)
-	(junction
-		(at 172.72 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6dab9d3c-a42b-460d-837a-9828369b8684")
-	)
-	(junction
 		(at 236.22 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e8d498d-d0b9-4204-b74c-5ad3fc7e0ad1")
-	)
-	(junction
-		(at 152.4 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71e83fb7-1c1d-488d-9c8a-389ea0b22bdc")
 	)
 	(junction
 		(at 254 59.69)
@@ -5496,12 +5162,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "742a21ec-c8c1-4e87-89dd-44eaeb47775c")
-	)
-	(junction
-		(at 154.94 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79b9a548-019e-4f4b-847c-095320debf57")
 	)
 	(junction
 		(at 220.98 59.69)
@@ -5522,6 +5182,12 @@
 		(uuid "84a5adf7-9c15-40ad-a0fc-b236c27b02f1")
 	)
 	(junction
+		(at 142.24 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8eb6c791-5ddc-46c9-8f81-8acdb3a2dbda")
+	)
+	(junction
 		(at 182.88 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5534,10 +5200,16 @@
 		(uuid "a764d596-b3a2-41d5-a4a6-ae6599b8f637")
 	)
 	(junction
-		(at 152.4 90.17)
+		(at 240.03 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "adcae7c3-a535-42dd-9e9c-9f9dfacede84")
+		(uuid "a8ea3a12-88be-4069-85d6-3a24d94b73cb")
+	)
+	(junction
+		(at 148.59 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6674f3c-1606-48a6-9e8f-4b4a08bc860e")
 	)
 	(junction
 		(at 190.5 59.69)
@@ -5552,34 +5224,16 @@
 		(uuid "b9f22129-31bc-4e6a-9fbc-774b32f89c51")
 	)
 	(junction
-		(at 160.02 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf63c1a2-b35a-45ee-a95c-85d70f951fac")
-	)
-	(junction
-		(at 172.72 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cfe74f22-32b4-4793-b2ba-76a5e126f7f9")
-	)
-	(junction
 		(at 193.04 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d214276e-2c00-4780-8751-a4bbdc065a82")
 	)
 	(junction
-		(at 162.56 90.17)
+		(at 132.08 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d72a9d02-eb23-4f4b-98ea-322c3d517d84")
-	)
-	(junction
-		(at 162.56 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d80e9612-4aea-408f-bbee-5b4aa0ccc23e")
+		(uuid "d3aad30a-7a75-4fef-a81e-13c376df02a3")
 	)
 	(junction
 		(at 228.6 59.69)
@@ -5594,32 +5248,22 @@
 		(uuid "e5eda765-e083-40b5-b7d4-38455b0f4dd3")
 	)
 	(junction
-		(at 96.52 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eaf3c047-7152-4d8c-96fd-64d3ff35358a")
-	)
-	(junction
 		(at 185.42 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f78e0f4a-8375-4c7f-9dee-d5952b0f2bd1")
 	)
 	(no_connect
-		(at 137.16 77.47)
-		(uuid "6d53cb29-ffe4-4170-a12b-d4e31a49b4eb")
-	)
-	(no_connect
 		(at 215.9 67.31)
 		(uuid "82f0209c-5f66-4854-a524-73512c27ee60")
 	)
 	(no_connect
-		(at 121.92 85.09)
-		(uuid "d5f9605f-6a33-40a8-acad-2baae6a3130d")
+		(at 127 77.47)
+		(uuid "8cdc9387-c48c-416e-b129-6d87b1558de5")
 	)
 	(no_connect
-		(at 193.04 90.17)
-		(uuid "d8545367-d241-4af8-96ad-b2b356b3ec22")
+		(at 121.92 85.09)
+		(uuid "d5f9605f-6a33-40a8-acad-2baae6a3130d")
 	)
 	(no_connect
 		(at 142.24 85.09)
@@ -5627,23 +5271,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 76.2) (xy 152.4 82.55)
+			(xy 132.08 72.39) (xy 132.08 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "11bcb791-7a60-457d-950f-01f1a5f6ded0")
-	)
-	(wire
-		(pts
-			(xy 167.64 87.63) (xy 172.72 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d858956-9ac9-4c92-a713-84ef08056b66")
+		(uuid "14909e29-d7c1-448f-851c-2546cba9b683")
 	)
 	(wire
 		(pts
@@ -5667,23 +5301,13 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 67.31) (xy 172.72 67.31)
+			(xy 238.76 90.17) (xy 240.03 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "20af65e9-38bb-4721-9d33-9ba732080dad")
-	)
-	(wire
-		(pts
-			(xy 160.02 76.2) (xy 167.64 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25798222-f9d5-4d23-bbd5-1897d7a22630")
+		(uuid "2765affa-2e18-47d0-814f-d423bd1d1180")
 	)
 	(wire
 		(pts
@@ -5697,26 +5321,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 90.17) (xy 162.56 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2bda0699-d9e2-4f08-aa83-3b6996d90444")
-	)
-	(wire
-		(pts
-			(xy 172.72 59.69) (xy 177.8 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d65f56f-508d-487c-889c-aafcc032b6eb")
-	)
-	(wire
-		(pts
 			(xy 121.92 67.31) (xy 132.08 67.31)
 		)
 		(stroke
@@ -5727,23 +5331,23 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 76.2) (xy 160.02 76.2)
+			(xy 142.24 72.39) (xy 142.24 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34d68a83-bf15-4b7a-8ba9-fd0acce775b8")
+		(uuid "331b5315-6260-4ca2-9940-64665331a31f")
 	)
 	(wire
 		(pts
-			(xy 154.94 59.69) (xy 162.56 59.69)
+			(xy 240.03 90.17) (xy 241.3 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34fc23ab-2a98-49ba-9bab-9e586eb9d798")
+		(uuid "3a5f894a-279a-45a1-8ff8-38811d0b0afa")
 	)
 	(wire
 		(pts
@@ -5767,13 +5371,23 @@
 	)
 	(wire
 		(pts
-			(xy 127 72.39) (xy 127 77.47)
+			(xy 137.16 74.93) (xy 137.16 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4b58dd1d-3347-47e3-a47b-9d568ba7fb3e")
+		(uuid "4559acf1-682c-447b-a8f0-abb3df9581e7")
+	)
+	(wire
+		(pts
+			(xy 116.84 72.39) (xy 132.08 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46adfd16-daba-4cc2-b356-ce0e9fbca18e")
 	)
 	(wire
 		(pts
@@ -5794,16 +5408,6 @@
 			(type default)
 		)
 		(uuid "4f645c53-394f-4f02-afbe-36a8c801c121")
-	)
-	(wire
-		(pts
-			(xy 152.4 90.17) (xy 162.56 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52caa9a2-2bf3-4bff-b23d-535324b1663d")
 	)
 	(wire
 		(pts
@@ -5837,36 +5441,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 67.31) (xy 132.08 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "615e1cab-d9f2-4846-ba8f-15c98be57eff")
-	)
-	(wire
-		(pts
-			(xy 96.52 72.39) (xy 127 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63d19445-90c3-41cb-a9a4-23398eab7f01")
-	)
-	(wire
-		(pts
-			(xy 149.86 76.2) (xy 152.4 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65d34419-1959-4290-8514-e9dc13fedb28")
-	)
-	(wire
-		(pts
 			(xy 207.01 80.01) (xy 207.01 82.55)
 		)
 		(stroke
@@ -5884,6 +5458,16 @@
 			(type default)
 		)
 		(uuid "66707666-6f93-4bfb-925c-695965c3dc26")
+	)
+	(wire
+		(pts
+			(xy 132.08 67.31) (xy 132.08 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66c080bf-004a-44b4-809c-e9894bfcd4e2")
 	)
 	(wire
 		(pts
@@ -5907,13 +5491,13 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 78.74) (xy 193.04 87.63)
+			(xy 142.24 74.93) (xy 137.16 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "72cc9256-1ca5-4fca-8c82-0f7620cd1353")
+		(uuid "743c93e5-f745-4a06-ba6e-cfa0160f1d54")
 	)
 	(wire
 		(pts
@@ -5927,6 +5511,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 82.55) (xy 241.3 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8ea448-c807-4681-ad65-181420881730")
+	)
+	(wire
+		(pts
 			(xy 88.9 72.39) (xy 96.52 72.39)
 		)
 		(stroke
@@ -5934,36 +5528,6 @@
 			(type default)
 		)
 		(uuid "7fd1c655-787f-4520-ba9e-29df60c7a1f4")
-	)
-	(wire
-		(pts
-			(xy 177.8 59.69) (xy 182.88 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "876ec6e4-4ac4-43a9-a5dd-be4f860edcd5")
-	)
-	(wire
-		(pts
-			(xy 167.64 76.2) (xy 167.64 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a7b9914-f905-440b-836b-beb02884ac94")
-	)
-	(wire
-		(pts
-			(xy 170.18 92.71) (xy 170.18 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cab9dab-7035-44e4-aa7b-19b3b0dfd77b")
 	)
 	(wire
 		(pts
@@ -6007,16 +5571,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 90.17) (xy 172.72 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a79ee9af-5522-4545-8d75-b6665a5e01b7")
-	)
-	(wire
-		(pts
 			(xy 201.93 80.01) (xy 195.58 80.01)
 		)
 		(stroke
@@ -6024,36 +5578,6 @@
 			(type default)
 		)
 		(uuid "ab67ce52-ee4d-46d6-a34a-be7313565cb8")
-	)
-	(wire
-		(pts
-			(xy 172.72 92.71) (xy 170.18 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae7f9ebe-a727-45d0-8be8-60827d5ac9db")
-	)
-	(wire
-		(pts
-			(xy 172.72 67.31) (xy 182.88 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0389291-d467-474c-b9e2-7229266e4205")
-	)
-	(wire
-		(pts
-			(xy 162.56 59.69) (xy 172.72 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf7bea0f-a21e-40e6-93ed-7a34653c7228")
 	)
 	(wire
 		(pts
@@ -6097,6 +5621,26 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 59.69) (xy 182.88 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d37266e8-ea7c-4f30-bd8a-6d7dabe8b34e")
+	)
+	(wire
+		(pts
+			(xy 142.24 72.39) (xy 144.78 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c076e6-fff0-4017-a4ab-4e9d35fd7a1d")
+	)
+	(wire
+		(pts
 			(xy 132.08 67.31) (xy 142.24 67.31)
 		)
 		(stroke
@@ -6117,6 +5661,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 59.69) (xy 148.59 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc9a6514-12dc-47da-9e3b-c726f1bb0df4")
+	)
+	(wire
+		(pts
 			(xy 193.04 67.31) (xy 193.04 78.74)
 		)
 		(stroke
@@ -6124,16 +5678,6 @@
 			(type default)
 		)
 		(uuid "ebcc935f-730f-411f-8f4d-dd6f46d638f8")
-	)
-	(wire
-		(pts
-			(xy 147.32 59.69) (xy 154.94 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eed42fee-6462-4c4e-8b66-fb612d8fd633")
 	)
 	(wire
 		(pts
@@ -6157,6 +5701,26 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 59.69) (xy 154.94 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5a38fd9-6208-458f-b9a5-dee770bbfc06")
+	)
+	(wire
+		(pts
+			(xy 142.24 67.31) (xy 148.59 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f61b1e26-54ac-4a26-96e9-deea801c21a9")
+	)
+	(wire
+		(pts
 			(xy 81.28 72.39) (xy 88.9 72.39)
 		)
 		(stroke
@@ -6164,6 +5728,26 @@
 			(type default)
 		)
 		(uuid "f735a500-d0f2-4fce-b173-4114dd7ac2b5")
+	)
+	(label "5V_BUCK"
+		(at 175.9 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b4a80e3-5dcc-4659-b0b6-04b8b95f31d4")
+	)
+	(label "OVLO"
+		(at 238.76 90.17 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4cbdc588-7011-471f-9017-0dbfdcb71ddf")
 	)
 	(label "V_IN_F"
 		(at 106.86 59.69 0)
@@ -6174,6 +5758,16 @@
 			(justify left bottom)
 		)
 		(uuid "5a962515-a9f8-4d86-b2b4-54a19939f368")
+	)
+	(label "V_IN_P"
+		(at 144.78 72.39 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f40f3f2-4a36-4253-b27c-4f708cfc31c3")
 	)
 	(label "PWR_GATE"
 		(at 123.19 67.31 0)
@@ -6186,7 +5780,7 @@
 		(uuid "6833023a-d48d-4c38-a213-fcf2963a8115")
 	)
 	(label "V_IN_SW"
-		(at 148.59 59.69 0)
+		(at 147.7 59.69 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6194,16 +5788,6 @@
 			(justify left bottom)
 		)
 		(uuid "6bbade35-2ccd-43a2-938a-e833ee88f0f3")
-	)
-	(label "V_IN_SW"
-		(at 149.86 76.2 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "872716cc-852f-4eda-a3e4-bd68181f7737")
 	)
 	(label "V_IN_RAW"
 		(at 78.06 59.69 0)
@@ -6214,6 +5798,26 @@
 			(justify left bottom)
 		)
 		(uuid "d9ccbba1-1386-46e7-a0ed-53298db4eccc")
+	)
+	(label "5V_BUCK"
+		(at 238.76 82.55 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec8a3ce5-d4d6-47c8-8384-e105e5f6f583")
+	)
+	(label "OVLO"
+		(at 195.58 69.85 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef430d54-8639-45cb-9778-93983c3518ec")
 	)
 	(label "V_IN_P"
 		(at 128.27 59.69 0)
@@ -6456,153 +6060,6 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
 					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MyParts:0402WGF6802TCE")
-		(at 152.4 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0cc09c1f-6d46-41b6-a808-07f8cbc6519b")
-		(property "Reference" "R68"
-			(at 154.016 85.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "68kΩ"
-			(at 154.016 87.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MyParts:RESC1005X40N"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF6802TCE.pdf"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 68kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF6802TCE"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" "50V"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C36871"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD 0402"
-			(at 152.4 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "415ba937-d318-4791-9b4e-0c2503889fdb")
-		)
-		(pin "2"
-			(uuid "5f994a61-63f0-4c76-b741-8383521d5ef5")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -7056,7 +6513,7 @@
 				)
 			)
 		)
-		(property "Value" "6.3A"
+		(property "Value" "2.5A"
 			(at 95.25 64.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7143,7 +6600,7 @@
 				)
 			)
 		)
-		(property "Fuse" "Littelfuse 021806.3MXP (5x20 mm 6.3A, LCSC C142706)"
+		(property "Fuse" "Littelfuse 021802.5MXP (5x20 mm 2.5A, LCSC C142705)"
 			(at 95.25 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7165,7 +6622,7 @@
 				)
 			)
 		)
-		(property "Interrupting Rating" "63A @ 250VAC"
+		(property "Interrupting Rating" "35A @ 250VAC"
 			(at 95.25 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7328,8 +6785,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:CL05B104KO5NNNC")
-		(at 160.02 81.28 270)
+		(lib_id "MyParts:RT0402BRD07102KL")
+		(at 241.3 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7337,9 +6794,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "24734dc7-ca2b-4457-bd7e-0249bf461998")
-		(property "Reference" "C71"
-			(at 162.65 80.28 90)
+		(uuid "26b15487-430e-4104-a7ea-ba68951ab779")
+		(property "Reference" "R74"
+			(at 242.916 85.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7349,8 +6806,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 162.65 82.28 90)
+		(property "Value" "102kΩ"
+			(at 242.916 87.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7360,8 +6817,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MyParts:CAPC1005X55N"
-			(at 160.02 81.28 90)
+		(property "Footprint" "MyParts:RESC1005X40N"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7371,8 +6828,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/CL05B104KO5NNNC.pdf"
-			(at 160.02 81.28 90)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/RT0402BRD07102KL.pdf"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7382,8 +6839,8 @@
 				)
 			)
 		)
-		(property "Description" "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 160.02 81.28 90)
+		(property "Description" "-55℃~+155℃ 102kΩ 50V 62.5mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7393,8 +6850,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SAMSUNG"
-			(at 160.02 81.28 90)
+		(property "Manufacturer" "YAGEO"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7404,8 +6861,8 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 160.02 81.28 90)
+		(property "Tolerance" "±0.1%"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7415,8 +6872,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1525"
-			(at 160.02 81.28 90)
+		(property "MPN" "RT0402BRD07102KL"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,8 +6883,8 @@
 				)
 			)
 		)
-		(property "Tolerance" "±10%"
-			(at 160.02 81.28 90)
+		(property "Voltage Rating" "50V"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7437,8 +6894,8 @@
 				)
 			)
 		)
-		(property "Voltage Rating" "16V"
-			(at 160.02 81.28 90)
+		(property "LCSC Part" "C852473"
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7449,7 +6906,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0402"
-			(at 160.02 81.28 90)
+			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7460,93 +6917,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "a57528e4-f372-4c00-981d-b78d2e705700")
+			(uuid "dd27ed31-8cfc-4551-8351-69dabfca6b9f")
 		)
 		(pin "2"
-			(uuid "4bbe5dca-d652-4c40-be1e-bb21e0c9603a")
+			(uuid "7917f29f-6aaf-40cb-9145-318f91d54ee6")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "C71")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 182.88 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26c2380c-7aea-4e9f-9c52-9c2bd172b568")
-		(property "Reference" "#PWR165"
-			(at 182.88 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 103.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6e896d5e-c62b-4fd1-b478-2d2d7568234a")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR165")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -7925,6 +7304,153 @@
 		)
 	)
 	(symbol
+		(lib_id "MyParts:RT0402BRD0728KL")
+		(at 241.3 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32211473-88ed-4e1e-aad5-46490d2e43d8")
+		(property "Reference" "R75"
+			(at 242.916 92.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "28kΩ"
+			(at 242.916 94.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MyParts:RESC1005X40N"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/RT0402BRD0728KL.pdf"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 28kΩ 50V 63mW Thin Film Resistor ±0.1% ±25ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±0.1%"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0402BRD0728KL"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C852686"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD 0402"
+			(at 241.3 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3c537fb-034a-4221-a008-4c0d1ea27947")
+		)
+		(pin "2"
+			(uuid "fb5a0db9-9dde-45dd-92f0-009d536da820")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
+					(reference "R75")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MyParts:SS-12F49-G050")
 		(at 132.08 85.09 180)
 		(unit 1)
@@ -8273,153 +7799,6 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:SA11AM101A19R15XXX")
-		(at 162.56 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a0070af-4924-4dd4-8bfc-3b059bd24b51")
-		(property "Reference" "C15"
-			(at 165.446 62.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF"
-			(at 165.446 64.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MyParts:CAPMP7343X310N"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C135491.html"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+105℃ 100uF 15mΩ@100kHz 2000hrs@105℃ 2.5A@100kHz 10V Polarized Polymer ±20% SMD,7.3x4.3mm Polymer Aluminum Capacitors ROHS"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SA11AM101A19R15XXX"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" "10V"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AISHI"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C135491"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD EIA-7343 (D case)"
-			(at 162.56 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d7f0e49-4acd-4537-a48f-bfc0930ca755")
-		)
-		(pin "2"
-			(uuid "a053948c-fdc9-49f3-9c4b-6bdc907b5711")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 204.47 87.63 0)
 		(unit 1)
@@ -8498,7 +7877,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:SI7137DP-T1-GE3")
+		(lib_id "MyParts:SQJ457EP-T1_GE3")
 		(at 121.92 62.23 90)
 		(unit 1)
 		(body_style 1)
@@ -8518,7 +7897,7 @@
 				)
 			)
 		)
-		(property "Value" "SI7137DP"
+		(property "Value" "SQJ457EP"
 			(at 121.92 55.245 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8528,7 +7907,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:SON127P615X515X120-9N"
+		(property "Footprint" "MyParts:TO127P615X114-5N"
 			(at 116.84 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8539,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/mosfets_vishay-intertech-si7137dp-t1-ge3_C784367.html"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/SQJ457EP-T1_GE3.pdf"
 			(at 114.3 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8550,7 +7929,7 @@
 				)
 			)
 		)
-		(property "Description" "P-channel MOSFET 20V 60A 2.5mOhm@4.5V TrenchFET Gen III, PowerPAK SO-8 (5x6)"
+		(property "Description" "P-channel MOSFET -60V 36A 25mOhm@-10V 35mOhm@-4.5V, Vgs +/-20V, AEC-Q101, PowerPAK SO-8L"
 			(at 111.76 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8572,7 +7951,7 @@
 				)
 			)
 		)
-		(property "MPN" "SI7137DP-T1-GE3"
+		(property "MPN" "SQJ457EP-T1_GE3"
 			(at 121.92 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8583,7 +7962,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C784367"
+		(property "LCSC Part" "C511548"
 			(at 121.92 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8594,7 +7973,7 @@
 				)
 			)
 		)
-		(property "Pkg Type" "SMD PowerPAK SO-8 5x6"
+		(property "Pkg Type" "SMD PowerPAK SO-8L"
 			(at 121.92 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8620,304 +7999,10 @@
 		(pin "5"
 			(uuid "72d35068-68be-4a48-b48f-3ae7b3f6bf0f")
 		)
-		(pin "6"
-			(uuid "ff456511-0325-4b97-baae-1c9073e4d437")
-		)
-		(pin "7"
-			(uuid "94f02e7b-6610-4eae-8d08-bbc3fa13bef1")
-		)
-		(pin "8"
-			(uuid "901d98a3-ac92-45b4-8092-eea10fe91159")
-		)
-		(pin "9"
-			(uuid "4dce4f63-ac79-42d6-9743-8738f78fb47e")
-		)
 		(instances
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MyParts:TPS3700DDCR")
-		(at 182.88 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65b6264e-b0fb-419e-967d-a03844c8b666")
-		(property "Reference" "U24"
-			(at 182.88 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS3700DDCR"
-			(at 182.88 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "MyParts:SOT95P280X110-6N"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/TPS3700DDCR.pdf"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Window comparator for over/undervoltage detection, 1.8V-18V, 400mV threshold 1% over temperature, 5.5mV hysteresis, open-drain outputs, SOT-23-6"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TI"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPS3700DDCR"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C33002"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD SOT-23-6"
-			(at 182.88 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca824848-385a-482e-bdea-48487a866d05")
-		)
-		(pin "2"
-			(uuid "9830e9ea-7824-41fd-b4e1-a69cd74d8c06")
-		)
-		(pin "3"
-			(uuid "64673a0a-feda-4c7a-adbe-b6b67ee85dbd")
-		)
-		(pin "4"
-			(uuid "ad2ef75f-1fda-45c7-adef-98ac83069eb3")
-		)
-		(pin "5"
-			(uuid "b0ee5a3a-7874-43e9-9db2-d2d9a4abc9c4")
-		)
-		(pin "6"
-			(uuid "0c8ef663-4110-4390-9851-1f008f507729")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "U24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MyParts:0402WGF5101TCE")
-		(at 152.4 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "682c8409-221b-4a93-ae5b-8ce424be7e88")
-		(property "Reference" "R69"
-			(at 154.016 92.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1kΩ"
-			(at 154.016 94.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MyParts:RESC1005X40N"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF5101TCE.pdf"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF5101TCE"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" "50V"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C25905"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD 0402"
-			(at 152.4 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "371ae388-8e1e-4729-8c41-c02e448ea333")
-		)
-		(pin "2"
-			(uuid "7699281f-d6c6-4d2f-88bf-616d55102266")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -9296,19 +8381,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 195.58 69.85 0)
+		(lib_id "MyParts:BZT52C15")
+		(at 137.16 72.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7c8ef716-b319-4ca6-b856-a1354b422600")
-		(property "Reference" "#PWR157"
-			(at 195.58 76.2 0)
-			(hide yes)
+		(uuid "7d24cd39-1211-441e-82ff-be9b5ff90883")
+		(property "Reference" "D16"
+			(at 134.8 69.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9317,9 +8401,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 195.58 75.85 0)
-			(hide yes)
+		(property "Value" "BZT52C15"
+			(at 140.9 69.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9328,8 +8411,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 195.58 69.85 0)
+		(property "Footprint" "MyParts:SOD3716X135N"
+			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9339,8 +8422,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 195.58 69.85 0)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/BZT52C15.pdf"
+			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9350,8 +8433,63 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 69.85 0)
+		(property "Description" "-55℃~+150℃ 350mW 14.25V~15.75V 15V 30Ω SOD-123 Zener Diodes ROHS"
+			(at 137.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 137.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZT52C15"
+			(at 137.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19077412"
+			(at 137.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_1" "BZT52C15"
+			(at 137.16 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD SOD-123"
+			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9362,12 +8500,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "2e12e77b-4e0e-4682-bcfe-b097d136d0cb")
+			(uuid "c684af0e-5b58-4985-8fd9-e530f26a7078")
+		)
+		(pin "2"
+			(uuid "0cc13b40-19d9-4933-a054-3cb681fd8178")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR157")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -9452,7 +8593,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:0402WGF9100TCE")
+		(lib_id "MyParts:0402WGF1051TCE")
 		(at 207.01 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -9473,7 +8614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "910Ω"
+		(property "Value" "1.05kΩ"
 			(at 208.626 87.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9495,7 +8636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF9100TCE.pdf"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF1051TCE.pdf"
 			(at 207.01 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9506,7 +8647,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 910Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1.05kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 207.01 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9539,7 +8680,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF9100TCE"
+		(property "MPN" "0402WGF1051TCE"
 			(at 207.01 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9561,7 +8702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C44933"
+		(property "LCSC Part" "C474080"
 			(at 207.01 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9593,162 +8734,6 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
 					(reference "R70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 170.18 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "89009902-87fe-46e0-8e4c-ef8b7844a367")
-		(property "Reference" "#PWR164"
-			(at 170.18 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.18 101.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e43cb760-8ac0-4b99-9dec-6e33775ffc11")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 152.4 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ca3aaae-e6de-4db9-854a-b8b8dd548ca0")
-		(property "Reference" "#PWR163"
-			(at 152.4 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 152.4 103.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "932a999e-426e-4c24-9a6d-6c4767425938")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR163")
 					(unit 1)
 				)
 			)
@@ -9833,40 +8818,18 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:SMCJ6.0A")
-		(at 154.94 64.77 270)
+		(lib_id "power:GND")
+		(at 241.3 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8d40a354-5a38-406d-8697-bd0d488b0065")
-		(property "Reference" "D2"
-			(at 152.654 63.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMCJ6.0A"
-			(at 152.654 65.77 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MyParts:DIOM7959X262N"
-			(at 154.94 64.77 90)
+		(uuid "8f64936c-6522-429c-a342-acad4ff6a2b0")
+		(property "Reference" "#PWR175"
+			(at 241.3 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9876,8 +8839,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_brightking-smcj6-0a-tr13_C310065.html"
-			(at 154.94 64.77 90)
+		(property "Value" "GND"
+			(at 241.3 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9887,8 +8850,8 @@
 				)
 			)
 		)
-		(property "Description" "TVS unidirectional 1.5kW, 6V stand-off, 6.67V min breakdown, 10.3V clamp, SMC"
-			(at 154.94 64.77 90)
+		(property "Footprint" ""
+			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9898,8 +8861,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Brightking"
-			(at 154.94 64.77 90)
+		(property "Datasheet" ""
+			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9909,30 +8872,8 @@
 				)
 			)
 		)
-		(property "MPN" "SMCJ6.0A/TR13"
-			(at 154.94 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C310065"
-			(at 154.94 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD SMC (DO-214AB)"
-			(at 154.94 64.77 90)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9943,22 +8884,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "96e7df7d-7511-42b3-94db-3c97e4123d99")
-		)
-		(pin "2"
-			(uuid "cff24b20-f27b-43ef-a1c1-c0199e728bce")
+			(uuid "707f4df2-d463-4005-a0cc-625d34e4178a")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "D2")
+					(reference "#PWR175")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "MyParts:SI7137DP-T1-GE3")
+		(lib_id "MyParts:SQJ457EP-T1_GE3")
 		(at 142.24 62.23 270)
 		(mirror x)
 		(unit 1)
@@ -9979,7 +8917,7 @@
 				)
 			)
 		)
-		(property "Value" "SI7137DP"
+		(property "Value" "SQJ457EP"
 			(at 142.24 55.245 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9989,7 +8927,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyParts:SON127P615X515X120-9N"
+		(property "Footprint" "MyParts:TO127P615X114-5N"
 			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10000,7 +8938,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/mosfets_vishay-intertech-si7137dp-t1-ge3_C784367.html"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/SQJ457EP-T1_GE3.pdf"
 			(at 134.62 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10011,7 +8949,7 @@
 				)
 			)
 		)
-		(property "Description" "P-channel MOSFET 20V 60A 2.5mOhm@4.5V TrenchFET Gen III, PowerPAK SO-8 (5x6)"
+		(property "Description" "P-channel MOSFET -60V 36A 25mOhm@-10V 35mOhm@-4.5V, Vgs +/-20V, AEC-Q101, PowerPAK SO-8L"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10033,7 +8971,7 @@
 				)
 			)
 		)
-		(property "MPN" "SI7137DP-T1-GE3"
+		(property "MPN" "SQJ457EP-T1_GE3"
 			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10044,7 +8982,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C784367"
+		(property "LCSC Part" "C511548"
 			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10055,7 +8993,7 @@
 				)
 			)
 		)
-		(property "Pkg Type" "SMD PowerPAK SO-8 5x6"
+		(property "Pkg Type" "SMD PowerPAK SO-8L"
 			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10080,18 +9018,6 @@
 		)
 		(pin "5"
 			(uuid "18951dd2-0e6d-4fe7-9ac2-0b874049d3bd")
-		)
-		(pin "6"
-			(uuid "45b7ddec-31dc-4c0c-bd07-e0627ce28ccd")
-		)
-		(pin "7"
-			(uuid "56fee164-0b49-40c4-9811-b4de8d97809e")
-		)
-		(pin "8"
-			(uuid "0a38e3eb-3a6f-45e6-8db0-f0598b34d7b3")
-		)
-		(pin "9"
-			(uuid "1f17586d-bf77-4ba6-8612-99a1890a904c")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
@@ -10397,7 +9323,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:CL21B106KPQNNNE")
+		(lib_id "MyParts:CL21A106KAYNNNE")
 		(at 182.88 63.5 270)
 		(unit 1)
 		(body_style 1)
@@ -10440,7 +9366,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${MYPARTS_DATASHEETS}/CL21B106KPQNNNE.pdf"
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/CL21A106KAYNNNE.pdf"
 			(at 182.88 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10451,7 +9377,7 @@
 				)
 			)
 		)
-		(property "Description" "10V 10uF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "25V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 182.88 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10473,7 +9399,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B106KPQNNNE"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 182.88 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10484,7 +9410,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C32635"
+		(property "LCSC Part" "C15850"
 			(at 182.88 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10506,7 +9432,7 @@
 				)
 			)
 		)
-		(property "Voltage Rating" "10V"
+		(property "Voltage Rating" "25V"
 			(at 182.88 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10667,83 +9593,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 177.8 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa8f6b3a-db5b-4135-91d9-f978c7e92070")
-		(property "Reference" "#FLG03"
-			(at 177.8 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 177.8 54.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 177.8 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3d4d547-459b-4306-a1b8-a1f8b98babcb")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#FLG03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MyParts:0402WGF1003TCE")
 		(at 132.08 63.5 0)
 		(unit 1)
@@ -10892,6 +9741,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 116.84 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b09974d6-6c89-4b1c-b7ab-2370a322d1c3")
+		(property "Reference" "#PWR174"
+			(at 116.84 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 116.84 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69a7f74d-c136-481f-873e-f897eed59b98")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
+					(reference "#PWR174")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 195.58 87.63 0)
 		(unit 1)
 		(body_style 1)
@@ -10963,6 +9890,300 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
 					(reference "#PWR158")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MyParts:CC0603KRX7R0BB223")
+		(at 148.59 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0ac4dfa-ebd2-4a77-a366-e22772725688")
+		(property "Reference" "C89"
+			(at 151.22 62.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22nF"
+			(at 151.22 66.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MyParts:CAPC1608X95N"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/CC0603KRX7R0BB223.pdf"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22nF 100V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R0BB223"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C313105"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "100V"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD 0603"
+			(at 148.59 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "730a52de-825a-4f67-b1a0-5f5dca7dcc4a")
+		)
+		(pin "2"
+			(uuid "b91453b4-50d1-49b6-9231-b2cfee8bac33")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
+					(reference "C89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MyParts:0402WGF4702TCE")
+		(at 116.84 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8d510b1-883c-4eab-b8cf-017b7948bf48")
+		(property "Reference" "R73"
+			(at 118.456 75.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47kΩ"
+			(at 118.456 77.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MyParts:RESC1005X40N"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/0402WGF4702TCE.pdf"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "-55℃~+155℃ 47kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF4702TCE"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25792"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD 0402"
+			(at 116.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17bec6ee-13af-4a38-8d04-720266fa833d")
+		)
+		(pin "2"
+			(uuid "750a1afa-9b05-4bf1-abcb-ed7f1e72c8e4")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -11125,162 +10346,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 160.02 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "daa98152-22ca-46ba-93b8-fd4e1131d25a")
-		(property "Reference" "#PWR162"
-			(at 160.02 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 160.02 92.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 160.02 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 160.02 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c4fdc88-f7df-4aa0-a678-bdb97607bc96")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR162")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 162.56 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "deae05b2-1b57-4938-82b6-414752447867")
-		(property "Reference" "TP47"
-			(at 163.83 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 162.56 94.618 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 162.56 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 162.56 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "74331aec-c96d-423e-95c8-42605a2e6688")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "TP47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint_Small")
 		(at 190.5 78.74 0)
 		(unit 1)
@@ -11353,153 +10418,6 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
 					(reference "TP45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MyParts:SA11AM101A19R15XXX")
-		(at 172.72 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e72de81a-2d72-4f1b-a736-67b7df57b14d")
-		(property "Reference" "C16"
-			(at 175.606 62.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF"
-			(at 175.606 64.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MyParts:CAPMP7343X310N"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C135491.html"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+105℃ 100uF 15mΩ@100kHz 2000hrs@105℃ 2.5A@100kHz 10V Polarized Polymer ±20% SMD,7.3x4.3mm Polymer Aluminum Capacitors ROHS"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SA11AM101A19R15XXX"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rating" "10V"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "AISHI"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C135491"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pkg Type" "SMD EIA-7343 (D case)"
-			(at 172.72 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "046c110a-3703-4f1b-a6f5-d06c3eddc635")
-		)
-		(pin "2"
-			(uuid "d362e2f5-1a2e-4c93-b43d-05e67dad66e8")
-		)
-		(instances
-			(project "cm5-servo-dish-controller"
-				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -11706,29 +10624,29 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 154.94 69.85 0)
+		(lib_id "Connector:TestPoint_Small")
+		(at 240.03 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "fb274afa-e662-4162-846d-647a4e0f56c9")
-		(property "Reference" "#PWR050"
-			(at 154.94 76.2 0)
-			(hide yes)
+		(uuid "fefb55c9-3d19-454f-9aa4-5117b432b52a")
+		(property "Reference" "TP55"
+			(at 239.522 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "GND"
-			(at 154.94 75.85 0)
+		(property "Value" "TestPoint_Small"
+			(at 240.03 92.078 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11738,8 +10656,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 154.94 69.85 0)
+		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
+			(at 240.03 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11750,7 +10668,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 69.85 0)
+			(at 240.03 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11760,8 +10678,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 69.85 0)
+		(property "Description" "test point"
+			(at 240.03 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11772,13 +10690,79 @@
 			)
 		)
 		(pin "1"
-			(uuid "6e5055cf-d493-4407-a1c5-7429c1a55529")
+			(uuid "cb636aa0-ac3e-4647-9042-656c59497edf")
 		)
 		(instances
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
-					(reference "#PWR050")
+					(reference "TP55")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 154.94 55.88)
+		(size 20.32 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b5c0a4d2-6e1f-4c3a-9d27-5f8e1a2b3c4d")
+		(property "Sheetname" "buck_5v"
+			(at 154.94 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buck_5v.kicad_sch"
+			(at 154.94 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_IN_SW" input
+			(at 154.94 59.69 180)
+			(uuid "d3967aeb-02d5-44ec-8a2d-8a4d999dee57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "5V_BUCK" output
+			(at 175.26 59.69 0)
+			(uuid "99c713e6-b8a0-4348-b5c6-9df261981c08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/f33f7058-fe78-4de3-afa6-be46a5f18f95"
+					(page "12")
 				)
 			)
 		)

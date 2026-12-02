@@ -28,9 +28,9 @@ board. The CM5, Ethernet, GPS, I2C and header circuits are carried over. These p
 | Encoders, limit switches, E-stop | On the board | Removed. They will be separate CANopen nodes (future boards) |
 | Control loop | In the RoboClaw | In the STM32: it commands drive velocity and reads position over CAN |
 | Module to controller link | UART, CM4 to RoboClaw | UART, CM5 to STM32 (same CM pins, GPIO12/13) |
-| Supply | 12.8 V battery | 5 V DC from an external Mean Well DDR-60L-5, which converts and isolates the 48 V battery. No 48 V on the board |
+| Supply | 12.8 V battery | 24 V DC from an external Mean Well DDR-60L-24, which converts and isolates the 48 V battery. No 48 V on the board |
 | CAN bus | None | One isolated CANopen bus with two RJ45 jacks: J12 to the servo drives, J13 to the dish-side nodes, which it also powers (24 V `CAN_V+`). The isolated side has its own external supply (isolated 48 V to 24 V converter) |
-| 5 V rail | eFuse + AP64500 buck | The 5 V input, through a fuse and two P-channel MOSFETs (reverse polarity, on/off) |
+| 5 V rail | eFuse + AP64500 buck | An on-board LM61460 buck (5.1 V, 6 A) from the 24 V input, after a fuse and two P-channel MOSFETs (reverse polarity, on/off), then a TPS25970 eFuse |
 | Module | CM4 | CM5 |
 | USB | USB 2.0 hub, 2 × USB-A | The CM5's two USB 3.0 ports on a stacked USB 3.0 Type-A connector |
 | USB-C | rpiboot through a mux | rpiboot, wired straight to the CM5 USB 2.0 port |
@@ -40,7 +40,8 @@ board. The CM5, Ethernet, GPS, I2C and header circuits are carried over. These p
 | Sheet | File | Contents |
 |---|---|---|
 | Top | `cm5-servo-dish-controller.kicad_sch` | Block diagram, grounding, mounting holes |
-| power-input | `power-input.kicad_sch` | 5 V terminal, fuse, reverse-polarity and on/off MOSFETs, TVS, bulk capacitors, power LED, design notes |
+| power-input | `power-input.kicad_sch` | 24 V terminal, fuse, reverse-polarity and on/off MOSFETs, the `buck_5v` sheet, eFuse with over-voltage cut-off, power LED, design notes |
+| power-input / buck_5v | `buck_5v.kicad_sch` | 24 V to 5.1 V buck converter (LM61460), input surge clamp and bulk capacitor, output capacitors and clamp |
 | STM32 | `stm32.kicad_sch` | STM32G474RET6, its 3.3 V regulator, crystal, SWD, UART buffers, reset/boot control |
 | STM32 / CAN | `can.kicad_sch` | Isolated CAN transceiver, choke, two RJ45 jacks, termination, 24 V isolated input, `CAN_V+` eFuse and its isolator, 5 V buck for the isolated side |
 | CM5 | `cm5.kicad_sch` | CM5 module |
@@ -55,19 +56,50 @@ Each sheet carries notes explaining its part values.
 
 ### Power
 
-- **Supply:** a Mean Well DDR-60L-5 DIN-rail converter, mounted off the board. It
-  takes the 48 V battery (18–75 V input) and gives 5 V at up to 12 A, isolated to
+- **Supply:** a Mean Well DDR-60L-24 DIN-rail converter, mounted off the board. It
+  takes the 48 V battery (18–75 V input) and gives 24 V at up to 2.5 A, isolated to
   4 kVdc. Its +Vo terminals (3, 4) go to J6 pin 1 and its −Vo terminals (1, 2) to
-  J6 pin 2. The board's load budget is 5 A.
+  J6 pin 2. Leave it at 24 V (it adjusts from 21.6 V to 28 V; the board works from
+  18 V to 28 V). The board's load budget is 5 A at 5 V, which is 1.2 A at J6.
 - **Input:** J6 pluggable terminal block (KF2EDGR-5.08-2P header, same as J11; mating
-  plug KF2EDGK-5.08-2P), F2 (5×20 mm fuse, T6.3A), Q1 and Q2, then the `5V`
-  rail with D2 (SMCJ6.0A surge clamp), C15–C20 (224 µF bulk) and LED3.
-  - Q1 (SI7137DP P-channel MOSFET, 2.5 mΩ) is the reverse-polarity protection. A
-    reversed supply leaves it off: nothing reaches the board and F2 does not blow.
-  - Q2 (a second SI7137DP, back to back with Q1) is the on/off switch, driven by
-    SW1. SW1 switches the board only; the converter stays powered.
-  - TP13 is a bare pad on `V_IN_F` between F2 and Q1, for checking the fuse. TP14
-    is the `5V` rail.
+  plug KF2EDGK-5.08-2P), F2 (5×20 mm fuse, T2.5A), Q1 and Q2, then `V_IN_SW`
+  (24 V after the switch).
+  - Q1 (SQJ457EP P-channel MOSFET, 60 V, 25 mΩ) is the reverse-polarity protection.
+    A reversed supply leaves it off: nothing reaches the board and F2 does not blow.
+  - Q2 (a second SQJ457EP, back to back with Q1) is the on/off switch. R73 pulls
+    both gates down and D16 (15 V zener) limits the gate voltage. SW1 is rated 24 V,
+    so it does not switch the gates to ground: closed, it ties them to the sources
+    (off). SW1 switches the board only; the converter stays powered. C89 (22 nF,
+    gate to drain) slows Q2's switch-on so the input capacitors charge at about
+    2 A rather than tens of amperes.
+  - Surge: with the board switched on, J6 is designed for a surge of up to 15 A
+    (10/1000 µs) from any 24 V supply; it does not rely on the converter's current
+    limit. D15 (SMCJ28A, 1.5 kW) then holds `V_IN_SW` at 40.8 V or less at 60 °C
+    ambient (breakdown voltage rises 0.1 %/°C), under U26's 42 V absolute maximum.
+    A supply or cable run that can deliver more than about 18 A needs its own
+    surge protection ahead of J6. With SW1 off, Q2 is open and blocks the surge up
+    to its 60 V rating.
+  - TP13 is a bare pad on `V_IN_F` between F2 and Q1, for checking the fuse. TP49
+    is `V_IN_SW`. TP52, TP53 and TP54 are U26's feedback node, its internal VCC
+    regulator and its enable divider; TP52 is labelled on the silkscreen, TP53 and
+    TP54 only on the assembly drawing (no room beside U26).
+- **5 V rail** (`buck_5v` sheet): U26 (LM61460, 400 kHz) with L5 (6.8 µH) makes
+  5.10 V (5.04–5.16 V) at up to 6 A from `V_IN_SW`. D15 (SMCJ28A) and C77 (100 µF)
+  are at its input; C86–C88, C15 and C16 (about 340 µF) and D2 (SMCJ6.0A) at its
+  output, `5V_BUCK`. It starts above 17.9 V and stops below 12.9 V at its input.
+  Nothing is adjusted at installation.
+  C83 (boot capacitor) and R79 sit at U26's CBOOT / RBOOT pins, with SW reaching
+  C83 under the chip between VIN2 and RBOOT, as in TI's layout example. U26's
+  PGOOD output (open drain) is unused and left unconnected.
+- **eFuse:** U23 (TPS25970A) connects `5V_BUCK` to the `5V` rail: soft start, a
+  5.47 A current limit (4.97–5.90 A, R70 1.05 kΩ; below U26's 6 A rating), and
+  an over-voltage cut-off at 5.47–5.72 V (R74 / R75, 0.1 %) that
+  disconnects the rail in about a microsecond if the buck fails with its output high.
+  After a trip it may stay off until the 24 V input is cycled. C18–C20,
+  LED3 and the `5V` plane are after it.
+  - Test points: TP44 `5V_BUCK`, TP45 U23 enable, TP46 U23 current monitor
+    (111 mV/A), TP55 U23 over-voltage divider (1.2 V at the trip point), TP14 the `5V` rail (4.94–5.21 V from 5 A down to no load; the CM5
+    needs 4.75–5.25 V), TP12 ground.
 - **Isolated CAN supply:** a second external converter (isolated, 48 V to 24 V,
   15–30 W, part not chosen yet) feeds J11 on the CAN sheet. It powers only the
   isolated bus side: the dish-side nodes through the U19 eFuse (`CAN_V+` on J13
@@ -105,6 +137,10 @@ Each sheet carries notes explaining its part values.
   - The input TVS D8 is the bidirectional SMBJ28CA. The SMBJ28A in the brief is
     unidirectional and would short a reversed supply instead of letting the eFuse
     block it. The output TVS D12 is the SMBJ28A.
+  - F4, a 1.1 A resettable fuse (Littelfuse 1812L110/33MR), sits right after J11
+    and ahead of D8 (not in the brief). It opens a short in the parts that come
+    before the eFuse: D8, C49, and U20 with its input capacitors. It holds 0.63 A
+    at 70 °C, against at most 0.57 A of load.
   - The eFuse control pins are not wired straight to the isolator: SHDN goes
     through a divider (its recommended maximum is 4 V), and FLT through a 47 kΩ
     series resistor, which protects the isolator if the 24 V supply is reversed.
@@ -150,19 +186,20 @@ CM5 GPIO changes from the CM4 board: GPIO23 `MCU_RST`, GPIO24 `MCU_BOOT0`, GPIO2
 
 Check these before layout or ordering:
 
-1. **5 V setting.** The converter's output is adjustable from 4.5 V to 5.5 V. F2, Q1,
-   Q2 and the cable drop about 0.2 V at 5 A. With the board running, adjust the
-   converter until TP14 reads 5.10 V. The CM5 needs 4.75–5.25 V.
+1. **5 V rail.** The rail is regulated on the board, so the converter's setting,
+   the cable and F2 / Q1 / Q2 no longer affect it. On the first board, check TP14
+   (4.94–5.21 V) and TP44 with no load and at full load, and the buck's ripple and
+   load step response. The buck circuit follows TI's data sheet values but has not
+   been simulated or built.
 2. **Supply over-voltage.** The converter is rated for 18–75 V input. If the servo
    drives can pump the 48 V bus above 75 V when braking, fit brake resistors on the
    drives. The 48 V feed to the converter also needs its own fuse, off the board.
 3. **Fuse.** F2 is the fuse holder; the assembler does not fit the fuse. Fit a
-   Littelfuse 021806.3MXP (6.3 A time-lag, glass, LCSC C142706) by hand. It is
-   named in F2's `Fuse` field. Do not fit a larger fuse: the holder is rated 6.3 A.
-   The converter limits its output to 12.6–16.2 A, which is only 2.0 to 2.6 times
-   the fuse rating, so into a short F2 opens slowly (within 2 minutes at 13.2 A)
-   and may not open at 12.6 A. The converter's current limit is the short-circuit
-   protection. Lay out the copper from J6 through F2, Q1 and Q2 for 16 A.
+   Littelfuse 021802.5MXP (2.5 A time-lag, glass, LCSC C142705) by hand. It is
+   named in F2's `Fuse` field. The DDR-60L-24 limits its output to 2.6–3.4 A
+   (constant current), too little to open F2: into a short the converter's own
+   limit protects the wiring, and F2 only opens on a supply that can deliver more.
+   The copper from J6 through F2, Q1 and Q2 is laid out for 3.4 A.
 4. **CM5 module connectors.** J1/J2 are still the Hirose DF40C-100DS-0.4V(51)
    parts from the CM4 board. The CM5 datasheet names Amphenol 10164227-1001A1RLF
    as the mating part, tested to the CM5's higher current.
@@ -182,14 +219,16 @@ Check these before layout or ordering:
    Still low: U13 TPS70933DBVR (10), U22 LTC4311ISC6 (15), U21 LM75BIMX-3 (54),
    U14 STM32G474RET6 (72), J9 FTSH-107-01-L-DV-K-A (173). Recheck stock before
    ordering.
-   The 5 V input parts were checked the same day: Q1/Q2 SI7137DP-T1-GE3 (C784367)
-   and D2 SMCJ6.0A/TR13 (C310065) each had over 100,000 in stock.
+   D2 SMCJ6.0A/TR13 (C310065) had over 100,000 in stock that day. The parts of
+   the 24 V input and the buck (2026-11-29: Q1/Q2 SQJ457EP-T1_GE3 C511548, U26
+   LM61460AANRJRR C2864505, L5 IHLP4040DZER6R8M01 C845080 and the passives) are
+   not in that check: recheck their stock before ordering.
    The USB1 footprint comes from EasyEDA; check it against the Molex drawing
    before layout.
-8. **Net classes** in the project file were updated for the new net names, but the
-   track widths are still the 12 V board's. `/5V` is in the `PWR_3A` class (1.0 mm)
-   and the input nets in `V_IN` (2.0 mm): neither is enough for the 16 A input
-   path in item 3, which needs copper pours.
+8. **Net classes.** `/5V` and `/power-input/5V_BUCK` are in the `PWR_3A` class
+   (1.0 mm) and the 24 V input nets in `V_IN` (2.0 mm, enough for the 3.4 A input).
+   The 6 A paths (buck output, U23, the feed into the `5V` plane) are copper areas
+   on the top layer, not tracks.
    The Ethernet and USB pairs also carry net class flags on the CM5 sheet
    (`ETH_100_OHM`, `USB_90_OHM`), so the target impedance shows on the drawing.
 9. **Drive CAN port isolation** (brief OPEN-1). The DSY-C manual does not say
@@ -265,8 +304,8 @@ Check these before layout or ordering:
 This design added these symbols to `parts/myparts.kicad_sym`, with footprints and
 3D models where the library had none. The 48 V parts among them (`LM5116MHX`,
 `BSC098N10NS5`, `TMPC1265HP-100MG-D`, `RLP25FEGR015`,
-`0402CG331J500NT`, `SS510C`, `SMCJ58A`, `BAV21WS_C2903901`, `BLM31PG121SN1L`) and
-`CA-IS3052G` are no longer used by this board:
+`0402CG331J500NT`, `SS510C`, `SMCJ58A`, `BAV21WS_C2903901`, `BLM31PG121SN1L`),
+`CA-IS3052G` and `SI7137DP-T1-GE3` are no longer used by this board:
 
 | Symbol | Part | LCSC |
 |---|---|---|
@@ -295,15 +334,29 @@ This design added these symbols to `parts/myparts.kicad_sym`, with footprints an
 | `KF2EDGR-5.08-2P` | Pluggable terminal block header, 2-pin, 5.08 mm | C441204 |
 | `SMNR6045-330MT` | 33 µH 1.5 A shielded inductor | C135306 |
 | `SMBJ28CA` / `SMBJ28A` | 28 V TVS, 600 W, SMB, bidirectional / unidirectional | C151259 / C178227 |
+| `SMCJ28A` | 28 V TVS, 1.5 kW, SMC (D15) | C224047 |
+| `PESD5V0S1UL` | Nexperia 5 V unidirectional ESD diode, SOD882 (D6, J8 pin 5); footprint `DIOC1006X50N`, copied from KiCad's `D_SOD-882` | C85402 |
 | `SS210` | 100 V 2 A Schottky, SMA | C14996 |
 | `AJTF222M2GF0200A082E` | 2.2 nF Y1 safety capacitor, 10 mm pitch | C2836435 |
 | `GRM2165C1H472JA01D` | 4.7 nF 50 V C0G capacitor, 0805 | C77063 |
+| `LM61460AANRJRR` | 36 V 6 A buck converter, VQFN-HR-14 | C2864505 |
+| `SQJ457EP-T1_GE3` | 60 V P-channel MOSFET, 25 mΩ at 10 V, PowerPAK SO-8L | C511548 |
+| `IHLP4040DZER6R8M01` | 6.8 µH 8 A shielded inductor, 10 × 10 mm | C845080 |
+| `RT0402BRD07102KL` / `RT0402BRD0724K9L` / `RT0402BRD0728KL` | 102 kΩ / 24.9 kΩ / 28 kΩ 0.1 % resistors, 0402 | C852473 / C852664 / C852686 |
+| `0402WGF3302TCE` | 33 kΩ resistor, 0402 | C25779 |
+| `0402CG330J500NT` | 33 pF C0G capacitor, 0402 | C1562 |
+| `TPS2557DRBR` | 5 A USB power switch, 22 mΩ, VSON-8 (U6; U27 on J3 pin 7; the AP22653 U6 replaces stays in the library) | C130056 |
+| `0402WGF5102TCE` | 51 kΩ resistor, 0402 (R9) | C25794 |
 | `TCC0402X7R224K250AT` | 220 nF 25 V capacitor, 0402 | C915854 |
 | `CL10B104KC8NNNC` | 100 nF 100 V capacitor, 0603 | C15725 |
 | `1206W4F604JT5E` / `1206W4F0000T5E` | 60.4 Ω 0.25 W / 0 Ω resistor, 1206 | C57572 / C17888 |
 | `0603WAF2493T5E` / `0603WAF0000T5E` | 249 kΩ / 0 Ω resistor, 0603 | C22918 / C21189 |
 | `0402WGF330JTCE`, `0402WGF2402TCE`, `0402WGF3002TCE`, `0402WGF1183TCE` | 33 Ω, 24 kΩ, 30 kΩ, 118 kΩ resistors, 0402 | C25105, C25769, C25776, C25748 |
 | `0402WGF220JTCE` | 22 Ω resistor, 0402 (I2C series resistors R62, R63) | C25092 |
+| `0402WGF1051TCE` | 1.05 kΩ resistor, 0402 (R70, U23 current limit) | C474080 |
+| `0402WGF1473TCE` | 147 kΩ resistor, 0402 (R83, U27 current limit) | C64171 |
+| `CL21A106KAYNNNE` | 10 µF 25 V X5R capacitor, 0805 (C17, U23 input) | C15850 |
+| `CC0603KRX7R0BB223` | 22 nF 100 V X7R capacitor, 0603 (C89, Q2 gate to drain) | C313105 |
 | `CL05A475MP5NRNC_ALT` / `CL10A106KP8NNNC_ALT` | 4.7 µF 10 V capacitor, 0402 / 10 µF 10 V capacitor, 0603 (C67, C66) | C23733 / C19702 |
 
 It also renamed the footprint `SW-SMD_DSHP02TSGER` to `SOP127P835X250-4N` in
@@ -328,6 +381,43 @@ Expected result: `Found 0 violations`.
 
 Not started. The reference board is a 4-layer, 150 × 90 mm PCB assembled by JLCPCB
 with LCSC part numbers; this board is expected to follow it.
+
+### Impedance control
+
+Order the board with impedance control. The Ethernet, USB and GPS RF traces were
+sized for the stack-up in the board file, and their impedance depends on it:
+
+| Layer | Thickness | Use |
+|---|---|---|
+| F.Cu | 35 µm | Ethernet, USB and RF_IN routing |
+| Dielectric | 0.1 mm, εr 4.5 | |
+| In1.Cu | 35 µm | GND plane (reference for F.Cu) |
+| Core | 1.24 mm, εr 4.5 | |
+| In2.Cu | 35 µm | 5V plane, with a GND area under the USB3_1 pairs (reference for B.Cu) |
+| Dielectric | 0.1 mm, εr 4.5 | |
+| B.Cu | 35 µm | USB routing (and 4 mm of Ethernet) |
+
+Give the fab these targets:
+
+| Net class | Nets | Target | Drawn width / gap | Solved |
+|---|---|---|---|---|
+| `USB_90_OHM` | USB2, USB3_0_*, USB3_1_* | 90 Ω differential | 0.15 / 0.15 mm | 83 Ω |
+| `ETH_100_OHM` | EP0–EP3 | 100 Ω differential | 0.11 / 0.13 mm | 91 Ω |
+| `RF_50_OHM` | /GPS/RF_IN | 50 Ω single-ended | 0.14 mm | 50 Ω |
+
+The solved values are from Tomachie's HSSI impedance check (2026-12-02), which
+solves the drawn copper on this stack-up. They are all inside ±10 %, but the USB and
+Ethernet pairs sit near the low end. The solve also leaves out solder mask, which
+lowers them a little more. On an impedance-controlled order the fab adjusts the
+trace widths to its own stack-up to hit the targets.
+
+The dielectric between each outer layer and its plane must be about 0.1 mm. JLCPCB's
+3313 prepreg matches. Their 7628 prepreg is about 0.2 mm, which would put the USB
+pairs above 100 Ω.
+
+On the first boards, plug a USB 3 drive into each USB1 port and run `lsusb -t`: both
+ports should show `5000M`. USBC1 is USB 2.0 only and should show `480M` on
+whichever end is the host.
 
 ## STM32
 

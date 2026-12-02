@@ -619,7 +619,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.18,
+        "track_width": 0.14,
         "tuning_profile": "",
         "via_diameter": 0.5,
         "via_drill": 0.3,
@@ -865,12 +865,12 @@
         "pattern": "/5V"
       },
       {
-        "netclass": "VBUS",
-        "pattern": "/CM5/usb/VBUS"
+        "netclass": "PWR_3A",
+        "pattern": "/power-input/5V_BUCK"
       },
       {
         "netclass": "VBUS",
-        "pattern": "/CM5/usb/USB_5V2"
+        "pattern": "/CM5/usb/VBUS"
       },
       {
         "netclass": "PWR_1A",
@@ -887,6 +887,14 @@
       {
         "netclass": "PWR_1A",
         "pattern": "/STM32/CAN/24V_ISO_IN"
+      },
+      {
+        "netclass": "PWR_1A",
+        "pattern": "/STM32/CAN/24V_ISO_RAW"
+      },
+      {
+        "netclass": "PWR_1A",
+        "pattern": "/CM5/CM5_Connectors/5V_OUT"
       },
       {
         "netclass": "PWR_1A",
@@ -1079,8 +1087,8 @@
       "I2C"
     ],
     [
-      "00436c56-b892-40a5-b1ff-eeab7b8d2108",
-      "usb_vbus"
+      "b5c0a4d2-6e1f-4c3a-9d27-5f8e1a2b3c4d",
+      "buck_5v"
     ]
   ],
   "text_variables": {},

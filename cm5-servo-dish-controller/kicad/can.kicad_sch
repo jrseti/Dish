@@ -3320,6 +3320,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MyParts:1812L110_33MR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1812L110/33MR"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:FUSC4532X200N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/1812L110_33MR.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C142747"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "1812L110/33MR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 1812"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1812L110_33MR_0_1"
+				(rectangle
+					(start -3.3 0.76)
+					(end 3.3 -0.76)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MyParts:ACT45B-510-2P-TL003"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9877,7 +10032,7 @@
 	)
 	(text "+24 V\nGND_ISO"
 		(exclude_from_sim no)
-		(at 49.53 177.9 0)
+		(at 34.29 177.9 0)
 		(effects
 			(font
 				(size 1 1)
@@ -9941,7 +10096,7 @@
 		)
 		(uuid "cbd11ed3-b8bb-54b3-b84e-9526a96535a9")
 	)
-	(text "J11: 24 V from the external isolated Mean Well 48 V to 24 V converter. Its -V output stays floating: no bond to PE or to board GND.\nD8 SMBJ28CA (28 V stand-off, 45 V clamp) is bidirectional, so a reversed supply is blocked by U19 and not shorted by the TVS.\nU19 TPS26600 eFuse: current limit 12 / R43 = 0.5 A with auto-retry (MODE to RTN). Under-voltage lock-out 8.6 V rising / 8.0 V falling,\nover-voltage cut-off 34.4 V rising / 31.8 V falling (R40, R41, R42). C55 ramps CAN_V+ in about 42 ms: about 60 mA inrush into C56 + C57.\nEFUSE_RTN is the eFuse control reference (R42, R43, C55, MODE, pad). Do not join it to GND_ISO: that defeats the reverse-polarity protection.\nSHDN: R47 / R46 divide the 5 V isolator output to 3.3 V (pin limit 4 V); low = off. With U18 unpowered R46 holds the eFuse off.\nFLT: open drain, R48 pull-up. R50 limits the current into U18 if J11 is reversed (FLT can then follow RTN negative). IMON not used.\nC56 / C57: bulk capacitance on CAN_V+. Every part on the 24 V nets is rated for the 45 V clamp (100 V capacitors, 60 V eFuse).\nLED7 + R53: CAN_V+ on (2 mA). Test points for a fixture: TP34 drives the LED anode, TP32 pulls UVLO low to hold U19 off."
+	(text "J11: 24 V from the external isolated Mean Well 48 V to 24 V converter. Its -V output stays floating: no bond to PE or to board GND.\nF4 1812L110/33MR PPTC ahead of everything else: it opens a short in D8, C49, C60 or U20, which sit before U19. Hold 1.10 A at 20 C,\n0.63 A at 70 C, 0.50 A at 85 C (Littelfuse table); trip 1.95 A; 33 V once tripped. Load 0.57 A at most (U19 limit 0.545 A + U20).\nD8 SMBJ28CA (28 V stand-off, 45 V clamp) is bidirectional, so a reversed supply is blocked by U19 and not shorted by the TVS.\nU19 TPS26600 eFuse: current limit 12 / R43 = 0.5 A with auto-retry (MODE to RTN). Under-voltage lock-out 8.6 V rising / 8.0 V falling,\nover-voltage cut-off 34.4 V rising / 31.8 V falling (R40, R41, R42). C55 ramps CAN_V+ in about 42 ms: about 60 mA inrush into C56 + C57.\nEFUSE_RTN is the eFuse control reference (R42, R43, C55, MODE, pad). Do not join it to GND_ISO: that defeats the reverse-polarity protection.\nSHDN: R47 / R46 divide the 5 V isolator output to 3.3 V (pin limit 4 V); low = off. With U18 unpowered R46 holds the eFuse off.\nFLT: open drain, R48 pull-up. R50 limits the current into U18 if J11 is reversed (FLT can then follow RTN negative). IMON not used.\nC56 / C57: bulk capacitance on CAN_V+. Every part on the 24 V nets is rated for the 45 V clamp (100 V capacitors, 60 V eFuse).\nLED7 + R53: CAN_V+ on (2 mA). Test points for a fixture: TP34 drives the LED anode, TP32 pulls UVLO low to hold U19 off."
 		(exclude_from_sim no)
 		(at 22.86 217.17 0)
 		(effects
@@ -10013,6 +10168,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "07ed126e-bfe6-5015-bb3a-260dcc7fb3eb")
+	)
+	(junction
+		(at 78.74 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0faaf041-8798-4aaf-995c-bc836983621c")
 	)
 	(junction
 		(at 45.72 39.37)
@@ -10105,12 +10266,6 @@
 		(uuid "3624ba84-1cf9-5319-b2db-0d27bad1f652")
 	)
 	(junction
-		(at 78.74 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "373eab11-e000-5062-a774-1eab9dd412c7")
-	)
-	(junction
 		(at 92.71 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10189,12 +10344,6 @@
 		(uuid "6eb54fd9-298d-5e02-a6a4-91f037382a02")
 	)
 	(junction
-		(at 71.12 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71e9524e-f7e5-5357-8a4f-45d022b76a40")
-	)
-	(junction
 		(at 125.73 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10235,6 +10384,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7f8bf6d2-a3a3-5a09-b0f7-1cd40bc4447a")
+	)
+	(junction
+		(at 99.06 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81327268-0ac3-4b00-b26f-b1163933e08e")
 	)
 	(junction
 		(at 273.05 62.23)
@@ -10291,10 +10446,22 @@
 		(uuid "9eb9cfdc-3bdc-5a53-a9d1-805b64eabab9")
 	)
 	(junction
+		(at 85.09 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ee75fc6-5952-4352-967c-a45f44f13b86")
+	)
+	(junction
 		(at 335.28 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9ef0e205-1d59-5c86-9850-e440e3ea440f")
+	)
+	(junction
+		(at 78.74 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f154759-f880-438f-970c-4d91ec6535c1")
 	)
 	(junction
 		(at 340.36 64.77)
@@ -10403,12 +10570,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dded706a-28fe-4c70-bd07-fd71ca866a94")
-	)
-	(junction
-		(at 78.74 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e355f6ba-f21a-5b51-a916-73f1d61e8027")
 	)
 	(junction
 		(at 289.56 179.07)
@@ -10602,6 +10763,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 193.04) (xy 68.58 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c5b0094-6e18-4e19-84b0-0c0bb53c91bc")
+	)
+	(wire
+		(pts
 			(xy 218.44 64.77) (xy 243.84 64.77)
 		)
 		(stroke
@@ -10682,6 +10853,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 179.07) (xy 78.74 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15cb9f0d-37f8-46ba-aac0-f4697c3366b2")
+	)
+	(wire
+		(pts
 			(xy 121.92 179.07) (xy 124.46 179.07)
 		)
 		(stroke
@@ -10689,16 +10870,6 @@
 			(type default)
 		)
 		(uuid "16fb30cd-ef77-5fc5-b5c8-b03161294048")
-	)
-	(wire
-		(pts
-			(xy 78.74 179.07) (xy 92.71 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "175db420-452d-58e9-8dd1-1037a323c6eb")
 	)
 	(wire
 		(pts
@@ -10752,6 +10923,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 179.07) (xy 99.06 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d134cb9-40d7-4fce-820f-4ca7ace317f9")
+	)
+	(wire
+		(pts
 			(xy 201.93 62.23) (xy 213.36 62.23)
 		)
 		(stroke
@@ -10759,16 +10940,6 @@
 			(type default)
 		)
 		(uuid "1e45df46-8d8d-5828-9f63-035839ce6f58")
-	)
-	(wire
-		(pts
-			(xy 71.12 179.07) (xy 78.74 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "213115f6-28dc-52ff-9219-2164c17a6fcb")
 	)
 	(wire
 		(pts
@@ -10932,6 +11103,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 179.07) (xy 66.04 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34173255-407c-46bc-8494-d9f01256ccee")
+	)
+	(wire
+		(pts
 			(xy 213.36 62.23) (xy 248.92 62.23)
 		)
 		(stroke
@@ -10992,16 +11173,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 179.07) (xy 71.12 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b18b456-f313-542a-b448-3f0c54ccb59a")
-	)
-	(wire
-		(pts
 			(xy 143.51 72.39) (xy 153.67 72.39)
 		)
 		(stroke
@@ -11039,16 +11210,6 @@
 			(type default)
 		)
 		(uuid "3dfc2d38-a783-5c75-a50f-9487acc9400e")
-	)
-	(wire
-		(pts
-			(xy 78.74 186.69) (xy 78.74 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eeac3d9-590f-5874-a6e2-c5f9790aacde")
 	)
 	(wire
 		(pts
@@ -11172,6 +11333,26 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 187.96) (xy 78.74 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cac095c-d677-4394-952d-81ffdb12e432")
+	)
+	(wire
+		(pts
+			(xy 78.74 193.04) (xy 83.82 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf4bfd5-d401-4f1a-94c9-cd16614e3700")
+	)
+	(wire
+		(pts
 			(xy 379.73 92.71) (xy 391.16 92.71)
 		)
 		(stroke
@@ -11292,6 +11473,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 179.07) (xy 78.74 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf1aaac-2181-4701-9155-b1a02bdf4d60")
+	)
+	(wire
+		(pts
 			(xy 114.3 194.31) (xy 114.3 189.23)
 		)
 		(stroke
@@ -11372,16 +11563,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 181.61) (xy 68.58 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "671f0647-519a-5445-975b-abd5a0d21b6d")
-	)
-	(wire
-		(pts
 			(xy 201.93 67.31) (xy 204.47 67.31)
 		)
 		(stroke
@@ -11409,6 +11590,16 @@
 			(type default)
 		)
 		(uuid "6d2f1d9e-b35b-526d-acac-0c1cf821958a")
+	)
+	(wire
+		(pts
+			(xy 78.74 179.07) (xy 85.09 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d87242a-cb39-4c60-8c6b-535b716fc637")
 	)
 	(wire
 		(pts
@@ -11792,16 +11983,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 179.07) (xy 104.14 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1b8aced-ad1b-5961-a77a-18265b9ce874")
-	)
-	(wire
-		(pts
 			(xy 92.71 59.69) (xy 92.71 62.23)
 		)
 		(stroke
@@ -11962,6 +12143,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 179.07) (xy 92.71 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae8df353-192e-4915-bda6-ac09c44abdbf")
+	)
+	(wire
+		(pts
 			(xy 330.2 184.15) (xy 332.74 184.15)
 		)
 		(stroke
@@ -12112,6 +12303,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 179.07) (xy 104.14 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c13cf1b8-2fab-4af8-968a-bb7753192a23")
+	)
+	(wire
+		(pts
 			(xy 45.72 39.37) (xy 59.69 39.37)
 		)
 		(stroke
@@ -12162,16 +12363,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 181.61) (xy 68.58 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca064c3a-a766-5e46-864f-1ce70fa6f245")
-	)
-	(wire
-		(pts
 			(xy 149.86 212.09) (xy 149.86 201.93)
 		)
 		(stroke
@@ -12219,6 +12410,16 @@
 			(type default)
 		)
 		(uuid "ce9aa23d-a3b7-5ab3-afb0-f70fd65b99f5")
+	)
+	(wire
+		(pts
+			(xy 49.53 181.61) (xy 53.34 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee05672-53dd-44fc-ae4a-32f0a725202a")
 	)
 	(wire
 		(pts
@@ -12322,13 +12523,13 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 193.04) (xy 78.74 193.04)
+			(xy 53.34 181.61) (xy 53.34 193.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dffcef48-e5ec-542f-affa-168c5b56290e")
+		(uuid "db77368f-ca34-4984-910d-9bf131c7573c")
 	)
 	(wire
 		(pts
@@ -12612,7 +12813,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 193.04) (xy 83.82 193.04)
+			(xy 73.66 193.04) (xy 78.74 193.04)
 		)
 		(stroke
 			(width 0)
@@ -16154,6 +16355,16 @@
 		)
 		(uuid "e4b265e0-16ca-55f7-8f87-f2906a915b9f")
 	)
+	(label "24V_ISO_RAW"
+		(at 50.8 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee319bd5-8940-4588-8d36-e48c3cf4abe6")
+	)
 	(hierarchical_label "CAN_TX"
 		(shape input)
 		(at 33.02 54.61 180)
@@ -16299,7 +16510,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:KF2EDGR-5.08-2P")
-		(at 60.96 180.34 0)
+		(at 45.72 180.34 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16310,7 +16521,7 @@
 		(dnp no)
 		(uuid "0202d3c2-978b-56a1-9363-cee6eab8210e")
 		(property "Reference" "J11"
-			(at 60.96 174.34 0)
+			(at 45.72 174.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16320,7 +16531,7 @@
 			)
 		)
 		(property "Value" "KF2EDGR-5.08-2P"
-			(at 60.96 186.34 0)
+			(at 45.72 186.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16330,7 +16541,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:KEFA_KF2EDGR-5.08-2P"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16341,7 +16552,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/KF2EDGR-5.08-2P.pdf"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16352,7 +16563,7 @@
 			)
 		)
 		(property "Description" "-40℃~+105℃ 1x2P 300V 5.08mm Green pluggable terminal block header, right angle, open ends. Mating plug KF2EDGK-5.08-2P"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16363,7 +16574,7 @@
 			)
 		)
 		(property "Manufacturer" "KEFA"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16374,7 +16585,7 @@
 			)
 		)
 		(property "MPN" "KF2EDGR-5.08-2P"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16385,7 +16596,7 @@
 			)
 		)
 		(property "LCSC Part" "C441204"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16396,7 +16607,7 @@
 			)
 		)
 		(property "Pkg Type" "THT Pluggable terminal block 1x2 P5.08"
-			(at 60.96 180.34 0)
+			(at 45.72 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18227,7 +18438,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 71.12 179.07 0)
+		(at 85.09 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18237,7 +18448,7 @@
 		(dnp no)
 		(uuid "288b6508-5231-5c83-a3aa-fbfb4ab64b1e")
 		(property "Reference" "#FLG08"
-			(at 71.12 185.42 0)
+			(at 85.09 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18248,7 +18459,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 71.12 174.07 0)
+			(at 85.09 174.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18258,7 +18469,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 179.07 0)
+			(at 85.09 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18269,7 +18480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 179.07 0)
+			(at 85.09 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18280,7 +18491,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 71.12 179.07 0)
+			(at 85.09 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26176,6 +26387,129 @@
 		)
 	)
 	(symbol
+		(lib_id "MyParts:1812L110_33MR")
+		(at 71.12 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0570ec4-9329-41b8-b33e-e17291226684")
+		(property "Reference" "F4"
+			(at 71.12 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.1A"
+			(at 71.12 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MyParts:FUSC4532X200N"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${MYPARTS_DATASHEETS}/1812L110_33MR.pdf"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PTC resettable fuse 1.1A hold 1.95A trip 33V 1812, 0.06 ohm min initial, 0.20 ohm max after trip; hold 0.63A at 70C, 0.50A at 85C"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1812L110/33MR"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C142747"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD 1812"
+			(at 71.12 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "273748e5-ce08-42ba-a8b3-50af30885d16")
+		)
+		(pin "2"
+			(uuid "cbb6a444-3164-4b54-929b-5be511d38cb4")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/8f0e5a52-6c1b-4c0e-9d57-2b7c1e4a9d10/5d3a9b1e-7f24-4e86-a0c3-91b6d2f4c7a8"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MyParts:CL10A105KB8NNNC")
 		(at 45.72 43.18 0)
 		(unit 1)
@@ -26324,7 +26658,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:SMBJ28CA")
-		(at 78.74 182.88 0)
+		(at 78.74 184.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26334,7 +26668,7 @@
 		(dnp no)
 		(uuid "c2a3ac2f-fcc4-5554-993a-791eb2ca7efb")
 		(property "Reference" "D8"
-			(at 81.24 181.88 0)
+			(at 81.24 183.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26345,7 +26679,7 @@
 			)
 		)
 		(property "Value" "SMBJ28CA"
-			(at 81.24 183.88 0)
+			(at 81.24 185.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26356,7 +26690,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:DIOM5436X244N"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26367,7 +26701,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/SMBJ28CA.pdf"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26378,7 +26712,7 @@
 			)
 		)
 		(property "Description" "TVS bidirectional 600W@10/1000us, 28V stand-off, 31.1V min breakdown, 45.4V clamp @13.3A, SMB"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26389,7 +26723,7 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26400,7 +26734,7 @@
 			)
 		)
 		(property "MPN" "SMBJ28CA"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26411,7 +26745,7 @@
 			)
 		)
 		(property "LCSC Part" "C151259"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26422,7 +26756,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD SMB (DO-214AA)"
-			(at 78.74 182.88 0)
+			(at 78.74 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26733,6 +27067,83 @@
 			(project "cm5-servo-dish-controller"
 				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/8f0e5a52-6c1b-4c0e-9d57-2b7c1e4a9d10/5d3a9b1e-7f24-4e86-a0c3-91b6d2f4c7a8"
 					(reference "#PWR0139")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 99.06 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2c8971c-d224-4020-896d-3b4873c84452")
+		(property "Reference" "TP50"
+			(at 99.06 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 99.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
+			(at 99.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 99.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4ac886f-9b3f-4281-bc73-2a5cbef40bcd")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/8f0e5a52-6c1b-4c0e-9d57-2b7c1e4a9d10/5d3a9b1e-7f24-4e86-a0c3-91b6d2f4c7a8"
+					(reference "TP50")
 					(unit 1)
 				)
 			)

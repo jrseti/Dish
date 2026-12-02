@@ -1341,6 +1341,186 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MyParts:SMD0603-010-24V"
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMD0603-010-24V"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:FUSC1608X100N"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C70048.html"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PTC resettable fuse 100mA hold 300mA trip 24V 0603, 0.9 ohm initial, 10 ohm max after trip"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TECHFUSE"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SMD0603-010-24V"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C70048"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PTC resettable fuse polyfuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMD0603-010-24V_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.016) (xy 2.54 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MyParts:SMF6.0A"
 			(pin_numbers
 				(hide yes)
@@ -2236,9 +2416,9 @@
 		)
 		(uuid "68c7c52e-ceed-4cbc-992f-7871bf81c0b6")
 	)
-	(text "USB-C carries the CM5 USB 2.0 port (module pins 103/105). It is a device\nport for rpiboot (eMMC flashing) only. There is no mux: on the CM5 the two\nUSB-A ports have their own USB 3.0 controllers.\nUSB_OTG_ID (module pin 101) is left open = device role.\nUSBC1 VBUS is not used (the board takes no power from USB-C).\nD7 SMF6.0A clamps it; TP30 is there to probe it.\nNo USB-PD controller; CC has 5.1 kΩ Rd only.\nFlashing: fit the nRPIBOOT jumper (J5 1-2), power the board,\nconnect USB-C to the PC and run rpiboot."
+	(text "USB-C carries the CM5 USB 2.0 port (module pins 103/105). It is a device\nport for rpiboot (eMMC flashing) only. There is no mux: on the CM5 the two\nUSB-A ports have their own USB 3.0 controllers.\nUSB_OTG_ID (module pin 101) is left open = device role.\nUSBC1 VBUS is not used (the board takes no power from USB-C).\nF5 (100 mA PPTC) feeds D7 SMF6.0A and TP30, so a shorted D7\ncannot load the PC's port through the board. TP30 is there to probe it.\nNo USB-PD controller; CC has 5.1 kΩ Rd only.\nFlashing: fit the nRPIBOOT jumper (J5 1-2), power the board,\nconnect USB-C to the PC and run rpiboot."
 		(exclude_from_sim no)
-		(at 27.178 89.916 0)
+		(at 27.178 91.186 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2296,6 +2476,12 @@
 		(uuid "d4ba5274-5d83-4069-b55e-a4a40cb33bce")
 	)
 	(junction
+		(at 86.36 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db430dcc-d61b-4ba8-a240-61a2c636048e")
+	)
+	(junction
 		(at 52.07 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2341,13 +2527,33 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 39.37) (xy 86.36 39.37)
+			(xy 55.88 46.99) (xy 57.15 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "20bfd40a-2c45-4331-9216-9767de5e2e66")
+		(uuid "2a75625f-1d87-4523-8e55-30386abe9233")
+	)
+	(wire
+		(pts
+			(xy 57.15 36.83) (xy 60.96 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c8d9cde-9e80-459a-a21f-0aabf0ff5e65")
+	)
+	(wire
+		(pts
+			(xy 68.58 36.83) (xy 86.36 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dda8536-956f-4338-8f94-030d32a052bc")
 	)
 	(wire
 		(pts
@@ -2411,16 +2617,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 46.99) (xy 57.15 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5190a368-1c16-42c3-875c-9af57a1a734e")
-	)
-	(wire
-		(pts
 			(xy 53.34 54.61) (xy 54.61 54.61)
 		)
 		(stroke
@@ -2481,6 +2677,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 36.83) (xy 86.36 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "717c75b6-0cfb-43a3-8007-52394611a77e")
+	)
+	(wire
+		(pts
 			(xy 81.28 72.39) (xy 78.74 72.39)
 		)
 		(stroke
@@ -2518,6 +2724,16 @@
 			(type default)
 		)
 		(uuid "83936286-b8f3-4553-bc45-78d99b006a6d")
+	)
+	(wire
+		(pts
+			(xy 57.15 46.99) (xy 57.15 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86d5b3a0-ec07-4c3e-ab6a-036b07d3000f")
 	)
 	(wire
 		(pts
@@ -2601,23 +2817,13 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 46.99) (xy 57.15 46.99)
+			(xy 86.36 36.83) (xy 88.9 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c7c9096d-4a56-4899-9257-d8db56058c75")
-	)
-	(wire
-		(pts
-			(xy 86.36 39.37) (xy 86.36 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cba8e42b-bd99-45f9-becc-62406d5f3a6b")
+		(uuid "b58b9a19-de1b-48e5-9d8c-34da967f4b19")
 	)
 	(wire
 		(pts
@@ -2668,6 +2874,16 @@
 			(type default)
 		)
 		(uuid "fcbb42d4-ffcb-4be7-b232-17fb740505a5")
+	)
+	(label "VBUS_USBC_F"
+		(at 71.12 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "986da647-f7e6-4635-9800-309e92a7e067")
 	)
 	(label "VBUS_USBC"
 		(at 57.15 50.8 180)
@@ -2987,6 +3203,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 55.88 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "41ac2bcd-4809-4037-b81e-b3e25abe0520")
+		(property "Reference" "TP51"
+			(at 53.594 46.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 56.642 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
+			(at 56.642 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 56.642 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d8718cf-fe8c-4948-9b16-42217fd03fb5")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968/47c45030-5e0e-4373-90dd-e8e713456a1d"
+					(reference "TP51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 86.36 54.61 0)
 		(unit 1)
@@ -3066,8 +3359,131 @@
 		)
 	)
 	(symbol
+		(lib_id "MyParts:SMD0603-010-24V")
+		(at 64.77 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f3a34d9-62f9-42d1-82dd-5642f469566a")
+		(property "Reference" "F5"
+			(at 64.77 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100mA"
+			(at 64.77 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MyParts:FUSC1608X100N"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C70048.html"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "PTC resettable fuse 100mA hold 300mA trip 24V 0603, 0.9 ohm initial, 10 ohm max after trip"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TECHFUSE"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMD0603-010-24V"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C70048"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pkg Type" "SMD 0603"
+			(at 64.77 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c5acad5-bcdc-4d5f-b0bb-13439bfbf9c2")
+		)
+		(pin "2"
+			(uuid "3fbef679-6fdb-4b21-8201-b74367b58ff7")
+		)
+		(instances
+			(project "cm5-servo-dish-controller"
+				(path "/c1285fbe-5f56-49a8-9041-410713cbe619/3cc0f123-2315-4414-aa85-3a1a0bb694eb/d3e40802-8c80-491e-9238-e962cd612968/47c45030-5e0e-4373-90dd-e8e713456a1d"
+					(reference "F5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 55.88 46.99 0)
+		(at 88.9 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3077,18 +3493,18 @@
 		(dnp no)
 		(uuid "96da6831-9e57-4f0a-9bde-c4c730058619")
 		(property "Reference" "TP30"
-			(at 53.594 46.736 0)
+			(at 89.916 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 55.118 46.99 0)
+			(at 89.662 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3515,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 55.118 46.99 0)
+			(at 89.662 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3110,7 +3526,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 46.99 0)
+			(at 88.9 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3120,7 +3536,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 55.118 46.99 0)
+			(at 89.662 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

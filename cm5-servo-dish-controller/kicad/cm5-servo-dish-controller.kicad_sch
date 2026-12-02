@@ -1162,7 +1162,7 @@
 		)
 		(uuid "089f0626-adc3-4f83-960b-f289f3b7d1ce")
 	)
-	(text "GND: single board ground. J6 pin 2 (5 V\nreturn) is GND. The DDR-60L-5 isolates it\nfrom the 48 V battery. No motor current\nflows on this board, so there is no\nseparate power ground. The CAN bus side has its\nown isolated ground (GND_ISO, CAN sheet), fed\nfrom a separate isolated 24 V converter.\nGND_ISO never joins GND or CHASSIS."
+	(text "GND: single board ground. J6 pin 2 (24 V\nreturn) is GND. The DDR-60L-24 isolates it\nfrom the 48 V battery. No motor current\nflows on this board, so there is no\nseparate power ground. The CAN bus side has its\nown isolated ground (GND_ISO, CAN sheet), fed\nfrom a separate isolated 24 V converter.\nGND_ISO never joins GND or CHASSIS."
 		(exclude_from_sim no)
 		(at 33.02 150 0)
 		(effects
@@ -1239,7 +1239,7 @@
 		)
 		(uuid "a71bddb7-cf07-4ee3-a983-2b6d5d94dbea")
 	)
-	(text "48 V battery -> Mean Well DDR-60L-5 (external,\nisolated DIN-rail converter) -> 5 V -> J6\n48 V -> isolated 48 V to 24 V converter (external)\n-> 24 V -> J11 on the CAN sheet (isolated bus side)"
+	(text "48 V battery -> Mean Well DDR-60L-24 (external,\nisolated DIN-rail converter) -> 24 V -> J6\n48 V -> isolated 48 V to 24 V converter (external)\n-> 24 V -> J11 on the CAN sheet (isolated bus side)"
 		(exclude_from_sim no)
 		(at 60.96 73.97 0)
 		(effects
@@ -1250,7 +1250,7 @@
 		)
 		(uuid "a8d24958-4166-481e-9908-4953ffbf416f")
 	)
-	(text "Derived from the roboclaw-cm4-dc-dish-controller board. Changes:\n- RoboClaw and all motor, encoder and limit-switch circuitry removed. No motor power on this board.\n- STM32G474RET6 in its place: CANopen master for the servo drives (e.g. DSY-400C) on one isolated CAN bus.\n  It closes the position / velocity loop over CAN and talks to the CM5 over a UART.\n- 5 V DC input from an external Mean Well DDR-60L-5 isolated converter on the 48 V battery (was 12 V battery and an on-board buck).\n- CM5 replaces the CM4. Its two USB 3.0 ports go to a stacked USB 3.0 Type-A connector (the USB 2.0 hub is gone).\nSchematic only so far: no PCB layout."
+	(text "Derived from the roboclaw-cm4-dc-dish-controller board. Changes:\n- RoboClaw and all motor, encoder and limit-switch circuitry removed. No motor power on this board.\n- STM32G474RET6 in its place: CANopen master for the servo drives (e.g. DSY-400C) on one isolated CAN bus.\n  It closes the position / velocity loop over CAN and talks to the CM5 over a UART.\n- 24 V DC input from an external Mean Well DDR-60L-24 isolated converter (48 V battery), 5.1 V buck on board (was 12 V battery).\n- CM5 replaces the CM4. Its two USB 3.0 ports go to a stacked USB 3.0 Type-A connector (the USB 2.0 hub is gone)."
 		(exclude_from_sim no)
 		(at 171 150 0)
 		(effects
@@ -1272,7 +1272,7 @@
 		)
 		(uuid "bc584126-b584-4426-9bc8-7192cbb9985b")
 	)
-	(text "5 V input, fuse, reverse\npolarity, on/off switch"
+	(text "24 V input, fuse, reverse\npolarity, on/off, 5.1 V buck"
 		(exclude_from_sim no)
 		(at 61.76 50.66 0)
 		(effects
