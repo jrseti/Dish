@@ -425,5 +425,28 @@ whichever end is the host.
 
 ## STM32
 
-`stm32/` is for the STM32G474RET6 firmware and its CubeMX `.ioc` file. Use the pin
-table above when creating the `.ioc`.
+`stm32/` is for the STM32G474RET6 firmware. `stm32/dish_stm32.ioc` is its CubeMX
+configuration (STM32CubeMX 6.17, STM32Cube FW_G4 V1.6.2), made from the board
+netlist on 2026-12-02. Each pin is labelled with its net name.
+
+- Clock: 24 MHz crystal (X1), PLL ÷6 ×85 ÷2 = 170 MHz.
+- FDCAN1 on PA11 / PA12: classic CAN at 500 kbit/s, clocked from the crystal
+  (prescaler 1, 1 + 41 + 6 = 48 time quanta, sample point 87.5 %).
+- USART1 (PA9 / PA10: CM5 and J10) and USART2 (PA2 / PA3: STDC14 virtual COM port)
+  at 115200 baud.
+- SWD with SWO on PA13 / PA14 / PB3.
+- PC6 / PC7 LED outputs start off. PC8 `CAN_VBUS_EN` starts high, so `CAN_V+` stays
+  on from reset into the firmware. PC9 `CAN_VBUS_FLT` interrupts on the falling
+  edge (eFuse fault).
+- Interrupts enabled: FDCAN1 line 0, USART1, USART2, EXTI9_5.
+
+CubeMX loads it and generates code without pin or clock errors. Its import log lists
+RCC notes (FamilyName and the RNG, USB and HRTIM clock values); ST's own HSE-based
+G474 FDCAN example gives the same notes, and they do not change the configuration.
+
+System bootloader (AN2606 Rev 71, STM32G47x): entered with BOOT0 (PB8) high at reset.
+It listens on USART1 (the CM5 path) and also on USART2, I2C3 (PC8 / PC9), I2C4
+(PC6 / PC7) and USB DFU (PA11 / PA12), but not on FDCAN, so CAN traffic cannot select
+it. The I2C targets need a clock on PC8 or PC6, which nothing drives, and R39 (10 kΩ, through
+the 33 Ω R38) holds PA12 high, so no USB reset can appear. While the bootloader runs, PC8 is open drain
+with a pull-up, so `CAN_V+` stays on.
