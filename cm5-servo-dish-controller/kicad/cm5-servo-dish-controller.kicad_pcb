@@ -78121,7 +78121,7 @@
 				)
 			)
 		)
-		(property "MP" "FTSH-107-01-L-DV-K-A-TR"
+		(property "MP" "FTSH-107-01-L-DV-K"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -78169,7 +78169,7 @@
 				)
 			)
 		)
-		(property "MPN" "FTSH-107-01-L-DV-K-A"
+		(property "MPN" "FTSH-107-01-L-DV-K"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -78181,7 +78181,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5563894"
+		(property "LCSC Part" "C5307809"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

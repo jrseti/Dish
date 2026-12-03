@@ -216,13 +216,17 @@ Check these before layout or ordering:
    The parts added for the isolated CAN section were checked on 2026-11-24. The
    lowest stocks were U17 (192), U18 ISO7721DWR (1,995), J12/J13 (3,230) and U20
    LMR51606XDBVR (4,978).
-   Still low: U13 TPS70933DBVR (10), U22 LTC4311ISC6 (15), U21 LM75BIMX-3 (54),
-   U14 STM32G474RET6 (72), J9 FTSH-107-01-L-DV-K-A (173). Recheck stock before
-   ordering.
-   D2 SMCJ6.0A/TR13 (C310065) had over 100,000 in stock that day. The parts of
-   the 24 V input and the buck (2026-11-29: Q1/Q2 SQJ457EP-T1_GE3 C511548, U26
-   LM61460AANRJRR C2864505, L5 IHLP4040DZER6R8M01 C845080 and the passives) are
-   not in that check: recheck their stock before ordering.
+   D2 SMCJ6.0A/TR13 (C310065) had over 100,000 in stock that day.
+   All 118 LCSC numbers on the board were checked again on 2026-12-02. J9's
+   FTSH-107-01-L-DV-K-A (C5563894) was out of stock, so J9 is now the
+   FTSH-107-01-L-DV-K (C5307809, 2,277 in stock): the same header without the
+   alignment pegs, on the same footprint (its two peg holes stay empty). Lowest
+   stocks that day: U21 LM75BIMX-3 (54), U17 ISO1042DWR (368), U22 LTC4311ISC6
+   (538), SW1 SS-12F49-G050 (610), U11 MAX-M10S (721), U6 / U27 TPS2557DRBR (843,
+   two per board), U14 STM32G474RET6 (1,041), D15 SMCJ28A (1,202). Everything else
+   had at least 1,960. C86–C88 (GRM31CR61E476ME44L, 86,616 in stock) are listed as
+   end of life by Mouser. BT1 has no LCSC number and was not checked. Recheck
+   stock before ordering.
    The USB1 footprint comes from EasyEDA; check it against the Molex drawing
    before layout.
 8. **Net classes.** `/5V` and `/power-input/5V_BUCK` are in the `PWR_3A` class

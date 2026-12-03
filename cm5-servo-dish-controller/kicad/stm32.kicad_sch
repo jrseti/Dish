@@ -19549,7 +19549,7 @@
 				)
 			)
 		)
-		(property "MP" "FTSH-107-01-L-DV-K-A-TR"
+		(property "MP" "FTSH-107-01-L-DV-K"
 			(at 297.18 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -19593,7 +19593,7 @@
 				)
 			)
 		)
-		(property "MPN" "FTSH-107-01-L-DV-K-A"
+		(property "MPN" "FTSH-107-01-L-DV-K"
 			(at 297.18 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -19604,7 +19604,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5563894"
+		(property "LCSC Part" "C5307809"
 			(at 297.18 132.08 0)
 			(hide yes)
 			(show_name no)
