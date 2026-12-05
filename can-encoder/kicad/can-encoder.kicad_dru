@@ -1,0 +1,25 @@
+(version 1)
+
+(rule "Only the encoder and local bypass capacitors at the magnet"
+  (condition "A.intersectsArea('Magnet clearance') && A.Reference != 'U7' && A.Reference != 'C33' && A.Reference != 'C34'")
+  (constraint disallow footprint))
+
+(rule "Only encoder connections in the magnet clearance"
+  (condition "A.intersectsArea('Magnet clearance') && !(A.NetName == 'GND_ISO' || A.NetName == '+3V3_ISO' || A.NetName == '/SSI_CSN' || A.NetName == '/SSI_CLK' || A.NetName == '/Encoder/MT_OUT' || A.NetName == '/Encoder/MT_PUSH' || A.NetName == 'Net-(U7-A{slash}SDA{slash}DO)')")
+  (constraint disallow track via))
+
+(rule "Four millimetres between galvanically separate domains"
+  (condition "A.NetName != '' && B.NetName != '' && A.NetClass != B.NetClass")
+  (constraint clearance (min 4mm)))
+
+(rule "Reserve In2.Cu for power planes"
+  (layer "In2.Cu")
+  (constraint disallow track))
+
+(rule "RJ45 shell copper to field ground copper"
+  (condition "(A.NetName == '/Bus_Power/SHIELD' && B.NetName == 'GND_F') || (B.NetName == '/Bus_Power/SHIELD' && A.NetName == 'GND_F')")
+  (constraint clearance (min 0.5mm)))
+
+(rule "RJ45 shell copper to field ground pours"
+  (condition "(A.NetName == '/Bus_Power/SHIELD' && B.Type == 'Zone' && B.NetName == 'GND_F') || (B.NetName == '/Bus_Power/SHIELD' && A.Type == 'Zone' && A.NetName == 'GND_F')")
+  (constraint clearance (min 0.8mm)))

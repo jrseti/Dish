@@ -1,0 +1,96 @@
+Ref,Qty,Sheet,Value,Function,MPN,Manufacturer,LCSC,Status,Package,Stock_2026-12-02,DNP,Notes
+H1-H4,4,1 Top,M3 NPTH,Mounting holes,,,,,NPTH 3.2 mm,,,Footprint only; 3.02 mm radial copper keepout from hole centre (§10.4)
+"H5,H6",2,1 Top,Ø2.0 NPTH,Enclosure locating holes,,,,,NPTH 2.0 mm,,,Footprint only (§10.4)
+FID1-FID3,3,1 Top,Fiducial,PCBA fiducials,,,,,1 mm,,,Footprint only
+"J1,J2",2,2 Bus_Power,RJ45 8P8C shielded,"CAN IN / OUT, CiA 303-1",X12ADGWA3DY1027,XKB Connection,C2916453,Extended,"THT RA, 16.55 x 15.8 mm",26446,,"Brass (C2680) shell, -40/+85 C, nominal jack face 0.45 mm inside the 70 mm outline; replaces KH-RJ45-58 (SUS shell, -25 C) - notes D6, accepted 2026-12-02. New footprint needed"
+D1,1,2 Bus_Power,SMBJ28CA,Input TVS CAN_V+ to GND_F (bidirectional),SMBJ28CA,Littelfuse,C151259,Extended,SMB,9745,,Bidirectional keeps TPS26600 reverse blocking; MyParts part
+C1,1,2 Bus_Power,4.7nF 2kV X7R,SHIELD to GND_F,1206B472K202NT,FH,C41017,Extended,1206,77796,,
+R1,1,2 Bus_Power,1MΩ,SHIELD to GND_F bleed,1206W4F1004T5E,UNI-ROYAL,C17927,Basic,1206,2271963,,
+R2,1,2 Bus_Power,0Ω,SHIELD to GND_F hard-tie option,1206W4F0000T5E,UNI-ROYAL,C17888,Basic,1206,1966848,DNP,
+U1,1,2 Bus_Power,TPS26600PWPR,"eFuse, CB + auto-retry (MODE open)",TPS26600PWPR,Texas Instruments,C544399,Extended,HTSSOP-16-EP,4479,,"RTN = local net EFUSE_RTN, not GND_F; PowerPAD to RTN"
+"C2,C5",2,2 Bus_Power,2.2µF 100V X7S,eFuse IN; eFuse OUT / buck CIN,CL31Y225KCHVPNE,Samsung,C2803390,Extended,1206,11811,,
+"C3,C6,C7",3,2 Bus_Power,100nF 50V X7R,eFuse IN HF; buck VIN HF; buck CBOOT,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+R3,1,2 Bus_Power,220kΩ,"UVLO divider, IN to UVLO",0603WAF2203T5E,UNI-ROYAL,C22961,Basic,0603,766754,,"UVLO 20.0 V / OVP 27.8 V with R4, R5"
+R4,1,2 Bus_Power,3.9kΩ,"UVLO divider, UVLO to OVP",0603WAF3901T5E,UNI-ROYAL,C23018,Basic,0603,608976,,
+R5,1,2 Bus_Power,10kΩ,"UVLO divider, OVP to RTN",0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
+R6,1,2 Bus_Power,56kΩ,R(ILIM): I(CB) 184 mA typ,0603WAF5602T5E,UNI-ROYAL,C23206,Basic,0603,,,
+C4,1,2 Bus_Power,47nF 50V X7R,C(dVdT): 9 ms ramp,CL10B473KB8NNNC,Samsung,C1622,Basic,0603,1915732,,
+D2,1,2 Bus_Power,Red LED,FLT indicator (from CAN_V+),KT-0603R,Hubei KENTO,C2286,Basic,0603,8027727,,Optional; can be a test pad if F zone is tight
+R7,1,2 Bus_Power,10kΩ,"FLT LED resistor, 2.1 mA",0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
+D3,1,2 Bus_Power,1N4148W,FLT LED reverse block,1N4148W,ST(Semtech),C81598,Basic,SOD-123,3857205,,
+U2,1,2 Bus_Power,LMR51606XDBVR,"24 to 5 V buck, 0.6 A, 400 kHz",LMR51606XDBVR,Texas Instruments,C21260865,Extended,SOT-23-6,7238,,Main-board part
+R8,1,2 Bus_Power,100kΩ,Buck EN to VIN,0603WAF1003T5E,UNI-ROYAL,C25803,Basic,0603,16000159,,
+L1,1,2 Bus_Power,33µH shielded,Buck inductor,SMNR6045-330MT,SXN,C135306,Extended,SMD 6x6 mm,5787,,Isat 1.65 A; >= 10 mm from magnet axis
+R9,1,2 Bus_Power,118kΩ,Buck FB top,0402WGF1183TCE,UNI-ROYAL,C25748,Extended,0402,,,5.07 V nominal with R10
+R10,1,2 Bus_Power,22.1kΩ,Buck FB bottom,FRC0402F2212TS,FOJAN,C2929993,Extended,0402,,,
+C8,1,2 Bus_Power,22µF 25V X5R,Buck COUT,CL21A226MAQNNNE,Samsung,C45783,Basic,0805,4580500,,DigiKey lists MPN obsolete; active alt CL21A226MAYNNNE C602037 (Extended)
+D4,1,2 Bus_Power,Green LED 570nm,PWR_F,19-213/G6W-FN1P1B/5T,Everlight,C2986019,Extended,0603,7289,,No Basic green 0603 exists
+R11,1,2 Bus_Power,1.5kΩ,"PWR_F LED, 2.2 mA",0603WAF1501T5E,UNI-ROYAL,C22843,Basic,0603,2037845,,
+U5,1,3 CAN,ISO1042DWR,Isolated CAN transceiver,ISO1042DWR,Texas Instruments,C1848126,Extended,SOIC-16W,378,,"Reinforced grade; replaces spec ISO1042BDWR C2671499 (basic, 119 pcs) - notes D5, accepted 2026-12-02. Same footprint; main-board part"
+"C9,C10,C11",3,3 CAN,100nF 50V X7R,"ISO1042 VCC1, VCC2 x2",CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+"C12,C13",2,3 CAN,1µF 50V X5R,ISO1042 VCC1 / VCC2 bulk,CL10A105KB8NNNC,Samsung,C15849,Basic,0603,15262595,,
+R12,1,3 CAN,10kΩ,CAN_TX pull-up to 3V3_ISO,0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
+"D5,D17",2,3 CAN,PESD2CANFD27V,"CAN TVS, one per RJ45",PESD2CANFD27V-TR-(TP),TECH PUBLIC,C54561881,Extended,SOT-23,4222,,Main-board part; Nexperia C552488 (SC-70) alt
+L2,1,3 CAN,51µH CM choke,Optional CAN CM choke,ACT45B-510-2P-TL003,TDK,C76584,Extended,SMD 4.5x3.2,14414,DNP,
+"R13,R14",2,3 CAN,0Ω,CM-choke bypass,0603WAF0000T5E,UNI-ROYAL,C21189,Basic,0603,13118528,,Fitted while L2 is DNP
+"R15,R16",2,3 CAN,60.4Ω,Split termination,1206W4F604JT5E,UNI-ROYAL,C57572,Extended,1206,35427,,Main-board precedent
+C14,1,3 CAN,4.7nF 50V X7R,Split termination centre to GND_F,0603B472K500NT,FH,C53987,Basic,0603,1123223,,
+SW3,1,3 CAN,2-pos DIP,Termination enable,DSIC02LSGET,KINGTEK,C54949,Extended,SMD 2.54 mm,9895,,-40/+85 C
+U3,1,4 Iso_Power,SN6505BDBVR,Push-pull transformer driver,SN6505BDBVR,Texas Instruments,C74518,Extended,SOT-23-6,31634,,
+C15,1,4 Iso_Power,100nF 50V X7R,SN6505B VCC HF,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+"C16,C17",2,4 Iso_Power,10µF 25V X5R,SN6505B VCC bulk; T1 centre tap,CL21A106KAYNNNE,Samsung,C15850,Basic,0805,5616722,,
+T1,1,4 Iso_Power,1:1.1 CT/CT,"Isolation transformer, 11 V·µs, 3 kVDC",MXPP6-3K6110,Wuxi Maxinmicro,C19943838,Extended,SMD-6P 7.1x6.55x4.2,1800,,"Drop-in 2nd source on the same footprint: Linekey LT31-111 C7471251 (1,184 pcs). Wurth 750315371 not stocked; LT51-111 only 636 pcs - notes D4"
+"D6,D7",2,4 Iso_Power,B5819W,Full-wave rectifier,B5819W SL,CJ,C8598,Basic,SOD-123,2016382,,"SS14 C2480 (Basic, SMA, MyParts) fallback"
+C18,1,4 Iso_Power,10µF 10V X7R,5V_ISO bulk / LDO IN,CL21B106KPQNNNE,SAMSUNG,C32635,Extended,0805,,,
+C19,1,4 Iso_Power,100nF 50V X7R,5V_ISO HF,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+U4,1,4 Iso_Power,TLV76733DRVR,"3.3 V LDO, 1 A",TLV76733DRVR,Texas Instruments,C2848334,Extended,WSON-6 2x2,2088,,Thermal pad to GND_ISO
+C20,1,4 Iso_Power,10µF 10V X7R,3V3_ISO LDO out,CL21B106KPQNNNE,SAMSUNG,C32635,Extended,0805,,,
+C21,1,4 Iso_Power,100nF 50V X7R,3V3_ISO HF,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+D8,1,4 Iso_Power,Green LED 570nm,PWR_ISO,19-213/G6W-FN1P1B/5T,Everlight,C2986019,Extended,0603,7289,,
+R17,1,4 Iso_Power,680Ω,"PWR_ISO LED, 2.1 mA",0603WAF6800T5E,UNI-ROYAL,C23228,Basic,0603,1092421,,
+C22,1,4 Iso_Power,2.2nF Y1,F to ISO stitching cap,AJTF222M2GF0200A082E,KNSCHA,C2836435,Extended,THT P=10 mm,57162,DNP,Only part allowed F-ISO besides U5/T1
+U6,1,5 MCU,STM32G431CBT6,MCU,STM32G431CBT6,STMicroelectronics,C529355,Extended,LQFP-48,5749,,
+"C23-C26,C28,C32",6,5 MCU,100nF 50V X7R,"VDD x3, VBAT, VDDA/VREF+, NRST",CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+C27,1,5 MCU,4.7µF 16V X5R,VDD bulk,CL10A475KO8NNNC,Samsung,C19666,Basic,0603,2779938,,
+C29,1,5 MCU,1µF 50V X5R,VDDA bulk,CL10A105KB8NNNC,Samsung,C15849,Basic,0603,15262595,,
+Y1,1,5 MCU,8MHz CL 12pF,HSE crystal,X32258MOB4SI,YXC,C2682775,Extended,SMD3225-4P,332914,,gm_crit 0.53 mA/V < 1.5 mA/V
+"C30,C31",2,5 MCU,15pF 50V C0G,HSE load caps,CL10C150JB8NNNC,Samsung,C1644,Basic,0603,1034504,,
+R18,1,5 MCU,10kΩ,BOOT0 pull-down,0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
+D9,1,5 MCU,Green LED 570nm,LED_RUN (CiA 303-3),19-213/G6W-FN1P1B/5T,Everlight,C2986019,Extended,0603,7289,,
+D10,1,5 MCU,Red LED,LED_ERR (CiA 303-3),KT-0603R,Hubei KENTO,C2286,Basic,0603,8027727,,
+"R19,R20",2,5 MCU,680Ω,"RUN / ERR LED, 2.1 mA",0603WAF6800T5E,UNI-ROYAL,C23228,Basic,0603,1092421,,
+SW1,1,5 MCU,4-pos DIP,Node ID,DSIC04LSGET,KINGTEK,C54950,Extended,SMD 2.54 mm,4040,,-40/+85 C
+J6,1,5 MCU,STDC14,SWD and USART2 virtual COM,FTSH-107-01-L-DV-K,Samtec,C5307809,Extended,SMD 2x7 P1.27,,,STLINK-V3MINIE
+J7,1,5 MCU,Header-Male-2.54_1x3,USART1 serial console,2.54-1*3PPin,BOOMELE,C49257,Extended,THT header 1x3 P2.54,,,1 MCU RX / 2 MCU TX / 3 GND_ISO
+TP1-TP5,5,5 MCU,Test pad,"UART_TX, UART_RX, GND_ISO, BOOT0, 3V3_ISO",,,,,Pad,,,Footprint only; BOOT0 next to 3V3 pad
+U12,1,5 MCU,SHT40-AD1B-R3,"Board temperature / humidity, I2C3 address 0x44",SHT40-AD1B-R3,Sensirion,C2848306,Extended,DFN-4-EP 1.5x1.5,20601,,"Added 2026-12-03 (stock checked that day) - notes §6.10. EP not soldered, datasheet §5.3"
+C42,1,5 MCU,100nF 50V X7R,SHT40 VDD,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,Added 2026-12-03
+"R33,R34",2,5 MCU,4.7kΩ,"I2C3 pull-ups (SDA, SCL) to +3V3_ISO",0603WAF4701T5E,UNI-ROYAL,C23162,Basic,0603,17223179,,Added 2026-12-03
+U7,1,6 Encoder,MT6701CT-ACD-R,"Magnetic angle sensor, SSI",MT6701CT-ACD-R,NOVOSENSE,C3202694,Extended,SOP-8,3490,,"Spec MT6701CT-STD-R C3003196 out of stock (5 live) - notes D1, accepted 2026-12-02. MODE tied to VDD. Centre at (37.25, 18.00)"
+C33,1,6 Encoder,100nF 50V X7R,MT6701 VDD,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+C34,1,6 Encoder,1µF 50V X5R,MT6701 VDD,CL10A105KB8NNNC,Samsung,C15849,Basic,0603,15262595,,
+R21,1,6 Encoder,1kΩ,SSI_DO series (bootloader contention),0603WAF1001T5E,UNI-ROYAL,C21190,Basic,0603,33017375,,
+R22,1,6 Encoder,4.7kΩ,SSI_CSN pull-up,0603WAF4701T5E,UNI-ROYAL,C23162,Basic,0603,,,
+"TP6,TP7",2,6 Encoder,Test pad,"MT6701 OUT, PUSH",,,,,Pad,,,Footprint only
+J4,1,7 I2C_Port,SM04B-SRSS-TB,"Qwiic port (1 GND, 2 3V3, 3 SDA, 4 SCL)",SM04B-SRSS-TB(LF)(SN),JST,C160404,Extended,SMD 1 mm RA,33282,,Rated -25 C
+U10,1,7 I2C_Port,TPS2553DBVR,Qwiic 3V3 load switch,TPS2553DBVR,Texas Instruments,C55266,Extended,SOT-23-6,34277,,
+R23,1,7 I2C_Port,220kΩ,TPS2553 ILIM: 105/123/144 mA,0603WAF2203T5E,UNI-ROYAL,C22961,Basic,0603,766754,,Was 150 kΩ (155/179/207 mA) until 2026-12-03 - notes §6.9
+R24,1,7 I2C_Port,100kΩ,QWIIC_EN pull-down (port off by default),0603WAF1003T5E,UNI-ROYAL,C25803,Basic,0603,16000159,,
+R25,1,7 I2C_Port,10kΩ,QWIIC_FLT pull-up,0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
+C35,1,7 I2C_Port,1µF 50V X5R,TPS2553 IN,CL10A105KB8NNNC,Samsung,C15849,Basic,0603,15262595,,
+C36,1,7 I2C_Port,10µF 25V X5R,Port 3V3 bulk,CL21A106KAYNNNE,Samsung,C15850,Basic,0805,5616722,,
+"C37,C43",2,7 I2C_Port,100nF 50V X7R,Qwiic switch output and connector clamp local bypass,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+SW2,1,7 I2C_Port,2-pos DIP,I2C pull-up enable,DSIC02LSGET,KINGTEK,C54949,Extended,SMD 2.54 mm,9895,,Silkscreen I2C PU ON/OFF
+"R26,R27",2,7 I2C_Port,4.7kΩ,I2C pull-ups via SW2 to +3V3_QWIIC,0603WAF4701T5E,UNI-ROYAL,C23162,Basic,0603,17223179,,Switched rail since 2026-12-03 - notes §6.9
+R32,1,7 I2C_Port,2.2kΩ,+3V3_QWIIC discharge (TPS2553 has no QOD),0603WAF2201T5E,UNI-ROYAL,C4190,Basic,0603,3027556,,Added 2026-12-03 as 1 kΩ (notes §6.9); 2.2 kΩ since 2026-12-03 (notes §6.11)
+U11,1,7 I2C_Port,USBLC6-2SC6,ESD on SDA/SCL/port 3V3,USBLC6-2SC6,STMicroelectronics,C7519,Extended,SOT-23-6,12790,,VBUS pin on switched port rail
+J3,1,8 Limit_Loop,JST-PH 4P side-entry,Limit switches,S4B-PH-K-S(LF)(SN),JST,C157926,Extended,THT 2.0 mm RA,36366,,Rated -25 C.
+J5,1,8 Limit_Loop,JST-XH 3P right-angle,Servo drive limit loop,S3B-XH-A(LF)(SN),JST,C157928,Extended,THT 2.50 mm right-angle,,,Mates with XHP-3. Cable shield grounded at cabinet/drive end.
+F1,1,8 Limit_Loop,PTC 50mA 60V,F_LS on +24V_LS,PTS120660V005,EATON,C4153695,Extended,1206,18867,,60 V > DDR-60L-24 OVP 34 V
+"U8,U9",2,8 Limit_Loop,EL817 C-rank,LS to MCU optos,EL817S1(C)(TU)-F,Everlight,C2912100,Extended,SMD-4 2.54 mm,304775,,LTV-817S-TA1 C125121 (MyParts) fallback; confirm footprint lead span
+"D13,D14",2,8 Limit_Loop,1N4148W,Anti-parallel across opto LED,1N4148W,ST(Semtech),C81598,Basic,SOD-123,3857205,,
+"D15,D16",2,8 Limit_Loop,SMF5.0CA,Bidirectional TVS across LED + diode,SMF5.0CA,hongjiacheng,C19077498,Extended (Preferred),SOD-123FL,1310327,,Keep fitted: the only on-board differential clamp since D11/D12 were removed (notes §6.9)
+"C38,C39",2,8 Limit_Loop,100nF 50V X7R,EMI filter across opto LED,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
+"R28,R29",2,8 Limit_Loop,0Ω,Loop series filter position,0603WAF0000T5E,UNI-ROYAL,C21189,Basic,0603,13118528,,Option: 100 Ω 0603WAF1000T5E C22775 (Basic)
+"R30,R31",2,8 Limit_Loop,10kΩ,"Opto emitter pull-downs (LS1_OK/LS2_OK, active-high, 1 = OK)",0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,Emitter follower per notes D7; collector to 3V3_ISO
+"C40,C41",2,8 Limit_Loop,100nF 50V X7R,LS1_OK/LS2_OK filter to GND_ISO,CC0603KRX7R9BB104,YAGEO,C14663,Basic,0603,34747155,,
