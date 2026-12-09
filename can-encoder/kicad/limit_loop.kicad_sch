@@ -1494,7 +1494,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0.0 0)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name ""
 						(effects
@@ -3270,7 +3270,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50mA PTC 60V"
+		(property "Value" "50mA"
 			(at 114.3 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3359,6 +3359,17 @@
 			)
 		)
 		(property "Status" "Extended"
+			(at 110.49 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "60V"
 			(at 110.49 35.56 0)
 			(hide yes)
 			(show_name no)

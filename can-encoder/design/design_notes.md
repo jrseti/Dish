@@ -398,7 +398,7 @@ STM32CubeMX 6.17, STM32Cube FW_G4 V1.6.2. Every pin above is labelled with its n
 - **Isolation:** every netlist net lies in a single domain (F, ISO or LS). Only U5, T1, U8/U9 and C22 (DNP) have pins in two domains. No net joins GND_F, GND_ISO and the LS loop. The LS loop touches neither +24V_F, GND_F nor GND_ISO.
 - **Fields:**
   - Every BOM part has MPN, Manufacturer, `LCSC Part` (the main board's field name) and Status. All values match `bom_draft.csv`.
-  - Footprint-only items have Status "Footprint only" and are excluded from the BOM: TP1–TP28, H1–H6 and FID1–3.
+  - Footprint-only items have Status "Footprint only" and are excluded from the BOM: TP1–TP35, H1–H6 and FID1–3.
   - Every symbol has a footprint, and all footprints resolve.
 
 ### 6.3 Outputs
@@ -438,7 +438,8 @@ STM32CubeMX 6.17, STM32Cube FW_G4 V1.6.2. Every pin above is labelled with its n
 
 ### 6.6 New MyParts items (parts submodule)
 
-- **Footprints:** XKB_X12ADGWA3DY1027, Maxinmicro_MXPP6-3K6110, Kingtek_DSIC02LSGET, Kingtek_DSIC04LSGET, JST_S4B-PH-K-S, FUSC3216X90N, SOD3716X115N, SOD3716X125N, SON65P200X200X80-7N and SOP254P1030X390-4N. Their 3D models are in `myparts.3dshapes`.
+- **Footprints:** XKB_X12ADGWA3DY1027, SOP254P1020X420-6N (T1), SOP254P930X445-4N (SW2, SW3), SOP254P930X445-8N (SW1), JST_S4B-PH-K-S, FUSC3216X90N, SOD3716X115N, SOD3716X125N, SON65P200X200X80-7N and SOP254P1030X390-4N. Their 3D models are in `myparts.3dshapes`.
+  - Renamed 2026-12-05 so Tomachie can classify them: Maxinmicro_MXPP6-3K6110 became SOP254P1020X420-6N, Kingtek_DSIC02LSGET became SOP254P930X445-4N and Kingtek_DSIC04LSGET became SOP254P930X445-8N, in both `myparts.pretty` and `CANEncoder.pretty`. IPC has no switch or transformer family; the SOP name describes their gull-wing leads (2.54 mm pitch, lead span, maximum height). Pads and graphics are unchanged.
 - **Symbols (31):**
   - ICs: SN6505BDBVR, TLV76733DRVR, TPS2553DBVR, USBLC6-2SC6, MT6701CT-ACD-R.
   - Magnetics and switches: MXPP6-3K6110, DSIC02LSGET, DSIC04LSGET.
@@ -498,10 +499,14 @@ The same rules applied here:
 | TP24 | SWCLK | MCU | SWD (also on J6) |
 | TP25 | SWO | MCU | SWD (also on J6) |
 | TP26 | NRST | MCU | SWD reset (also on J6) |
+| TP29 | D2 anode, junction with R7 | Bus_Power | Field-side fault LED anode |
+| TP30 / TP31 | I2C_EXT_SCL / I2C_EXT_SDA | Root | External Qwiic bus |
+| TP32 / TP35 | NODE_ID0 / NODE_ID1 | MCU | SW1 positions 1 and 2 |
+| TP33 / TP34 | NODE_ID2 / NODE_ID3 | MCU | SW1 positions 3 and 4 |
 
 **Already covered, no new pad:**
 - +3V3_ISO (TP5), GND_ISO (TP3), and UART_TX/RX (TP1/TP2).
-- I²C, through J4.
+- J4 also exposes the external I²C signals covered by TP30 and TP31.
 - CAN_V+, GND_F and CAN_H/L, through the J1/J2 through-hole pins.
 - +24V_LS and +24V_LS_FUSED, through the J5/J3 through-hole pins.
 - D4 and D8 are always-on rail LEDs and need no test point.
@@ -626,7 +631,7 @@ The four Ø3.2 mm M3 mounting holes are on a 64.0 × 64.0 mm square, 3.0 mm in f
 
 J4 accepts the Qwiic cable from the left, 15.25 mm below the top edge. SW2, the two-position I²C pull-up switch, is at the top. U11 sits beside J4 to protect the external bus.
 
-All 116 populated components are on the top. J6 is a Samtec STDC14 header at (4.70, 27.60) mm for the STLINK-V3MINIE with a separate USART2 virtual COM connection. J7 uses the CM5 controller’s 2.54 mm console pinout: 1 MCU RX, 2 MCU TX, 3 GND_ISO. J7 and TP1–TP3 use USART1. TP4 (BOOT0) and TP5 (3V3) are adjacent on top for bootloader access. The other 26 probe pads are on the back. TP1 and TP2 carry UART_TX and UART_RX. TP26 is on the back near J6.
+All 116 populated components are on the top. J6 is a Samtec STDC14 header at (4.70, 27.60) mm for the STLINK-V3MINIE with a separate USART2 virtual COM connection. J7 uses the CM5 controller’s 2.54 mm console pinout: 1 MCU RX, 2 MCU TX, 3 GND_ISO. J7 and TP1–TP3 use USART1. TP4 (BOOT0) and TP5 (3V3) are adjacent on top for bootloader access. The other 33 probe pads are on the back. TP1 and TP2 carry UART_TX and UART_RX. TP26 is on the back near J6.
 
 Traces run on the top and bottom layers. The crystal connections stay on top. L2 (`In1.Cu`) carries separate `GND_ISO` and `GND_F` planes. L3 (`In2.Cu`) carries one continuous `+3V3_ISO` fill in the isolated logic area, clear of the Ø15 mm magnet keepout. The LDO output feeds the plane through a via 1.14 mm from the centre of C20 pad 1. U4’s exposed ground pad connects directly to the internal ground plane through a filled, copper-capped via.
 
@@ -641,8 +646,15 @@ Selected backside probe centres on the 70 mm layout are listed below. The KiCad 
 | TP18 | SSI_CSN | 31.72 | 30.29 |
 | TP24 | SWCLK | 25.02 | 26.39 |
 | TP26 | NRST | 6.07 | 26.87 |
+| TP29 | D2 anode (R7.2) | 35.47 | 53.80 |
+| TP30 | I2C_EXT_SCL | 14.20 | 13.80 |
+| TP31 | I2C_EXT_SDA | 11.05 | 13.50 |
+| TP32 | NODE_ID0 | 27.60 | 19.50 |
+| TP33 | NODE_ID2 | 22.85 | 28.20 |
+| TP34 | NODE_ID3 | 25.35 | 36.45 |
+| TP35 | NODE_ID1 | 34.50 | 29.64 |
 
-KiCad 10.0.1 reports zero ERC or DRC violations, zero unconnected items and zero differences between board and schematic. Forty placements returned to their original MyParts footprints, including J1, J2 and R15. Of the 156 board footprints, 142 use MyParts, nine use the standard mounting-hole and fiducial libraries, and five use four project-local definitions. SW1–SW3 use corrected DIP-switch silkscreen. T1 uses a corrected courtyard. J3 uses a corrected STEP offset to align the pins with their holes. J5 uses the shared MyParts XH footprint and model. A netlist comparison against the preceding board retained every existing pin connection. C43 and D17 added five connections. Removing the former spare J5 pad brings the pad and hole total to 443. The assembly BOMs group parts by their base package and orderable part number. [Project footprint library](../kicad/CANEncoder.pretty)
+KiCad 10.0.1 reports zero ERC or DRC violations, zero unconnected items and zero differences between board and schematic. Forty placements returned to their original MyParts footprints, including J1, J2 and R15. Of the 163 board footprints, 149 use MyParts, nine use the standard mounting-hole and fiducial libraries, and five use four project-local definitions. SW1–SW3 use corrected DIP-switch silkscreen. T1 uses a corrected courtyard. J3 uses a corrected STEP offset to align the pins with their holes. J5 uses the shared MyParts XH footprint and model. A netlist comparison against the preceding board retained every existing pin connection. C43 and D17 added five connections. With the former spare J5 pad removed and TP29–TP35 added, the pad and hole total is 450. The assembly BOMs group parts by their base package and orderable part number. [Project footprint library](../kicad/CANEncoder.pretty)
 
 J1 and J2 face the bottom wall at Y = 69.55 mm, nominally 0.45 mm inside the board. Their centre lines are X = 16.00 mm and X = 40.00 mm. R15 has 2.92 mm of nominal clearance to each jack shell. Each Ø3.3 mm peg hole leaves a 4.09 mm web to the bottom edge. Check plug insertion and latch access against the enclosure wall.
 

@@ -1540,7 +1540,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "MyParts:Kingtek_DSIC02LSGET"
+			(property "Footprint" "MyParts:SOP254P930X445-4N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5375,7 +5375,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CANEncoder:Kingtek_DSIC02LSGET"
+		(property "Footprint" "CANEncoder:SOP254P930X445-4N"
 			(at 218.44 110.49 0)
 			(hide yes)
 			(show_name no)

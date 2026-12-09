@@ -1645,7 +1645,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "MyParts:Maxinmicro_MXPP6-3K6110"
+			(property "Footprint" "MyParts:SOP254P1020X420-6N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7679,7 +7679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CANEncoder:Maxinmicro_MXPP6-3K6110"
+		(property "Footprint" "CANEncoder:SOP254P1020X420-6N"
 			(at 127 40.64 0)
 			(hide yes)
 			(show_name no)
