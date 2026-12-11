@@ -172,6 +172,7 @@ The limit loops are powered by the external DDR-60L-24 (≈ 4.6 mA per loop), **
 
 ### 7.6 Indicators / config
 - CiA 303-3 RUN (green) + ERR (red) LEDs; power LEDs on F and L domains.
+- D2, D4, D8, D9 and D10 use the IPC-7351B polarity convention. Symbol pin 1 and footprint pad 1 are the cathode (−). Pin 2 and pad 2 are the anode (+). The silkscreen cathode mark identifies pad 1.
 - 4-position DIP (SW1) for node ID offset (e.g. base 0x10: Az = 0x10, El = 0x11). LSS can supersede later. Node IDs must not collide with the servo drives (drive node ID set by its own DIP + P10.06).
 
 ### 7.7 On-board temperature and humidity sensor ✅ (R11, added 2026-12-03)

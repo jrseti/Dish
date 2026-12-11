@@ -3067,7 +3067,7 @@
 	)
 	(text "SW2: I²C pull-ups ON/OFF (4.7 kΩ to the switched +3V3_QWIIC,\nso they cannot back-feed a sensor while the port is off)."
 		(exclude_from_sim no)
-		(at 38.1 147.32 0)
+		(at 83.82 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3078,10 +3078,10 @@
 	)
 	(text "External I²C (Qwiic) port: switched 3.3 V, ESD, switchable pull-ups."
 		(exclude_from_sim no)
-		(at 12.7 12.7 0)
+		(at 16.002 16.002 0)
 		(effects
 			(font
-				(size 1.5 1.5)
+				(size 5.08 5.08)
 			)
 			(justify left top)
 		)
@@ -3100,7 +3100,7 @@
 		(uuid "1f3f7d37-d163-5a15-a900-991e69805ad1")
 	)
 	(junction
-		(at 45.72 116.84)
+		(at 91.44 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "830c8a20-f10b-517f-94c1-dbe71dab7b95")
@@ -3125,7 +3125,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 116.84) (xy 55.88 116.84)
+			(xy 91.44 115.57) (xy 101.6 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3135,7 +3135,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 137.16) (xy 68.58 137.16)
+			(xy 91.44 135.89) (xy 114.3 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3152,6 +3152,16 @@
 			(type default)
 		)
 		(uuid "15915b86-b61b-5133-9569-6a0337bbcef2")
+	)
+	(wire
+		(pts
+			(xy 60.96 73.66) (xy 60.96 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22ab2d7f-b3a0-4722-b65d-61cfb076e763")
 	)
 	(wire
 		(pts
@@ -3175,7 +3185,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 46.99) (xy 38.1 50.8)
+			(xy 36.83 83.82) (xy 36.83 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3185,7 +3195,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 43.18) (xy 157.48 45.72)
+			(xy 34.29 119.38) (xy 34.29 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3215,13 +3225,23 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 35.56) (xy 157.48 33.02)
+			(xy 34.29 111.76) (xy 34.29 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3389f44b-3d9b-54f4-9925-6c9f084199ed")
+	)
+	(wire
+		(pts
+			(xy 71.12 73.66) (xy 60.96 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37cdb285-81b2-4c52-96e3-c683eb905100")
 	)
 	(wire
 		(pts
@@ -3235,7 +3255,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 116.84) (xy 45.72 116.84)
+			(xy 83.82 115.57) (xy 91.44 115.57)
 		)
 		(stroke
 			(width 0)
@@ -3245,7 +3265,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 137.16) (xy 86.36 137.16)
+			(xy 129.54 135.89) (xy 132.08 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3255,7 +3275,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 35.56) (xy 38.1 35.56)
+			(xy 31.75 72.39) (xy 36.83 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3265,7 +3285,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 134.62) (xy 68.58 134.62)
+			(xy 101.6 133.35) (xy 114.3 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3295,7 +3315,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 50.8) (xy 38.1 50.8)
+			(xy 31.75 87.63) (xy 36.83 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3305,7 +3325,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 124.46) (xy 55.88 134.62)
+			(xy 101.6 123.19) (xy 101.6 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3315,7 +3335,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 35.56) (xy 38.1 39.37)
+			(xy 36.83 72.39) (xy 36.83 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3335,7 +3355,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 124.46) (xy 45.72 137.16)
+			(xy 91.44 123.19) (xy 91.44 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3345,7 +3365,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 134.62) (xy 86.36 134.62)
+			(xy 129.54 133.35) (xy 132.08 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3699,7 +3719,7 @@
 	)
 	(hierarchical_label "QWIIC_FLT"
 		(shape output)
-		(at 157.48 45.72 0)
+		(at 34.29 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3710,7 +3730,7 @@
 	)
 	(hierarchical_label "I2C_EXT_SCL"
 		(shape bidirectional)
-		(at 86.36 137.16 0)
+		(at 132.08 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3765,7 +3785,7 @@
 	)
 	(hierarchical_label "I2C_EXT_SDA"
 		(shape bidirectional)
-		(at 86.36 134.62 0)
+		(at 132.08 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3787,7 +3807,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:0603WAF4701T5E")
-		(at 55.88 120.65 0)
+		(at 101.6 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3797,7 +3817,7 @@
 		(dnp no)
 		(uuid "0c4fe05f-15a5-5959-92ad-88a04ecb81b7")
 		(property "Reference" "R26"
-			(at 58.166 119.38 0)
+			(at 103.886 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3808,7 +3828,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 58.166 121.92 0)
+			(at 103.886 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3819,7 +3839,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:RESC1608X55N"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,7 +3850,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/0603WAF4701T5E.pdf"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3841,7 +3861,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3852,7 +3872,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3863,7 +3883,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3874,7 +3894,7 @@
 			)
 		)
 		(property "MPN" "0603WAF4701T5E"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3885,7 +3905,7 @@
 			)
 		)
 		(property "Voltage Rating" "75V"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3896,7 +3916,7 @@
 			)
 		)
 		(property "LCSC Part" "C23162"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,7 +3927,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0603"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3918,7 +3938,7 @@
 			)
 		)
 		(property "Status" "Basic"
-			(at 55.88 120.65 0)
+			(at 101.6 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4123,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 33.02 35.56 0)
+		(at 31.75 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4113,7 +4133,7 @@
 		(dnp no)
 		(uuid "14c9e21a-1961-5eb9-bb97-973dc66d9c0c")
 		(property "Reference" "#PWR7_004"
-			(at 33.02 35.56 0)
+			(at 31.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4124,7 +4144,7 @@
 			)
 		)
 		(property "Value" "+3V3_ISO"
-			(at 33.02 31.96 0)
+			(at 31.75 68.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4134,7 +4154,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 35.56 0)
+			(at 31.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4145,7 +4165,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 35.56 0)
+			(at 31.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4156,7 +4176,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
-			(at 33.02 35.56 0)
+			(at 31.75 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5966,8 +5986,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint_Small")
+		(at 60.96 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7db6c563-5ac6-44eb-9d70-9eef0034f9f7")
+		(property "Reference" "TP39"
+			(at 62.23 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint_Small"
+			(at 62.23 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Status" "Footprint only"
+			(at 60.96 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a6a5f65-a66f-4e3e-86da-ceb55f46919e")
+		)
+		(instances
+			(project "can-encoder"
+				(path "/fa5020ac-5404-485b-985d-f66352a1bb9b/ada414e2-2eb2-51dc-a7c0-c303f07b718b"
+					(reference "TP39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MyParts:DSIC02LSGET")
-		(at 76.2 135.89 0)
+		(at 121.92 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5977,7 +6120,7 @@
 		(dnp no)
 		(uuid "7eb5224e-4779-5b0c-b105-ca3e39194d97")
 		(property "Reference" "SW2"
-			(at 71.12 130.81 0)
+			(at 116.84 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5988,7 +6131,7 @@
 			)
 		)
 		(property "Value" "DSIC02LSGET"
-			(at 71.12 140.97 0)
+			(at 116.84 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5999,7 +6142,7 @@
 			)
 		)
 		(property "Footprint" "CANEncoder:SOP254P930X445-4N"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6010,7 +6153,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/DSIC02LSGET.pdf"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,7 +6164,7 @@
 			)
 		)
 		(property "Description" "DIP switch, 2 positions, SPST, 2.54 mm pitch, SMD gull-wing, -40 to +85 C"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6032,7 +6175,7 @@
 			)
 		)
 		(property "Manufacturer" "KINGTEK"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6043,7 +6186,7 @@
 			)
 		)
 		(property "MPN" "DSIC02LSGET"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6054,7 +6197,7 @@
 			)
 		)
 		(property "LCSC Part" "C54949"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +6208,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD DIP switch 2-pos"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6076,7 +6219,7 @@
 			)
 		)
 		(property "Status" "Extended"
-			(at 76.2 135.89 0)
+			(at 121.92 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6109,7 +6252,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.02 50.8 0)
+		(at 31.75 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6119,7 +6262,7 @@
 		(dnp no)
 		(uuid "919aba7b-774f-57c5-bdeb-f84f5aaa8a4e")
 		(property "Reference" "#PWR7_005"
-			(at 33.02 50.8 0)
+			(at 31.75 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6130,7 +6273,7 @@
 			)
 		)
 		(property "Value" "GND_ISO"
-			(at 33.02 55.4 0)
+			(at 31.75 92.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6140,7 +6283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 50.8 0)
+			(at 31.75 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6151,7 +6294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 50.8 0)
+			(at 31.75 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +6305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
-			(at 33.02 50.8 0)
+			(at 31.75 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6186,7 +6329,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:CL10A105KB8NNNC")
-		(at 38.1 43.18 0)
+		(at 36.83 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6196,7 +6339,7 @@
 		(dnp no)
 		(uuid "98a827d5-b46e-50a4-a61b-116442a85d1d")
 		(property "Reference" "C35"
-			(at 40.64 41.91 0)
+			(at 39.37 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6207,7 +6350,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 40.64 44.45 0)
+			(at 39.37 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6218,7 +6361,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:CAPC1608X95N"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6229,7 +6372,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/CL10A105KB8NNNC.pdf"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6240,7 +6383,7 @@
 			)
 		)
 		(property "Description" "1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6251,7 +6394,7 @@
 			)
 		)
 		(property "Manufacturer" "SAMSUNG"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +6405,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6273,7 +6416,7 @@
 			)
 		)
 		(property "MPN" "CL10A105KB8NNNC"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6284,7 +6427,7 @@
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,7 +6438,7 @@
 			)
 		)
 		(property "LCSC Part" "C15849"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6306,7 +6449,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0603"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6317,7 +6460,7 @@
 			)
 		)
 		(property "Status" "Basic"
-			(at 38.1 43.18 0)
+			(at 36.83 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6891,7 +7034,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:0603WAF1002T5E")
-		(at 157.48 39.37 0)
+		(at 34.29 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6901,7 +7044,7 @@
 		(dnp no)
 		(uuid "e6c79296-ca85-557e-befb-0b1022bea035")
 		(property "Reference" "R25"
-			(at 159.766 38.1 0)
+			(at 36.576 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6912,7 +7055,7 @@
 			)
 		)
 		(property "Value" "10kΩ"
-			(at 159.766 40.64 0)
+			(at 36.576 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6923,7 +7066,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:RESC1608X55N"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6934,7 +7077,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/0603WAF1002T5E.pdf"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6945,7 +7088,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6956,7 +7099,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6967,7 +7110,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6978,7 +7121,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6989,7 +7132,7 @@
 			)
 		)
 		(property "Voltage Rating" "75V"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7000,7 +7143,7 @@
 			)
 		)
 		(property "LCSC Part" "C25804"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7011,7 +7154,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0603"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7022,7 +7165,7 @@
 			)
 		)
 		(property "Status" "Basic"
-			(at 157.48 39.37 0)
+			(at 34.29 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7352,7 +7495,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 157.48 33.02 0)
+		(at 34.29 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7362,7 +7505,7 @@
 		(dnp no)
 		(uuid "fc3c69de-d069-5b01-9ba3-6c9336a399a5")
 		(property "Reference" "#PWR7_009"
-			(at 157.48 33.02 0)
+			(at 34.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7373,7 +7516,7 @@
 			)
 		)
 		(property "Value" "+3V3_ISO"
-			(at 157.48 29.42 0)
+			(at 34.29 105.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7383,7 +7526,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 33.02 0)
+			(at 34.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +7537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 33.02 0)
+			(at 34.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7405,7 +7548,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
-			(at 157.48 33.02 0)
+			(at 34.29 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7429,7 +7572,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 38.1 116.84 0)
+		(at 83.82 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7439,7 +7582,7 @@
 		(dnp no)
 		(uuid "fd4d3b40-6541-5d97-a70c-658742d68aad")
 		(property "Reference" "#PWR7_017"
-			(at 38.1 116.84 0)
+			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7450,7 +7593,7 @@
 			)
 		)
 		(property "Value" "+3V3_QWIIC"
-			(at 38.1 113.24 0)
+			(at 83.82 111.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7460,7 +7603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 116.84 0)
+			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7471,7 +7614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 116.84 0)
+			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7482,7 +7625,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
-			(at 38.1 116.84 0)
+			(at 83.82 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7506,7 +7649,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:0603WAF4701T5E")
-		(at 45.72 120.65 0)
+		(at 91.44 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7516,7 +7659,7 @@
 		(dnp no)
 		(uuid "ff0952fe-b985-55ff-b741-fe7cfa250378")
 		(property "Reference" "R27"
-			(at 48.006 119.38 0)
+			(at 93.726 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7527,7 +7670,7 @@
 			)
 		)
 		(property "Value" "4.7kΩ"
-			(at 48.006 121.92 0)
+			(at 93.726 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7538,7 +7681,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:RESC1608X55N"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7549,7 +7692,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/0603WAF4701T5E.pdf"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7560,7 +7703,7 @@
 			)
 		)
 		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7571,7 +7714,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7582,7 +7725,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7593,7 +7736,7 @@
 			)
 		)
 		(property "MPN" "0603WAF4701T5E"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7604,7 +7747,7 @@
 			)
 		)
 		(property "Voltage Rating" "75V"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7615,7 +7758,7 @@
 			)
 		)
 		(property "LCSC Part" "C23162"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7626,7 +7769,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD 0603"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7637,7 +7780,7 @@
 			)
 		)
 		(property "Status" "Basic"
-			(at 45.72 120.65 0)
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

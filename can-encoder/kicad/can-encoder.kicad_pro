@@ -626,6 +626,10 @@
         "pattern": "/Iso_Power/XFMR_D2"
       },
       {
+        "netclass": "Field",
+        "pattern": "/Iso_Power/XFMR_EN"
+      },
+      {
         "netclass": "Limit loop",
         "pattern": "/Limit_Loop/+24V_LS"
       },

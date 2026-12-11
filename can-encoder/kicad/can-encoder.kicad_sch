@@ -332,7 +332,7 @@
 	)
 	(text "Isolation domains:\n  F   = CAN bus side: GND_F, CAN_V+, +24V_F, +5V_F (Bus_Power, CAN bus pins, Iso_Power primary).\n  ISO = logic: GND_ISO, +5V_ISO, +3V3_ISO, +3V3_QWIIC (MCU, Encoder, I2C_Port, logic side of CAN and optos).\n  LS  = limit-switch loop, floating (Limit_Loop).\nOnly U5 (ISO1042), T1, U8/U9 (optos) and C22 (DNP Y1 cap) cross domains.\nNever join GND_F, GND_ISO or the LS loop. Keep barrier creepage per spec §10."
 		(exclude_from_sim no)
-		(at 12.7 137.16 0)
+		(at 25.654 132.842 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -352,12 +352,12 @@
 		)
 		(uuid "7c76e703-80e4-5ae6-a54f-7b2d6e45f685")
 	)
-	(text "CAN encoder board. Spec: design/encoder-board-design-spec.md rev 1.4;\ndecisions D1–D7 and calculations: design/design_notes.md."
+	(text "CAN encoder board"
 		(exclude_from_sim no)
-		(at 12.7 12.7 0)
+		(at 14.478 16.002 0)
 		(effects
 			(font
-				(size 1.5 1.5)
+				(size 5.08 5.08)
 			)
 			(justify left top)
 		)
@@ -371,7 +371,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 64.77) (xy 231.14 66.04)
+			(xy 231.14 60.96) (xy 231.14 66.04)
 		)
 		(stroke
 			(width 0)
@@ -538,6 +538,16 @@
 			(type default)
 		)
 		(uuid "d05a15c9-12bd-51e7-84e5-009bc9348823")
+	)
+	(wire
+		(pts
+			(xy 228.6 60.96) (xy 231.14 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d68d30af-6292-4197-a2f0-f819f445a6fe")
 	)
 	(wire
 		(pts
@@ -4817,7 +4827,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 231.14 64.77 0)
+		(at 228.6 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4827,18 +4837,18 @@
 		(dnp no)
 		(uuid "71fa3b43-c460-45b7-9bb9-17978870ac33")
 		(property "Reference" "TP31"
-			(at 232.41 63.5 0)
+			(at 229.87 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4850,7 +4860,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4861,7 +4871,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4872,7 +4882,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4883,7 +4893,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4894,7 +4904,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4915,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4916,7 +4926,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 231.14 64.77 0)
+			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

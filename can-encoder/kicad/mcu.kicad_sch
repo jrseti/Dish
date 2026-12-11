@@ -11,6 +11,446 @@
 		(company "JRSETI")
 	)
 	(lib_symbols
+		(symbol "CANEncoder:19-213_G6W-FN1P1B_5T"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Green"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CANEncoder:LEDC1608X70N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C2986019.html"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "LED yellow-green 0603, 570-574.5 nm, Vf 1.75-2.35 V, frosted lens"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2986019"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "19-213/G6W-FN1P1B/5T"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Everlight"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "19-213_G6W-FN1P1B_5T_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.52) (xy 1.27 0) (xy -1.27 1.78) (xy -1.27 -1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.02 2.54) (xy 2.79 4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.03) (xy 1.27 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.03 1.52) (xy 3.81 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.79 4.32) (xy 1.78 3.81) (xy 2.29 3.3) (xy 2.79 4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 3.3) (xy 2.79 2.79) (xy 3.3 2.29) (xy 3.81 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "19-213_G6W-FN1P1B_5T_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CANEncoder:KT-0603R"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Red"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CANEncoder:LEDC1608X70N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/KT-0603R.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "LED red 0603, 615-630 nm, Vf 1.8-2.4 V at 20 mA, water clear"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2286"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "KT-0603R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Hubei KENTO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "KT-0603R_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.52) (xy 1.27 0) (xy -1.27 1.78) (xy -1.27 -1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.02 2.54) (xy 2.79 4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.03) (xy 1.27 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.03 1.52) (xy 3.81 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.79 4.32) (xy 1.78 3.81) (xy 2.29 3.3) (xy 2.79 4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 3.3) (xy 2.79 2.79) (xy 3.3 2.29) (xy 3.81 3.3)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "KT-0603R_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_ST_STDC14"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1081,223 +1521,6 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:19-213_G6W-FN1P1B_5T"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Green"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:LEDC1608X70N"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C2986019.html"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LED yellow-green 0603, 570-574.5 nm, Vf 1.75-2.35 V, frosted lens"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C2986019"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "19-213/G6W-FN1P1B/5T"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD 0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Everlight"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "19-213_G6W-FN1P1B_5T_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.52) (xy 1.27 0) (xy -1.27 1.78) (xy -1.27 -1.52)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.02 2.54) (xy 2.79 4.32)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.03) (xy 1.27 -2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.03 1.52) (xy 3.81 3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.79 4.32) (xy 1.78 3.81) (xy 2.29 3.3) (xy 2.79 4.32)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 3.3) (xy 2.79 2.79) (xy 3.3 2.29) (xy 3.81 3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "19-213_G6W-FN1P1B_5T_1_1"
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2837,223 +3060,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MyParts:KT-0603R"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Red"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyParts:LEDC1608X70N"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYPARTS_DATASHEETS}/KT-0603R.pdf"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LED red 0603, 615-630 nm, Vf 1.8-2.4 V at 20 mA, water clear"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C2286"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "KT-0603R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pkg Type" "SMD 0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Hubei KENTO"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "KT-0603R_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.52) (xy 1.27 0) (xy -1.27 1.78) (xy -1.27 -1.52)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.02 2.54) (xy 2.79 4.32)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.03) (xy 1.27 -2.03)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.03 1.52) (xy 3.81 3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.79 4.32) (xy 1.78 3.81) (xy 2.29 3.3) (xy 2.79 4.32)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 3.3) (xy 2.79 2.79) (xy 3.3 2.29) (xy 3.81 3.3)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "KT-0603R_1_1"
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4857,7 +4863,7 @@
 	)
 	(text "SW1 node ID: ON = 0 (MCU internal pull-ups)"
 		(exclude_from_sim no)
-		(at 55.88 170.18 0)
+		(at 69.85 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4879,7 +4885,7 @@
 	)
 	(text "BOOT0: 10 kΩ pull-down. Bridge TP4 to TP5\n(adjacent pads) to enter the ROM bootloader.\nDo not use PB8 for anything else."
 		(exclude_from_sim no)
-		(at 38.1 116.84 0)
+		(at 60.96 114.046 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4915,7 +4921,7 @@
 		(at 12.7 12.7 0)
 		(effects
 			(font
-				(size 1.5 1.5)
+				(size 5.08 5.08)
 			)
 			(justify left top)
 		)
@@ -4972,13 +4978,19 @@
 		(uuid "080a9107-417e-5aa8-b65e-1bc2411cc6eb")
 	)
 	(junction
+		(at 337.82 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10ff3817-aa4d-44d1-a50b-fb38d2c44f28")
+	)
+	(junction
 		(at 191.77 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ff403d1-62c9-595c-a860-939d6f400fa9")
 	)
 	(junction
-		(at 86.36 156.21)
+		(at 100.33 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "317075b4-15ad-5637-8942-6c3833a8586d")
@@ -4990,22 +5002,28 @@
 		(uuid "33094a92-33e8-5ff1-8008-c5dc1d514c96")
 	)
 	(junction
-		(at 67.31 151.13)
+		(at 81.28 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "34afcb21-0235-4a58-b31e-f026d9d7b446")
 	)
 	(junction
-		(at 165.1 130.81)
+		(at 76.2 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "39d38f20-6906-49db-9c50-a493999c7150")
+		(uuid "3758d7d3-e0b0-445a-b865-e2431d589a51")
 	)
 	(junction
-		(at 86.36 158.75)
+		(at 100.33 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56df722b-8c80-5d8d-bacc-f774222ebc25")
+	)
+	(junction
+		(at 317.5 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ac84fe6-0e2f-4481-b611-f2d9ad953b11")
 	)
 	(junction
 		(at 167.64 33.02)
@@ -5044,6 +5062,12 @@
 		(uuid "a0f937f9-3155-5199-9f7e-0b47f6a7a32f")
 	)
 	(junction
+		(at 271.78 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a161b165-50b4-4b3f-a67d-2446e4482d6d")
+	)
+	(junction
 		(at 167.64 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5074,7 +5098,7 @@
 		(uuid "cceb8ff2-6186-53cb-be2b-dfcdbd681192")
 	)
 	(junction
-		(at 67.31 158.75)
+		(at 81.28 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf760b34-7915-4bbf-942a-da4b7ea16888")
@@ -5098,7 +5122,7 @@
 		(uuid "d2d2163a-cb70-5739-9606-79b86276cf8c")
 	)
 	(junction
-		(at 86.36 153.67)
+		(at 100.33 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7f368b7-bd58-51ee-aa54-61ff22cb9aaf")
@@ -5201,16 +5225,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 121.92) (xy 269.24 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04f9939b-f201-4e2c-a8c0-dcfe56502424")
-	)
-	(wire
-		(pts
 			(xy 68.58 38.1) (xy 66.04 38.1)
 		)
 		(stroke
@@ -5231,26 +5245,6 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 134.62) (xy 317.5 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "098cb175-cd1d-52c4-9c48-7bac9a769468")
-	)
-	(wire
-		(pts
-			(xy 254 179.07) (xy 254 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bce80e7-70f3-5531-9b06-5b6f76987b58")
-	)
-	(wire
-		(pts
 			(xy 214.63 146.05) (xy 217.17 146.05)
 		)
 		(stroke
@@ -5261,7 +5255,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 156.21) (xy 86.36 158.75)
+			(xy 254 170.18) (xy 254 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2e5ba6-0179-4b85-9152-8c0ff9f53697")
+	)
+	(wire
+		(pts
+			(xy 100.33 149.86) (xy 100.33 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5281,7 +5285,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 158.75) (xy 86.36 158.75)
+			(xy 97.79 152.4) (xy 100.33 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5311,7 +5315,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 153.67) (xy 86.36 156.21)
+			(xy 100.33 147.32) (xy 100.33 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5341,7 +5345,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 129.54) (xy 274.32 132.08)
+			(xy 274.32 133.35) (xy 274.32 135.89)
 		)
 		(stroke
 			(width 0)
@@ -5358,6 +5362,16 @@
 			(type default)
 		)
 		(uuid "1d075afe-7548-503d-a65d-aac8c61de0e8")
+	)
+	(wire
+		(pts
+			(xy 269.24 121.92) (xy 269.24 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f722525-5c5d-4a91-a498-99d2810513b2")
 	)
 	(wire
 		(pts
@@ -5381,7 +5395,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 151.13) (xy 86.36 153.67)
+			(xy 100.33 144.78) (xy 100.33 147.32)
 		)
 		(stroke
 			(width 0)
@@ -5401,6 +5415,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 179.07) (xy 254 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25b68498-fc26-4b7b-af29-a6d6267510d2")
+	)
+	(wire
+		(pts
 			(xy 137.16 48.26) (xy 147.32 48.26)
 		)
 		(stroke
@@ -5411,33 +5435,13 @@
 	)
 	(wire
 		(pts
-			(xy 299.72 78.74) (xy 299.72 81.28)
+			(xy 299.72 73.66) (xy 299.72 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "27a2b70f-9098-58bf-beb2-4534bb3b42bc")
-	)
-	(wire
-		(pts
-			(xy 96.52 93.98) (xy 96.52 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29ff8500-2fd5-5036-961b-804aaec4cd12")
-	)
-	(wire
-		(pts
-			(xy 254 167.64) (xy 254 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2fab508e-33d9-5b77-bfe6-18a86e7d819b")
 	)
 	(wire
 		(pts
@@ -5471,6 +5475,16 @@
 	)
 	(wire
 		(pts
+			(xy 311.15 105.41) (xy 317.5 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334d8709-3dd4-4370-ae50-0e16dc32bffb")
+	)
+	(wire
+		(pts
 			(xy 137.16 33.02) (xy 147.32 33.02)
 		)
 		(stroke
@@ -5481,7 +5495,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 93.98) (xy 76.2 91.44)
+			(xy 76.2 93.98) (xy 76.2 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5491,7 +5505,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 149.86) (xy 67.31 151.13)
+			(xy 81.28 138.43) (xy 81.28 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5521,16 +5535,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 124.46) (xy 271.78 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "403351fe-8514-43b1-99d2-f44f0268330e")
-	)
-	(wire
-		(pts
 			(xy 147.32 33.02) (xy 147.32 36.83)
 		)
 		(stroke
@@ -5548,6 +5552,16 @@
 			(type default)
 		)
 		(uuid "48b8fecb-07fe-5869-beb3-36ec9e4e7347")
+	)
+	(wire
+		(pts
+			(xy 271.78 123.19) (xy 271.78 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48f3c362-b95c-4d9f-b28e-359e39a0472c")
 	)
 	(wire
 		(pts
@@ -5611,6 +5625,16 @@
 	)
 	(wire
 		(pts
+			(xy 332.74 105.41) (xy 337.82 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5733dcd9-b2c8-4fcd-9823-21de4f04eaf0")
+	)
+	(wire
+		(pts
 			(xy 214.63 123.19) (xy 217.17 123.19)
 		)
 		(stroke
@@ -5641,7 +5665,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 78.74) (xy 269.24 81.28)
+			(xy 269.24 73.66) (xy 269.24 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5661,7 +5685,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 78.74) (xy 284.48 81.28)
+			(xy 284.48 73.66) (xy 284.48 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5681,23 +5705,13 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 156.21) (xy 86.36 156.21)
+			(xy 97.79 149.86) (xy 100.33 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "64c2fe97-35fe-56a2-b107-1238920b4ebc")
-	)
-	(wire
-		(pts
-			(xy 248.92 182.88) (xy 254 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65bb4f4f-d374-52f2-a864-4aaa9c27a93b")
 	)
 	(wire
 		(pts
@@ -5811,6 +5825,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 92.71) (xy 76.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803e7539-f8c2-4c2d-a6a0-ef46de1aa8ee")
+	)
+	(wire
+		(pts
 			(xy 364.49 134.62) (xy 364.49 137.16)
 		)
 		(stroke
@@ -5838,6 +5862,16 @@
 			(type default)
 		)
 		(uuid "858661d8-9771-5dfe-90f1-096d9c33906f")
+	)
+	(wire
+		(pts
+			(xy 76.2 156.21) (xy 81.28 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8992166f-fe68-44cc-b491-bbc0d18b50e1")
 	)
 	(wire
 		(pts
@@ -5881,7 +5915,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 121.92) (xy 271.78 124.46)
+			(xy 271.78 121.92) (xy 271.78 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5921,13 +5955,23 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 101.6) (xy 337.82 106.68)
+			(xy 337.82 101.6) (xy 337.82 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "981bb256-6987-581d-9611-d5772c0a363b")
+	)
+	(wire
+		(pts
+			(xy 317.5 105.41) (xy 317.5 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9960a03c-de64-4d04-ad92-dc582014586b")
 	)
 	(wire
 		(pts
@@ -5951,13 +5995,13 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 153.67) (xy 66.04 153.67)
+			(xy 64.77 147.32) (xy 82.55 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ffd3804-a5f2-56b1-b1a9-444c61e72229")
+		(uuid "a19067ff-a4b9-49af-bffe-b09f8493921c")
 	)
 	(wire
 		(pts
@@ -6001,7 +6045,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 129.54) (xy 259.08 132.08)
+			(xy 260.35 133.35) (xy 260.35 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6038,16 +6082,6 @@
 			(type default)
 		)
 		(uuid "ad670538-b85f-5856-ac57-cc9959b0c110")
-	)
-	(wire
-		(pts
-			(xy 248.92 167.64) (xy 254 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af1b747f-3cdc-5c96-8d7f-867773892e37")
 	)
 	(wire
 		(pts
@@ -6091,7 +6125,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 160.02) (xy 67.31 158.75)
+			(xy 81.28 152.4) (xy 81.28 156.21)
 		)
 		(stroke
 			(width 0)
@@ -6101,7 +6135,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 101.6) (xy 317.5 106.68)
+			(xy 317.5 101.6) (xy 317.5 105.41)
 		)
 		(stroke
 			(width 0)
@@ -6131,13 +6165,23 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 101.6) (xy 111.76 99.06)
+			(xy 99.06 100.33) (xy 99.06 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba66bc0b-3a0c-5053-bf91-015d2764eadc")
+	)
+	(wire
+		(pts
+			(xy 337.82 105.41) (xy 337.82 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbc5421c-a160-467d-9cb8-c2562645feac")
 	)
 	(wire
 		(pts
@@ -6151,7 +6195,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 78.74) (xy 254 81.28)
+			(xy 254 73.66) (xy 254 76.2)
 		)
 		(stroke
 			(width 0)
@@ -6261,16 +6305,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 132.08) (xy 165.1 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d17e56ef-4acf-4eb9-9f5a-016611c37362")
-	)
-	(wire
-		(pts
 			(xy 132.08 33.02) (xy 137.16 33.02)
 		)
 		(stroke
@@ -6291,7 +6325,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 158.75) (xy 66.04 158.75)
+			(xy 82.55 152.4) (xy 80.01 152.4)
 		)
 		(stroke
 			(width 0)
@@ -6301,13 +6335,13 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 21.59) (xy 16.51 21.59)
+			(xy 81.28 138.43) (xy 76.2 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d8b92fdc-2e6d-448a-b11a-3872b5f4124c")
+		(uuid "db4bb7ea-77f1-4fad-ba60-d9293c6de9f3")
 	)
 	(wire
 		(pts
@@ -6351,7 +6385,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 151.13) (xy 66.04 151.13)
+			(xy 82.55 144.78) (xy 80.01 144.78)
 		)
 		(stroke
 			(width 0)
@@ -6411,16 +6445,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 156.21) (xy 66.04 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4deaac3-9ebf-52b9-9690-662a454ab017")
-	)
-	(wire
-		(pts
 			(xy 166.37 102.87) (xy 163.83 102.87)
 		)
 		(stroke
@@ -6431,7 +6455,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 153.67) (xy 86.36 153.67)
+			(xy 97.79 147.32) (xy 100.33 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6468,6 +6492,16 @@
 			(type default)
 		)
 		(uuid "e91fee0b-2967-5e3e-8aec-19a39761f555")
+	)
+	(wire
+		(pts
+			(xy 76.2 92.71) (xy 81.28 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9967421-1923-49ce-88b9-5f2c64cf993d")
 	)
 	(wire
 		(pts
@@ -6531,16 +6565,6 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 134.62) (xy 337.82 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f48ddc13-efc8-5871-9a0a-c13d25707a4b")
-	)
-	(wire
-		(pts
 			(xy 186.69 82.55) (xy 186.69 80.01)
 		)
 		(stroke
@@ -6571,6 +6595,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 149.86) (xy 82.55 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd8798e2-a101-467e-b154-ddc6a79fb218")
+	)
+	(wire
+		(pts
 			(xy 147.32 48.26) (xy 157.48 48.26)
 		)
 		(stroke
@@ -6581,13 +6615,23 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 151.13) (xy 86.36 151.13)
+			(xy 97.79 144.78) (xy 100.33 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fded4393-958c-599f-b713-deecd877dadf")
+	)
+	(wire
+		(pts
+			(xy 269.24 123.19) (xy 271.78 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe41664b-7906-4b1a-8a24-8c3130f7791e")
 	)
 	(wire
 		(pts
@@ -9914,7 +9958,7 @@
 		(uuid "09674ebd-8972-560e-9a14-f493a74bf898")
 	)
 	(label "NRST"
-		(at 299.72 81.28 0)
+		(at 299.72 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9944,12 +9988,12 @@
 		(uuid "1113ec59-aab8-5d16-9a86-047ab2f96573")
 	)
 	(label "UART_RX"
-		(at 363.22 129.54 0)
+		(at 363.22 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "126c201d-4f82-4918-b48e-2f7b222553c3")
 	)
@@ -10004,7 +10048,7 @@
 		(uuid "27c6d3b9-759c-5423-b8a2-c57b133c1c98")
 	)
 	(label "NODE_ID0"
-		(at 66.04 151.13 180)
+		(at 80.01 144.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10012,16 +10056,6 @@
 			(justify right bottom)
 		)
 		(uuid "2bb91ba5-43be-5f3d-8aff-d30b92b1bfed")
-	)
-	(label "NODE_ID1"
-		(at 165.1 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2d54f5c5-578a-420e-a3f7-3bd26cc41dc3")
 	)
 	(label "LED_ERR"
 		(at 337.82 91.44 0)
@@ -10042,16 +10076,6 @@
 			(justify left bottom)
 		)
 		(uuid "307935c7-4cbd-5fdf-b006-7080bf0400f1")
-	)
-	(label "NODE_ID1"
-		(at 16.51 21.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "308ba190-68e9-4ea2-8495-c6119a29b19e")
 	)
 	(label "I2C_ENV_SCL"
 		(at 217.17 133.35 0)
@@ -10134,24 +10158,14 @@
 		(uuid "5a6ab5dc-9a52-5ce3-9714-de552f4f946c")
 	)
 	(label "UART_TX"
-		(at 363.22 132.08 0)
+		(at 363.22 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5feb25b6-7867-448e-884e-4a6e23a4bafc")
-	)
-	(label "LED_RUN_A"
-		(at 317.5 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6f43a2a7-f381-50a3-be9c-f081f5163d39")
 	)
 	(label "BOOT0"
 		(at 76.2 91.44 0)
@@ -10162,16 +10176,6 @@
 			(justify left bottom)
 		)
 		(uuid "721e235e-4591-5702-a3eb-b3365753acf5")
-	)
-	(label "BOOT0"
-		(at 96.52 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7d9f4a5d-e1d7-58cc-9d6e-7ae0f238e368")
 	)
 	(label "LED_ERR_A"
 		(at 337.82 104.14 0)
@@ -10184,7 +10188,7 @@
 		(uuid "828882ca-ce42-5659-b24d-7f330eea4939")
 	)
 	(label "UART_RX"
-		(at 274.32 132.08 0)
+		(at 274.32 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10224,7 +10228,7 @@
 		(uuid "8c113371-5e17-5968-b814-f04421118be3")
 	)
 	(label "SWCLK"
-		(at 269.24 81.28 0)
+		(at 269.24 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10264,7 +10268,7 @@
 		(uuid "a15e5bea-6c99-5f05-9616-f319f6320544")
 	)
 	(label "SWO"
-		(at 284.48 81.28 0)
+		(at 284.48 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10304,7 +10308,7 @@
 		(uuid "b75d75ce-3c18-5cb3-8f5d-61373dee6738")
 	)
 	(label "UART_TX"
-		(at 259.08 132.08 0)
+		(at 260.35 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10344,7 +10348,7 @@
 		(uuid "c6d11968-fe66-5b1c-84ac-f38c2645731e")
 	)
 	(label "NODE_ID1"
-		(at 66.04 153.67 180)
+		(at 80.01 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10394,7 +10398,7 @@
 		(uuid "e519f1c4-9f49-5f90-900c-17dcfe2d603c")
 	)
 	(label "SWDIO"
-		(at 254 81.28 0)
+		(at 254 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10404,7 +10408,7 @@
 		(uuid "e7ea5e15-46e7-53ab-a61b-0250b711711f")
 	)
 	(label "NODE_ID3"
-		(at 66.04 158.75 180)
+		(at 80.01 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10424,7 +10428,7 @@
 		(uuid "eae0e6e8-ce49-5a1a-a6bf-744174ac0094")
 	)
 	(label "NODE_ID2"
-		(at 66.04 156.21 180)
+		(at 80.01 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10442,16 +10446,6 @@
 			(justify right bottom)
 		)
 		(uuid "ee3e54ba-32ec-5f4f-9097-f7d611676e99")
-	)
-	(label "LED_ERR_A"
-		(at 337.82 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f667ee13-ccae-5bff-a811-d2a1fe85f739")
 	)
 	(label "NRST"
 		(at 163.83 102.87 180)
@@ -11414,7 +11408,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 248.92 167.64 0)
+		(at 254 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11424,7 +11418,7 @@
 		(dnp no)
 		(uuid "17375ec3-5051-5e3a-922f-d14042c34fa1")
 		(property "Reference" "#PWR5_020"
-			(at 248.92 167.64 0)
+			(at 254 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11435,7 +11429,7 @@
 			)
 		)
 		(property "Value" "+3V3_ISO"
-			(at 248.92 164.04 0)
+			(at 254 166.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11445,7 +11439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 167.64 0)
+			(at 254 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11456,7 +11450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 167.64 0)
+			(at 254 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11467,7 +11461,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
-			(at 248.92 167.64 0)
+			(at 254 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12177,7 +12171,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 96.52 93.98 0)
+		(at 81.28 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12187,7 +12181,7 @@
 		(dnp no)
 		(uuid "3082c84b-8176-5917-a729-14f1c939ca4d")
 		(property "Reference" "TP4"
-			(at 97.79 92.71 0)
+			(at 82.296 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12198,7 +12192,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 97.79 95.25 0)
+			(at 82.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12210,7 +12204,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12221,7 +12215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12232,7 +12226,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12243,7 +12237,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12254,7 +12248,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12265,7 +12259,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12276,7 +12270,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 96.52 93.98 0)
+			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12300,7 +12294,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 274.32 129.54 0)
+		(at 274.32 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12310,7 +12304,7 @@
 		(dnp no)
 		(uuid "37fc7d96-0ce7-5611-9b77-3c04416be85f")
 		(property "Reference" "TP2"
-			(at 275.59 128.27 0)
+			(at 275.59 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12321,7 +12315,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 275.59 130.81 0)
+			(at 275.59 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12333,7 +12327,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12344,7 +12338,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12355,7 +12349,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12366,7 +12360,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12377,7 +12371,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12388,7 +12382,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12399,7 +12393,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 274.32 129.54 0)
+			(at 274.32 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12739,7 +12733,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 337.82 134.62 0)
+		(at 332.74 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12749,7 +12743,7 @@
 		(dnp no)
 		(uuid "3949dc66-8602-5bdf-bda1-7e862eb0620a")
 		(property "Reference" "TP17"
-			(at 339.09 133.35 0)
+			(at 331.216 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12760,7 +12754,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 339.09 135.89 0)
+			(at 334.01 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12772,7 +12766,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12783,7 +12777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12794,7 +12788,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12805,7 +12799,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12816,7 +12810,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12827,7 +12821,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12838,7 +12832,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 337.82 134.62 0)
+			(at 332.74 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12939,7 +12933,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 269.24 78.74 0)
+		(at 269.24 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12949,7 +12943,7 @@
 		(dnp no)
 		(uuid "3e293c23-1cf4-50d2-9be7-caff352ad4a3")
 		(property "Reference" "TP24"
-			(at 270.51 77.47 0)
+			(at 270.51 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12960,7 +12954,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 270.51 80.01 0)
+			(at 270.51 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12972,7 +12966,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12983,7 +12977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12994,7 +12988,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13005,7 +12999,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13016,7 +13010,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13027,7 +13021,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13038,7 +13032,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 269.24 78.74 0)
+			(at 269.24 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13061,7 +13055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:KT-0603R")
+		(lib_id "CANEncoder:KT-0603R")
 		(at 337.82 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -13093,7 +13087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MyParts:LEDC1608X70N"
+		(property "Footprint" "CANEncoder:LEDC1608X70N"
 			(at 337.82 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13181,10 +13175,10 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "2"
 			(uuid "afee661f-1692-5e89-b8e0-18286991e892")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "676e97ae-ffa7-53b8-950c-667290ea7bea")
 		)
 		(instances
@@ -13275,7 +13269,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 254 78.74 0)
+		(at 254 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13285,7 +13279,7 @@
 		(dnp no)
 		(uuid "4c050418-2aea-5174-be75-d62b1532b75b")
 		(property "Reference" "TP23"
-			(at 255.27 77.47 0)
+			(at 255.27 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13296,7 +13290,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 255.27 80.01 0)
+			(at 255.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13308,7 +13302,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13319,7 +13313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13330,7 +13324,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13341,7 +13335,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13352,7 +13346,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13363,7 +13357,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13374,7 +13368,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 254 78.74 0)
+			(at 254 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +13670,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 111.76 99.06 0)
+		(at 99.06 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13686,7 +13680,7 @@
 		(dnp no)
 		(uuid "624e4d9f-49df-5811-8853-ca50fee76d08")
 		(property "Reference" "#PWR5_013"
-			(at 111.76 99.06 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +13691,7 @@
 			)
 		)
 		(property "Value" "+3V3_ISO"
-			(at 111.76 95.46 0)
+			(at 99.06 94.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13707,7 +13701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 99.06 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13718,7 +13712,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 99.06 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13729,7 +13723,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"+3V3\\\""
-			(at 111.76 99.06 0)
+			(at 99.06 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13753,7 +13747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 86.36 158.75 0)
+		(at 100.33 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13763,7 +13757,7 @@
 		(dnp no)
 		(uuid "62a63527-df17-567e-9c1c-2ff1d59b322d")
 		(property "Reference" "#PWR5_019"
-			(at 86.36 158.75 0)
+			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13774,7 +13768,7 @@
 			)
 		)
 		(property "Value" "GND_ISO"
-			(at 86.36 163.35 0)
+			(at 100.33 157 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13784,7 +13778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 158.75 0)
+			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13795,7 +13789,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 158.75 0)
+			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13806,7 +13800,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
-			(at 86.36 158.75 0)
+			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14008,7 +14002,7 @@
 			)
 		)
 		(property "Value" "STDC14"
-			(at 261.62 90.17 0)
+			(at 265.43 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14305,7 +14299,7 @@
 	)
 	(symbol
 		(lib_id "MyParts:DSIC04LSGET")
-		(at 76.2 154.94 0)
+		(at 90.17 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14315,7 +14309,7 @@
 		(dnp no)
 		(uuid "6c0fdce9-54d3-5911-9dee-b2fe24b6e442")
 		(property "Reference" "SW1"
-			(at 68.58 147.32 0)
+			(at 82.55 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14326,7 +14320,7 @@
 			)
 		)
 		(property "Value" "DSIC04LSGET"
-			(at 73.66 147.32 0)
+			(at 87.63 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14337,7 +14331,7 @@
 			)
 		)
 		(property "Footprint" "CANEncoder:SOP254P930X445-8N"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14348,7 +14342,7 @@
 			)
 		)
 		(property "Datasheet" "${MYPARTS_DATASHEETS}/DSIC04LSGET.pdf"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14359,7 +14353,7 @@
 			)
 		)
 		(property "Description" "DIP switch, 4 positions, SPST, 2.54 mm pitch, SMD gull-wing, -40 to +85 C"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14370,7 +14364,7 @@
 			)
 		)
 		(property "Manufacturer" "KINGTEK"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14381,7 +14375,7 @@
 			)
 		)
 		(property "MPN" "DSIC04LSGET"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14392,7 +14386,7 @@
 			)
 		)
 		(property "LCSC Part" "C54950"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14403,7 +14397,7 @@
 			)
 		)
 		(property "Pkg Type" "SMD DIP switch 4-pos"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14414,7 +14408,7 @@
 			)
 		)
 		(property "Status" "Extended"
-			(at 76.2 154.94 0)
+			(at 90.17 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14459,7 +14453,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 259.08 129.54 0)
+		(at 260.35 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14469,7 +14463,7 @@
 		(dnp no)
 		(uuid "703e5806-6f01-50d3-8efd-4c79554655fc")
 		(property "Reference" "TP1"
-			(at 260.35 128.27 0)
+			(at 261.62 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14480,7 +14474,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 260.35 130.81 0)
+			(at 261.62 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14492,7 +14486,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14503,7 +14497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14514,7 +14508,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14525,7 +14519,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14536,7 +14530,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14547,7 +14541,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14558,7 +14552,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 259.08 129.54 0)
+			(at 260.35 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +14576,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 160.02 0)
+		(at 76.2 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14592,7 +14586,7 @@
 		(dnp no)
 		(uuid "70c7cc4d-9572-4578-a3a7-e74b410c073f")
 		(property "Reference" "TP34"
-			(at 68.58 161.29 0)
+			(at 70.612 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14603,7 +14597,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14615,7 +14609,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14626,7 +14620,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14637,7 +14631,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14648,7 +14642,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14659,7 +14653,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14670,7 +14664,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14681,7 +14675,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 67.31 160.02 0)
+			(at 76.2 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14726,7 +14720,7 @@
 			)
 		)
 		(property "Value" "GND_ISO"
-			(at 271.78 129.06 0)
+			(at 271.272 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14782,7 +14776,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 284.48 78.74 0)
+		(at 284.48 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14792,7 +14786,7 @@
 		(dnp no)
 		(uuid "7e7ef021-77b5-5240-a5ba-66ffa8755a30")
 		(property "Reference" "TP25"
-			(at 285.75 77.47 0)
+			(at 285.75 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14803,7 +14797,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 285.75 80.01 0)
+			(at 285.75 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14815,7 +14809,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14826,7 +14820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14837,7 +14831,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14848,7 +14842,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14859,7 +14853,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14870,7 +14864,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14881,7 +14875,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 284.48 78.74 0)
+			(at 284.48 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15356,7 +15350,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 165.1 132.08 0)
+		(at 64.77 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15366,7 +15360,7 @@
 		(dnp no)
 		(uuid "a632802d-2708-4638-82dd-f3bc5dd6e0af")
 		(property "Reference" "TP33"
-			(at 166.37 133.35 0)
+			(at 58.166 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15377,7 +15371,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15389,7 +15383,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15400,7 +15394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15411,7 +15405,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15422,7 +15416,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15433,7 +15427,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15444,7 +15438,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15455,7 +15449,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 165.1 132.08 0)
+			(at 64.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15556,7 +15550,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 67.31 149.86 0)
+		(at 76.2 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15566,18 +15560,18 @@
 		(dnp no)
 		(uuid "ad86220f-2f62-4e6e-99a2-00d56d35fd8b")
 		(property "Reference" "TP32"
-			(at 68.58 148.59 0)
+			(at 74.93 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15589,7 +15583,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15600,7 +15594,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15611,7 +15605,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15622,7 +15616,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15633,7 +15627,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15644,7 +15638,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15655,7 +15649,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 67.31 149.86 0)
+			(at 76.2 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15679,7 +15673,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 26.67 21.59 0)
+		(at 64.77 147.32 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15689,7 +15684,7 @@
 		(dnp no)
 		(uuid "aff8abf0-4d27-490f-a4d3-196e7d8a17c9")
 		(property "Reference" "TP35"
-			(at 27.94 21.59 0)
+			(at 62.992 147.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15700,7 +15695,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15712,7 +15707,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15723,7 +15718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15734,7 +15729,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15745,7 +15740,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15756,7 +15751,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15767,7 +15762,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15778,7 +15773,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 26.67 21.59 0)
+			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16272,7 +16267,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 111.76 101.6 180)
+		(at 99.06 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16282,7 +16277,7 @@
 		(dnp no)
 		(uuid "bffb5748-2119-5cd4-938b-d73b5846d660")
 		(property "Reference" "TP5"
-			(at 113.03 100.33 0)
+			(at 100.33 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16293,7 +16288,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 113.03 102.87 0)
+			(at 100.33 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16305,7 +16300,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16316,7 +16311,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16327,7 +16322,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16338,7 +16333,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16349,7 +16344,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16360,7 +16355,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16371,7 +16366,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 111.76 101.6 0)
+			(at 99.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17095,7 +17090,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 299.72 78.74 0)
+		(at 299.72 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17105,7 +17100,7 @@
 		(dnp no)
 		(uuid "c9fbf793-c7d4-5c88-bb1c-5d8a17bb35d3")
 		(property "Reference" "TP26"
-			(at 300.99 77.47 0)
+			(at 300.99 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17116,7 +17111,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 300.99 80.01 0)
+			(at 300.99 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17128,7 +17123,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17139,7 +17134,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17150,7 +17145,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17161,7 +17156,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17172,7 +17167,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17183,7 +17178,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17194,7 +17189,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 299.72 78.74 0)
+			(at 299.72 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17218,7 +17213,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 248.92 182.88 0)
+		(at 254 180.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17228,7 +17223,7 @@
 		(dnp no)
 		(uuid "ca34a25c-20b1-5212-bec1-c2d0f0e1ea04")
 		(property "Reference" "#PWR5_021"
-			(at 248.92 182.88 0)
+			(at 254 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17239,7 +17234,7 @@
 			)
 		)
 		(property "Value" "GND_ISO"
-			(at 248.92 187.48 0)
+			(at 254 184.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17249,7 +17244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 182.88 0)
+			(at 254 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17260,7 +17255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 182.88 0)
+			(at 254 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17271,7 +17266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
-			(at 248.92 182.88 0)
+			(at 254 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17687,7 +17682,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MyParts:19-213_G6W-FN1P1B_5T")
+		(lib_id "CANEncoder:19-213_G6W-FN1P1B_5T")
 		(at 317.5 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -17719,7 +17714,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MyParts:LEDC1608X70N"
+		(property "Footprint" "CANEncoder:LEDC1608X70N"
 			(at 317.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -17807,10 +17802,10 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "2"
 			(uuid "77925dd7-ca16-5714-b53a-0406c6fcc415")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "e592c9b3-3c73-58a2-8827-b2e3d973f32a")
 		)
 		(instances
@@ -18173,7 +18168,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 317.5 134.62 0)
+		(at 311.15 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18183,7 +18178,7 @@
 		(dnp no)
 		(uuid "f29570e6-2bb5-506e-b3e4-cf4c1dc348a6")
 		(property "Reference" "TP16"
-			(at 318.77 133.35 0)
+			(at 308.61 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18194,7 +18189,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 318.77 135.89 0)
+			(at 312.42 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18206,7 +18201,7 @@
 			)
 		)
 		(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm"
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18217,7 +18212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18228,7 +18223,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18239,7 +18234,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18250,7 +18245,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18261,7 +18256,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18272,7 +18267,7 @@
 			)
 		)
 		(property "Status" "Footprint only"
-			(at 317.5 134.62 0)
+			(at 311.15 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
