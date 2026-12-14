@@ -3462,6 +3462,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "C22 - Optional isolation barrier stitching capacitor\n\n2.2 nF Y1 safety capacitor between GND_F and GND_ISO.\nDNP by default.\n\nProvides an optional high-frequency common-mode\nreturn path across the isolation barrier while\nmaintaining DC galvanic isolation.\n\nEvaluate fitted and unfitted during prototype testing\nfor conducted and radiated emissions, receiver noise,\nESD immunity and isolation leakage.\n\nFit only if testing demonstrates an overall benefit\nand isolation requirements remain satisfied."
+		(exclude_from_sim no)
+		(at 39.624 161.036 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0baa05d3-8621-449b-85ad-efa2431b9ee5")
+	)
 	(text "C17: T1 centre tap"
 		(exclude_from_sim no)
 		(at 130.81 107.95 0)
@@ -3495,6 +3506,17 @@
 		)
 		(uuid "a99eaadf-e15c-58c2-bbb4-920dddec9eab")
 	)
+	(text "Floating isolated logic ground\n\nGND_ISO is intentionally floating relative to GND_F.\n\nThe isolated power supply (T1) and CAN transceiver\n(U5) provide functional galvanic isolation between\nthe CAN field bus and encoder logic.\n\nNo DC reference or bleed resistor is required\nbetween GND_F and GND_ISO.\n\nOptional capacitor C22 provides an AC return path\nwhile maintaining DC galvanic isolation.\n\nExternal Qwiic sensors, debug equipment and UART\nadapters must be evaluated for unintended ground\nconnections across the isolation barrier."
+		(exclude_from_sim no)
+		(at 110.236 162.814 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3229f5c-ed23-4d3f-865e-70eed1f54c28")
+	)
 	(text "C22 (DNP): Y1 stitching cap GND_F <-> GND_ISO.\nThe only part across the barrier besides U5, T1 (and U8/U9 for LS)."
 		(exclude_from_sim no)
 		(at 29.21 138.43 0)
@@ -3505,6 +3527,17 @@
 			(justify left top)
 		)
 		(uuid "e142cbc7-7e8a-548f-8502-14eedc596539")
+	)
+	(text "T1: Maxin MXPP6-3K6110, 1:1.1 CT/CT.\nManufacturer MX6501T 5V-to-5V evaluation\nboard specifies 600 mA maximum output.\nPublished efficiency test at 400 mA: 84.28%.\nDesign maximum sustained output: 237.4 mA.\nMaximum local ambient: 60°C.\nSource: Maxin MX6501T User Guide, pp. 1, 3-4.\nIndividual winding RMS ratings unspecified."
+		(exclude_from_sim no)
+		(at 118.11 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f16fa2d7-d26f-475e-8899-87b2a95594dc")
 	)
 	(text "U3 VCC"
 		(exclude_from_sim no)

@@ -92,7 +92,7 @@ Datasheet SLVSDG2G. The `RTN` pin is a **local reference net (`EFUSE_RTN`)**, no
 - **Current limit:** I(CB) = 12 / R(ILIM)[kΩ] − 0.03 A (Eq. 4); I(OL) = 12 / R(ILIM) (Eq. 3).
   - R6 is 56 kΩ ±1% (0603WAF5602T5E, C23206). The typical breaker threshold is 184 mA. The separate overload current-limit equation gives 214 mA.
   - At 184 mA, Figure 23 suggests roughly 30% variation, giving a low-side estimate of about 129 mA. A 35% allowance gives 120 mA at nominal R6, or about 118 mA with R6 at +1%. TI tabulates breaker limits at 120 kΩ and 5.36 kΩ. The intermediate estimates are design assumptions. [TI TPS2660 datasheet, electrical characteristics, Figure 23 and Equation 4](https://www.ti.com/lit/ds/symlink/tps2660.pdf)
-  - At the nominal falling UVLO threshold of 18.5 V, steady input draw is approximately 101 mA. A Qwiic overload with CAN held dominant can draw about 118 mA. That fault case can trip a low-threshold unit. The regulator efficiency and load estimates also vary.
+  - At the nominal falling UVLO threshold of 18.5 V, steady input draw is approximately 101 mA. A Qwiic overload with CAN held dominant can draw about 124 mA with R23 at 200 kΩ (§3). That fault case can trip a low-threshold unit. The regulator efficiency and load estimates also vary.
   - Verify selective tripping with the intended node population. For example, assuming a 450 mA upstream limit and a 240 mA local trip, two other encoders at 101 mA each leave only 8 mA for other loads before the upstream limiter engages. The weather node can exceed that allowance. The controller uses a timed current limiter and the encoder uses a timed breaker, so which recovers first also depends on the fault waveform and timing.
 
 - **dVdT:** t_dVdT = 8×10³ × V_IN × C(dVdT) (Eq. 2). **C(dVdT) = 47 nF** (Basic) gives **9.0 ms** 0→24 V ramp (datasheet: 10 ms at 47 nF).
@@ -134,15 +134,12 @@ Datasheet SLVSDG2G. The `RTN` pin is a **local reference net (`EFUSE_RTN`)**, no
 
 ### 2.4 3.3 V LDO thermal (U4, TLV76733DRVR)
 
-- R_θJA = 77.7 °C/W (DRV, JEDEC board).
-- V_IN is the unregulated 5V_ISO. At these loads it is ≈ 5.0–5.1 V (the notes §2.3 curve, scaled to +5V_F = 5.07 V). 5.5 V is a pessimistic bound.
-- **Budget case** (179 mA: the Qwiic port at its 100 mA rating, plus R32's 1.5 mA and U12's 2 mA; notes §3):
-  - At 5.5 V, P = (5.5 − 3.3) × 0.179 = 0.39 W → **+31 °C**, so T_J = 116 °C at 85 °C ambient (limit 125 °C).
-  - At 5.0 V: 0.30 W → +24 °C.
-- **Highest sustained load.** FLT does not assert below the trip, so a peripheral can draw up to U10's maximum trip current indefinitely. With R23 = 220 kΩ that is **144 mA** including R32 (notes §2.8).
-  - With the 78 mA board load (76 mA before U12), U4 carries 222 mA. This is the highest sustained load on 5V_ISO too (spec §5.2).
-  - At 5.0–5.1 V that is 0.37–0.40 W → **T_J 114–116 °C**. Even at 5.5 V it is 0.49 W → 123 °C.
-- **Qwiic short:** the same 144 mA ceiling. FLT asserts after 7.5 ms and firmware drops QWIIC_EN.
+- Design for **60 °C maximum local air temperature at the encoder board** inside the shared motor, axis and gear enclosure. Use the [TLV767 datasheet](https://www.ti.com/lit/ds/symlink/tlv767.pdf#page=6) DRV value of 77.7 °C/W for a first estimate. Actual thermal resistance depends on the PCB and airflow. The recommended junction temperature limit is 125 °C.
+- With a **100 mA peripheral** and both lines low, U4 supplies about 181 mA (§3). At 5.5 V input it dissipates (5.5 − 3.3) × 0.181 ≈ 0.398 W. Estimated junction temperature is **91 °C**.
+- A load just below U10's limit can persist without asserting FAULT. With the heater off, allow 78 mA on the board plus 159.4 mA through U10 (§2.8), or **237.4 mA** through U4. This already includes the switched bleed resistor and pull-ups.
+  - At an estimated 5.0–5.1 V on +5V_ISO, U4 dissipates 0.404–0.427 W and reaches about **91–93 °C**. At 5.5 V, dissipation rises to 0.522 W and estimated junction temperature to **101 °C**. At 85 °C local ambient that last case would exceed 125 °C.
+  - Test +5V_ISO at about 240 mA total load. Measure U4 and T1 temperatures and the local air temperature with the motor running and the enclosure closed. Check the ASA gear hub temperature and magnet alignment separately after heat soak. Evaluate venting and fan operation under those conditions.
+- For a sustained Qwiic short, verify that firmware drives QWIIC_EN low when FAULT asserts after the switch's typical 7.5 ms delay.
 - *Corrected 2026-12-03 (notes §6.9):* with the original R23 = 150 kΩ, the ceiling was 207 mA (283 mA total), giving T_J 122–125 °C at 5.0–5.1 V and 133 °C at 5.5 V. This note had called that case transient, but a load just under the trip never raises FLT.
 - SOT-23-5 alternatives at 166–250 °C/W would reach +64…97 °C rise, hence the WSON part. The PCB needs a thermal pad with vias to GND_ISO.
 
@@ -178,11 +175,10 @@ Datasheet SLVSDG2G. The `RTN` pin is a **local reference net (`EFUSE_RTN`)**, no
 
 ### 2.8 Qwiic load switch (U10, TPS2553DBVR)
 
-- I_OS from Eqs. 1–3 (R in kΩ): min 25230 / R^1.016, nom 23950 / R^0.977, max 22980 / R^0.94.
-- **R(ILIM) = 220 kΩ** (R23, Basic C22961, the same part as R3) → **105 / 123 / 144 mA** (min / nom / max). The datasheet table gives 110 / 130 / 150 mA at 210 kΩ.
-  - At the 105 mA minimum, after R32's 1.5 mA and the pull-ups' 1.4 mA (SW2 on, both lines low), 102 mA is left for the peripheral. At R23's +1 % corner (222.2 kΩ) the minimum is 104.1 mA and **101.2 mA** is left, still above the 100 mA port rating. With the original R32 = 1 kΩ that corner gave 99.4 mA (notes §6.11). 232 kΩ, the top of the recommended 15–232 kΩ range, would give only 99.7 mA min.
-  - The 144 mA maximum keeps U4 inside its rating (notes §2.4).
-  - *Changed 2026-12-03 (notes §6.9)* from 150 kΩ (155 / 179 / 207 mA, the spec's original 150–250 mA window).
+- **2026-12-13 · Tomachie 4.13.1 — R23 changed from 220 kΩ to 200 kΩ ±1%.** Use UNI-ROYAL 0603WAF2003T5E (0603, JLCPCB Basic C25811). R3 remains 220 kΩ. The external J4 rating remains **100 mA continuous**.
+- [TI TPS2553 equations 1–3](https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=16) give **114.7 / 135.3 / 159.4 mA** minimum, typical and maximum current limit. With R in kΩ, the three calculations including R23 tolerance are 25230 / 202^1.016, 23950 / 200^0.977 and 22980 / 198^0.94.
+- At 3.3 V with both SW2 poles closed and both lines low, U10 supplies 100 + 3.3 / 2.2 + 2 × 3.3 / 4.7 = **102.9 mA** including R32 and R26/R27. The margin to the calculated minimum increases from **1.2 mA to 11.8 mA** before rail variation, other resistor tolerances, temperature drift and inrush. The 200 kΩ choice also limits sustained U4 heating (§2.4) compared with 154 kΩ.
+- **Hardware change implemented, verification pending.** Check J4 with a 100 mA load, maximum intended cable and peripheral capacitance, startup and hot-plug at 21.6 V input and 60 °C local ambient. Monitor +3V3_QWIIC, QWIIC_FLT and MCU resets. A 144 mA peripheral peak would exceed the minimum limit. Confirm the actual peak and duration before closing the finding.
 - EN is active-high on QWIIC_EN, with a **100 kΩ pull-down** so the port is off until firmware enables it.
 - FAULT is open-drain → QWIIC_FLT with a 10 kΩ pull-up.
 - C_IN 1 µF; C_OUT 10 µF + 100 nF at J4.
@@ -234,12 +230,11 @@ Datasheet: Sensirion SHT4x, **Version 7.3 (June 2026)**, in `parts/datasheets/` 
 | + 110 mW heater | 89 (96) mA | 106 (115) mA |
 | + 20 mW heater | 80 (81) mA | 96 (97) mA |
 | Qwiic port off, worst board load, + 200 mW heater | 64 (77) mA | 77 (92) mA |
-| Double fault (Qwiic at 144 mA, CAN dominant), no heater | 91 mA | 109 mA |
-| Double fault + 20 mW heater | 93 (94) mA | 111 (113) mA |
+| Double fault (Qwiic at 159.4 mA, CAN dominant), no heater | 95.5 mA | 114.6 mA |
 
   - Firmware enables the SHT40 heater only while the Qwiic port is off and keeps the port off for the whole pulse (up to 1.1 s). The 200 mW setting at maximum heater current draws about 100 mA at 18.5 V with the port off.
-  - At nominal falling UVLO the steady and double-fault rows scale to about 101 mA and 118 mA respectively. See §2.1 for breaker tolerance and the effect of the unit’s actual cutoff.
-  - U4 thermal: below 65 °C ambient, the 61 mA heater pulse on top of the 78 mA board load (port off) is far below the 222 mA sustained case (notes §2.4).
+  - At nominal falling UVLO the steady and double-fault rows scale to about 101 mA and 124 mA respectively. See §2.1 for breaker tolerance and the effect of the unit’s actual cutoff.
+  - With the port off, even the maximum 100 mA heater pulse plus 78 mA board load stays below the 237.4 mA sustained case (§2.4).
 - **Placement (layout):**
   - at a board edge, away from U6, U3, U4 and T1;
   - a slot or cut-outs around it if it reads high;
@@ -250,11 +245,10 @@ Datasheet: Sensirion SHT4x, **Version 7.3 (June 2026)**, in `parts/datasheets/` 
 
 ## 3. Power budget update (§5.4)
 
-- MT6701 worst case 14 mA → 3V3_ISO worst case **176 mA** (was 174). Since 2026-12-03, R32 (notes §2.8) adds 1.5 mA while the Qwiic port is on, and U12 with its pull-ups adds ≤ 2 mA (notes §2.10): **179 mA** (181 mA while R32 was 1 kΩ).
-- Chain, worst case: 5V_ISO ≈ 0.90 W → SN6505B at 75 % → +5V_F ≈ 232 mA.
-  - Adding ISO1042 side 2 at 70 mA and the LED at 2 mA gives **+5V_F = 304 mA** (≈ 1.57 W).
-  - With the buck at 85 % that is **≈ 77 mA at 24 V (1.84 W)**, within the spec's ≈ 80 mA.
-  - Before R32: 299 mA and 76 mA.
+- At the 100 mA J4 rating, the previous approximate 179 mA budget includes the board (78 mA) and R32 (1.5 mA). With both SW2 pull-ups enabled and both lines low, allow **78 + 102.9 ≈ 181 mA** on 3V3_ISO. Changing R23 increases the overload limit and leaves normal peripheral demand unchanged.
+- At 5.0 V on +5V_ISO, this requires about 0.905 W. At 75% conversion efficiency from 5.07 V, the transformer driver draws about 238 mA.
+  - Adding ISO1042 side 2 at 70 mA and the LED at 2 mA gives **+5V_F ≈ 310 mA** (≈ 1.57 W).
+  - At 85% buck efficiency that is **≈ 77 mA at 24 V (1.85 W)**. The table in §2.10 rounds up to 78 mA for the low-input estimates.
   - **SHT40 heater pulses** (≤ 5 % duty, ≈ 1 s each) are not in the steady budget, and firmware allows every heater setting only with the Qwiic port off (notes §2.10). At 200 mW they add 60 mA typical, 100 mA maximum, on 3V3_ISO: 78 (130) mA on +5V_F and ≈ 20 (33) mA at 24 V.
   - At 20 V input (UVLO rising) every 24 V figure is 1.2× higher (notes §2.1).
 - Typical: +5V_F ≈ 83 mA, 24 V ≈ 21 mA.
@@ -262,10 +256,10 @@ Datasheet: Sensirion SHT4x, **Version 7.3 (June 2026)**, in `parts/datasheets/` 
 
 | Case | +5V_F | 24 V in |
 |---|---|---|
-| Qwiic port at U10's 144 mA maximum trip (a short, or a load just under the trip), typical board load, CAN normal | 269 mA | 68 mA |
-| The same, with worst-case board load **and** CAN dominant | 358 mA | 91 mA (see breaker uncertainty in §2.1) |
+| U10 near 159.4 mA, typical board load (47 mA), CAN and field LED at 12 mA | 283 mA | 70 mA |
+| U10 near 159.4 mA, 78 mA board load, CAN dominant and field LED at 72 mA | 384 mA | 95.5 mA |
 
-With R23 = 150 kΩ (until 2026-12-03), these cases were 350 / 89 mA and 437 / 111 mA. The second case then sat at I(CB) min. U12 moved the second case from 356 / 90 mA. That fault case is approximately 109 mA at 20 V and 118 mA at 18.5 V, close to the conservative breaker estimate in §2.1. The heater interlock in §2.10 still applies.
+For the second case, +5V_F supplies (237.4 mA × 5.0 V) / (0.75 × 5.07 V) + 72 mA ≈ 384 mA. With 85% buck efficiency the branch draws about 106 mA at 21.6 V, 115 mA at 20 V and 124 mA at 18.5 V. At 18.5 V this exceeds the conservative 118 mA breaker estimate (§2.1). Both fault estimates assume the heater is off (§2.10).
 
 ---
 
@@ -404,8 +398,8 @@ STM32CubeMX 6.17, STM32Cube FW_G4 V1.6.2. Every pin above is labelled with its n
 ### 6.3 Outputs
 
 - `../kicad/can-encoder.pdf`: the schematic, 8 pages.
-- `../kicad/bom/can-encoder_bom_jlc.csv`: JLC format (Comment, Designator, Footprint, LCSC); 54 lines, 114 placements. DNP and footprint-only parts are left out.
-- `../kicad/bom/can-encoder_bom_full.csv`: 57 lines, 117 parts, with Value, Footprint, Qty, MPN, Manufacturer, LCSC, Status and DNP. The three DNP parts (R2, L2, C22) are listed and marked.
+- `../kicad/bom/can-encoder_bom_jlc.csv`: JLC format (Comment, Designator, Footprint, LCSC); 58 lines, 121 placements as of 2026-12-13. DNP and footprint-only parts are left out.
+- `../kicad/bom/can-encoder_bom_full.csv`: 61 lines, 124 parts as of 2026-12-13, with Value, Footprint, Qty, MPN, Manufacturer, LCSC, Status and DNP. The three DNP parts (R2, L2, C22) are listed and marked.
 
 ### 6.4 Capture conventions and changes from the draft
 

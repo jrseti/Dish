@@ -5,7 +5,7 @@ FID1-FID3,3,1 Top,Fiducial,PCBA fiducials,,,,,1 mm,,,Footprint only
 "J1,J2",2,2 Bus_Power,RJ45 8P8C shielded,"CAN IN / OUT, CiA 303-1",X12ADGWA3DY1027,XKB Connection,C2916453,Extended,"THT RA, 16.55 x 15.8 mm",26446,,"Brass (C2680) shell, -40/+85 C, nominal jack face 0.45 mm inside the 70 mm outline; replaces KH-RJ45-58 (SUS shell, -25 C) - notes D6, accepted 2026-12-02. New footprint needed"
 D1,1,2 Bus_Power,SMBJ28CA,Input TVS CAN_V+ to GND_F (bidirectional),SMBJ28CA,Littelfuse,C151259,Extended,SMB,9745,,Bidirectional keeps TPS26600 reverse blocking; MyParts part
 C1,1,2 Bus_Power,4.7nF 2kV X7R,SHIELD to GND_F,1206B472K202NT,FH,C41017,Extended,1206,77796,,
-R1,1,2 Bus_Power,1MΩ,SHIELD to GND_F bleed,1206W4F1004T5E,UNI-ROYAL,C17927,Basic,1206,2271963,,
+R1,1,2 Bus_Power,1MΩ,SHIELD to GND_F bleed,RV1206FR-071ML,YAGEO,C706459,Extended,1206,,,Tomachie 13.4.1 (2026-12-13) changed R1 from 200 V to 500 V at 1 MΩ ±1%
 R2,1,2 Bus_Power,0Ω,SHIELD to GND_F hard-tie option,1206W4F0000T5E,UNI-ROYAL,C17888,Basic,1206,1966848,DNP,
 U1,1,2 Bus_Power,TPS26600PWPR,"eFuse, CB + auto-retry (MODE open)",TPS26600PWPR,Texas Instruments,C544399,Extended,HTSSOP-16-EP,4479,,"RTN = local net EFUSE_RTN, not GND_F; PowerPAD to RTN"
 "C2,C5",2,2 Bus_Power,2.2µF 100V X7S,eFuse IN; eFuse OUT / buck CIN,CL31Y225KCHVPNE,Samsung,C2803390,Extended,1206,11811,,
@@ -74,7 +74,7 @@ R22,1,6 Encoder,4.7kΩ,SSI_CSN pull-up,0603WAF4701T5E,UNI-ROYAL,C23162,Basic,060
 "TP6,TP7",2,6 Encoder,Test pad,"MT6701 OUT, PUSH",,,,,Pad,,,Footprint only
 J4,1,7 I2C_Port,SM04B-SRSS-TB,"Qwiic port (1 GND, 2 3V3, 3 SDA, 4 SCL)",SM04B-SRSS-TB(LF)(SN),JST,C160404,Extended,SMD 1 mm RA,33282,,Rated -25 C
 U10,1,7 I2C_Port,TPS2553DBVR,Qwiic 3V3 load switch,TPS2553DBVR,Texas Instruments,C55266,Extended,SOT-23-6,34277,,
-R23,1,7 I2C_Port,220kΩ,TPS2553 ILIM: 105/123/144 mA,0603WAF2203T5E,UNI-ROYAL,C22961,Basic,0603,766754,,Was 150 kΩ (155/179/207 mA) until 2026-12-03 - notes §6.9
+R23,1,7 I2C_Port,200kΩ,TPS2553 ILIM 114.7/135.3/159.4 mA,0603WAF2003T5E,UNI-ROYAL,C25811,Basic,0603,,,Tomachie 4.13.1 (2026-12-13) changed from 220 kΩ to 200 kΩ ±1% - notes §2.8
 R24,1,7 I2C_Port,100kΩ,QWIIC_EN pull-down (port off by default),0603WAF1003T5E,UNI-ROYAL,C25803,Basic,0603,16000159,,
 R25,1,7 I2C_Port,10kΩ,QWIIC_FLT pull-up,0603WAF1002T5E,UNI-ROYAL,C25804,Basic,0603,37662117,,
 C35,1,7 I2C_Port,1µF 50V X5R,TPS2553 IN,CL10A105KB8NNNC,Samsung,C15849,Basic,0603,15262595,,

@@ -64,8 +64,8 @@ Barrier-crossing parts only: ISO1042 (CAN, F↔L), transformer T1 driven by SN65
 |---|---|---|---|---|
 | +24V_F | F | eFuse out | ≈ 35 mA typ, ≈ 80 mA worst case (§5.4) | |
 | +5V_F | F | 24→5 V sync buck, **≥ 500 mA**, 60 V-class for surge margin: ✅ **TI LMR51606X** (4–65 V, 0.6 A, 400 kHz), set to 5.07 V | ISO1042 side 2, SN6505B input → ≈ 305 mA worst (§5.4) | |
-| +5V_ISO (unregulated) | L | ✅ **TI SN6505B push-pull driver + 1:1.1 isolation transformer** (✅ Maxinmicro MXPP6-3K6110, with Linekey LT31-111 as a second source on the same footprint; D4) + B5819W Schottky full-wave rectifier + bulk cap | ≈ 225 mA sustained (design_notes §2.4: the Qwiic port just under its trip); with the port off and the SHT40 heater on, ≈ 140 mA nominal, ≈ 180 mA with the heater at its 100 mA maximum | ≈ 5.0–5.5 V depending on load; feeds the 3.3 V LDO only. The transformer datasheet gives no current rating: measure this rail at 225 mA on first boards |
-| +3V3_ISO | L | LDO ≥ 300 mA, Vin up to ≥ 6 V: ✅ **TI TLV76733DRVR** (1 A, WSON-6, chosen for its 77.7 °C/W thermal resistance) | ≈ 47 mA typ, ≈ 179 mA worst incl. Qwiic 100 mA (§5.4) | |
+| +5V_ISO (unregulated) | L | ✅ **TI SN6505B push-pull driver + 1:1.1 isolation transformer** (✅ Maxinmicro MXPP6-3K6110, with Linekey LT31-111 as a second source on the same footprint; D4) + B5819W Schottky full-wave rectifier + bulk cap | ≈ 237 mA sustained with the Qwiic load just below the highest current limit (design_notes §2.4); with the port off and the SHT40 heater on, ≈ 140 mA nominal, ≈ 180 mA with the heater at its 100 mA maximum | ≈ 5.0–5.5 V depending on load; feeds the 3.3 V LDO only. The transformer datasheet gives no current rating: measure this rail at about 240 mA on first boards |
+| +3V3_ISO | L | LDO ≥ 300 mA, Vin up to ≥ 6 V: ✅ **TI TLV76733DRVR** (1 A, WSON-6, chosen for its 77.7 °C/W thermal resistance) | ≈ 47 mA typ, ≈ 181 mA worst incl. Qwiic 100 mA (§5.4) | |
 
 ### 5.3 Supplier restriction — no Mornsun parts ✅
 Mornsun Guangzhou Science & Technology is on the OFAC SDN list (DigiKey flags its SKUs, e.g. B2424S-1WR3, as last-time-buy and non-cancellable). **Do not use Mornsun parts anywhere in this design**, including via LCSC/JLC. Replacement (SN6505B chosen):
@@ -85,12 +85,12 @@ The limit loops are powered by the external DDR-60L-24 (≈ 4.6 mA per loop), **
 | LEDs (RUN, ERR, PWR_L) | 3V3_ISO | 4 mA | 6 mA | 2 mA each |
 | Opto + I2C pull-ups | 3V3_ISO | 1 mA | 2 mA | |
 | SHT40 + I2C3 pull-ups | 3V3_ISO | 0.4 mA | 2 mA | Heater pulses excluded (below) |
-| **Qwiic port (J4)** | 3V3_ISO | 0 | **100 mA** | Port rating: the load switch guarantees ≥ 100 mA and trips by ≈ 145 mA (§7.5). The port-rail discharge resistor adds 1.5 mA while the port is on |
-| **3V3_ISO total** | | **≈ 47 mA** | **≈ 179 mA** | LDO input current is the same at 5V_ISO |
-| SN6505B + transformer, ~75 % eff. | 5V_F | ≈ 63 mA | ≈ 232 mA | 5V_ISO power ÷ 0.75 |
+| **Qwiic port (J4)** | 3V3_ISO | 0 | **100 mA** | External load rating. R32 and both enabled pull-ups add up to 2.9 mA at nominal values. The calculated U10 minimum is 114.7 mA (§7.5) |
+| **3V3_ISO total** | | **≈ 47 mA** | **≈ 181 mA** | Includes R32 and both Qwiic pull-ups with both lines low |
+| SN6505B + transformer, ~75 % eff. | 5V_F | ≈ 63 mA | ≈ 238 mA | 5V_ISO power ÷ (0.75 × 5.07 V) |
 | ISO1042 side 2 | 5V_F | ≈ 10–35 mA | ≈ 70 mA | Worst = bus held dominant (fault) |
 | PWR_F LED | 5V_F | 2 mA | 2 mA | |
-| **5V_F total** | | **≈ 100 mA (0.5 W)** | **≈ 305 mA (1.5 W)** | |
+| **5V_F total** | | **≈ 100 mA (0.5 W)** | **≈ 310 mA (1.57 W)** | |
 | **24 V input** (buck ~85 % eff.) | 24V | **≈ 25–35 mA (≈ 0.7 W)** | **≈ 75–80 mA (≈ 1.9 W)** | |
 
 - Two boards on the chain: ≈ 160 mA worst case on CAN_V+ (RJ45 pin 8). Over 3 m of 24 AWG (pin 8 out, pins 3 + 7 return) the drop is ≈ 60 mV — negligible.
@@ -165,7 +165,8 @@ The limit loops are powered by the external DDR-60L-24 (≈ 4.6 mA per loop), **
 
 ### 7.5 External I2C port (J4 — JST SH 4-pin, **C160404**, SM04B-SRSS-TB)
 - Qwiic/STEMMA QT pinout: 1 GND, 2 3V3, 3 SDA, 4 SCL. ✅ Matches the SparkFun Qwiic convention (black/red/blue/yellow).
-- ✅ 3V3 to the port through a **current-limited load switch** (limit ≈ 105–145 mA: at least the 100 mA port rating, and low enough that a load just under the trip, which raises no fault, cannot overheat the 3.3 V LDO; ✅ **TI TPS2553DBVR** with R_ILIM = 220 kΩ: 105 / 123 / 144 mA), enabled by an MCU GPIO (lets firmware power-cycle a hung sensor), fault flag to a GPIO. Discharge the port rail when it is off, so that a power-cycle actually resets the sensor: a 2.2 kΩ bleed resistor (1.5 mA; it leaves ≥ 101 mA for the peripheral at the limit resistor's tolerance corner), since the TPS2553 has no output discharge. Firmware holds the port off ≥ 300 ms for a reset. A PTC is not used: its resistance would drop too much of the 3.3 V.
+- ✅ **TI TPS2553DBVR (U10)** supplies 3.3 V to J4. R23 = **200 kΩ ±1%** sets a calculated minimum / typical / maximum current limit of **114.7 / 135.3 / 159.4 mA** including resistor tolerance (Tomachie 4.13.1, design notes §2.8). A 100 mA peripheral plus R32 and both enabled pull-ups with SDA and SCL low draws about 102.9 mA, leaving 11.8 mA to the calculated minimum.
+- The MCU enables U10 and monitors its fault output. U10 lacks an output discharge circuit, so R32 (2.2 kΩ, 1.5 mA at 3.3 V) discharges the port. Hold QWIIC_EN low for at least 300 ms to reset the sensor.
 - **Pull-up select switch SW2:** 2-position SMD DIP switch, one position per line, each in series with a **4.7 kΩ** pull-up to the **switched port rail** (SDA, SCL), so the pull-ups cannot back-feed a sensor while the port is off. ON = on-board pull-ups enabled (for bare sensors without pull-ups), OFF = rely on the external board's pull-ups (most Adafruit STEMMA QT boards carry 10 kΩ). Silkscreen "I2C PU ON/OFF". ✅ KINGTEK DSIC02LSGET.
 - ESD/TVS array on SDA/SCL/3V3: ✅ ST USBLC6-2SC6, with its rail pin on the switched port rail.
 - Intended for short cables (inside enclosure / < 0.5 m).
@@ -368,7 +369,7 @@ If a smaller board is ever needed (~45 × 45 mm): STM32G431KBU6 (UFQFPN32), pass
 | U6 | MCU | ST STM32G431CBT6 | C529355 | ✅ |
 | U7 | Angle sensor | NOVOSENSE MT6701CT-ACD-R | C3202694 | ✅ (D1) |
 | U8, U9 | Optos LS→MCU | Everlight EL817S1(C)(TU)-F (C-rank) | C2912100 | ✅ |
-| U10 | Qwiic 3V3 current-limited load switch | TI TPS2553DBVR, ILIM ≈ 105–145 mA (R_ILIM 220 kΩ) | C55266 | ✅ |
+| U10 | Qwiic 3V3 current-limited load switch | TI TPS2553DBVR, ILIM ≈ 114.7–159.4 mA (R23 200 kΩ ±1%) | C55266 | ✅ |
 | U12 | Temperature / humidity sensor (I2C3) | Sensirion SHT40-AD1B-R3 | C2848306 | ✅ (R11) |
 | Y1 | HSE crystal | YXC X32258MOB4SI (8 MHz, CL 12 pF) | C2682775 | ✅ |
 | D_LS1, D_LS2 | Anti-parallel diodes across opto LEDs | 1N4148W | C81598 | ✅ |
@@ -442,12 +443,12 @@ Put each calculation in a text note on the relevant sheet (or a `design_notes.md
 - TPS26600: R6 = 56 kΩ, breaker threshold 184 mA typical, UVLO ≈ 20 V rising / 18.5 V falling, OVP ≈ 28 V, circuit-breaker + auto-retry mode, dVdT for soft start into the buck input caps.
 - Buck: output 5.0 V, ≥ 500 mA, inductor and FB divider per datasheet; switching inductor shielded.
 - SN6505B: transformer per datasheet table for 5 V → 5 V, Schottky rectifiers, output cap; confirm LDO input stays within its rating at no load.
-- 3.3 V LDO dropout/thermal at the 179 mA worst-case budget, and at the 222 mA sustained case with the Qwiic port just under its trip (design_notes §2.4).
+- Check 3.3 V LDO dropout and temperature at the 181 mA budget load and at 237.4 mA sustained just below the highest U10 limit. Design for **60 °C maximum local ambient** at the board in the shared motor enclosure (design notes §2.4).
 - SHT40 heater current against the eFuse limit and the LDO (design_notes §2.10).
 - CAN split termination 2 × 60.4 Ω + 4.7 nF; TVS rated for a 24 V system.
 - LEDs ≈ 2 mA each; opto emitter-follower pull-downs 10 kΩ + 100 nF (D7); LS loop LED RC values.
 - HSE load capacitors for the chosen crystal.
-- Qwiic load-switch current limit ≈ 105–145 mA (≥ 100 mA port rating, §7.5).
+- Verify the Qwiic current limit (calculated 114.7–159.4 mA) and test 100 mA continuous operation, startup and hot-plug at 21.6 V input and 60 °C local ambient (§7.5).
 - MT6701 SSI mode strapping per datasheet.
 
 ### 15.7 MCU pin assignment

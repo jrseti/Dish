@@ -2237,6 +2237,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Limit-switch loop - Domain LS\n\nPowered by an external isolated Mean Well DDR-60L-24\nsupply, adjusted to 24 VDC, with a 0.5 A cabinet fuse\nper axis.\n\nSupply negative connects to DSY-C drive INCOM.\nEach drive digital input contains an internal 4.7 kΩ\nseries resistor and bidirectional optocoupler.\n\nNormal loop current approximately 4.6 mA per channel.\n\nR28/R29 currently 0 Ω. Evaluate additional series\ncurrent limiting for short-circuit protection.\n\nDomain LS remains electrically isolated from GND_F\nand GND_ISO."
+		(exclude_from_sim no)
+		(at 57.912 155.702 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c04b444-f84e-4835-904f-a9ddb1e0f900")
+	)
 	(text "J5 to servo drive\n3-pin JST XH, right-angle side entry"
 		(exclude_from_sim no)
 		(at 59.182 77.978 0)
@@ -2270,7 +2281,7 @@
 		)
 		(uuid "886a28a6-2934-4110-a317-f3f324da5db9")
 	)
-	(text "Limit-switch loop (domain LS): floating, powered by the servo drive. "
+	(text "Limit-switch loop (domain LS)"
 		(exclude_from_sim no)
 		(at 16.256 17.526 0)
 		(effects
