@@ -1,0 +1,14 @@
+I would like you to:
+1) Create a new kicad project named can-rs485-wx in the kicad directory.
+2) Follow the design spec at design/wx-can-design-spec.md
+3) Create the schematic and all the necessary sheets
+4) After the schematic is done the layout and route the PCB
+5) The entire time keep in mind what Tomachie may identify as potential problems.
+6) Make sure the PCB routes are clean, corners not 90 desgrres, buth rather, 45 degree turns.
+7) The board is 4 layer. top is signal, in1 is gnd planes, in2 is power, bottom is signals.
+8) THe top and bottom have ground fill.
+9) Use via stitching on the top layer.
+10) Components only on the top layer.
+11) To the schematic and PCB add test points to all approporiate locations, including enable pins. Like the other pcb projects.
+12) The other pcb projects to reference are /Users/jonr/Projects/Dish/cm5-servo-dish-controller and /Users/jonr/Projects/Dish/can-encode
+13) Follow the Tomachie guidlines where approporiate at design/tomachie-guide.md

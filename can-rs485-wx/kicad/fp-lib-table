@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MyParts") (type "KiCad") (uri "${KIPRJMOD}/../../parts/myparts.pretty") (options "") (descr "Dish shared parts"))
+	(lib (name "WX") (type "KiCad") (uri "${KIPRJMOD}/WX.pretty") (options "") (descr "WX-CAN board variants"))
+)

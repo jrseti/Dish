@@ -1,0 +1,1791 @@
+(kicad_sch (version 20260306)(generator "eeschema")(uuid "78b40bb9-cf1c-552e-8baf-6f5e5b82980f")(paper "A3")(title_block(title "Local 24 V disconnect | Field domain")(date "2026-12-14")(rev "B")(company "JRSETI"))
+(lib_symbols
+		(symbol "MyParts:SS-12F49-G050"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS-12F49-G050"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:G-Switch_SS-12F49-G050"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/SS-12F49-G050.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-25℃~+70℃ 10000 times 12.1mm 14mm 1A 24V 5.9mm Black PC Pin Rectangular Columnar SPDT Through Hole Plugin,12.1x5.9mm Slide Switches ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2876010"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SS-12F49-G050"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "THT Slide switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS-12F49-G050_0_1"
+				(rectangle
+					(start -7.62 3.81)
+					(end 7.62 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 3.81) (xy -5.08 7.62) (xy -2.54 7.62) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.03) (xy -5.33 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.03) (xy -4.83 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.03) (xy -5.08 0) (xy 0 0) (xy 0 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -5.08 -2.54)
+					(radius 0.51)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.02) (xy 0 1.52) (xy 0.51 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.03) (xy -0.25 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.03) (xy 0.25 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.51)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.02 1.52) (xy 1.52 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.03 1.52) (xy 2.54 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.05 1.52) (xy 3.56 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.06 1.52) (xy 5.08 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 1.52) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -0.51) (xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -1.52) (xy 5.08 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.03) (xy 4.83 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.03) (xy 5.33 -1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 5.08 -2.54)
+					(radius 0.51)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 90)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 90)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:SQJ457EP-T1_GE3"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 6.35 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SQJ457EP"
+				(at 6.35 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:TO127P615X114-5N"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/SQJ457EP-T1_GE3.pdf"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-channel MOSFET -60V 36A 25mOhm@-10V 35mOhm@-4.5V, Vgs +/-20V, AEC-Q101, PowerPAK SO-8L"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Vishay Intertech"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SQJ457EP-T1_GE3"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C511548"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD PowerPAK SO-8L"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SQJ457EP-T1_GE3_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SQJ457EP-T1_GE3_1_1"
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:BZT52C15"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BZT52C15"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:SOD3716X135N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/BZT52C15.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+150℃ 350mW 14.25V~15.75V 15V 30Ω SOD-123 Zener Diodes ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "hongjiacheng"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BZT52C15"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C19077412"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN_1" "BZT52C15"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD SOD-123"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Zener diode 15V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BZT52C15_0_1"
+				(polyline
+					(pts
+						(xy -2.03 2.03) (xy -1.27 1.52) (xy -1.27 -1.52) (xy -0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.78) (xy -1.27 0) (xy 1.27 -1.78) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:0603WAF1003T5E"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100kΩ"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC1608X55N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/0603WAF1003T5E.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF1003T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "75V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C25803"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0603WAF1003T5E_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0603WAF1003T5E_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "WX:R47"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "47kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX:RESC1608X55N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0603WAF4702T5E" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25819" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "RESC1608X55N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25819.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "47kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R47_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R47_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyParts:CC0603KRX7R9BB104"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.032 1.668 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 2.032 -0.3782 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "MyParts:CAPC1608X95N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYPARTS_DATASHEETS}/CC0603KRX7R9BB104.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CC0603KRX7R9BB104"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C14663"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CC0603KRX7R9BB104_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CC0603KRX7R9BB104_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint_Small"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_Small_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 0)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		))
+(text "LOCAL BRANCH    /    21.6–26.4 V DC" (at 25 21 0)(effects(font(size 1.95 1.95))(justify left top))(uuid "a3be3b68-0d23-429f-a230-8791426e8fbe"))
+(text "SW4 1–2 closed = OFF. The gate is shorted to the source. R21 draws 0.51 mA at 24 V.\nSW4 2–3 closed = ON. R21 pulls the gate low and D20 limits |VGS|. J1 and J2 stay live." (at 25 31 0)(effects(font(size 1.35 1.35))(justify left top))(uuid "61b4a79c-1fca-4815-8217-0abc8346c782"))
+(wire (pts (xy 59.69 85.09)(xy 59.69 88.9)) (stroke(width 0)(type default))(uuid "69fb726a-f8ac-492c-84a1-58b1bfa79159"))
+(label "CAN_V+" (at 59.69 88.9 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "0a5c43ff-956a-46c9-9b84-86423125ef7e"))
+(wire (pts (xy 64.77 85.09)(xy 64.77 88.9)) (stroke(width 0)(type default))(uuid "66ea09f9-3935-4dca-b906-a1793c4364cd"))
+(label "PWR_GATE" (at 64.77 88.9 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "cdf42d1d-c9f3-422b-bba6-19e2503f53c7"))
+(no_connect(at 69.85 85.09)(uuid "37f6273d-4cf2-4fad-9630-3f47c9e0083e"))
+(no_connect(at 74.93 77.47)(uuid "2cb92a51-771d-45d1-b51e-66fc85881a9e"))
+(no_connect(at 54.61 77.47)(uuid "ea697e30-3072-4ffa-b69e-29ea9904a2b7"))
+(symbol(lib_id "MyParts:SS-12F49-G050")(at 64.77 77.47 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "b4e548cf-38c9-567f-9ab3-20aaf37af75a")(property "Reference" "SW4" (at 64.77 63.97 0) (effects (font (size 1.15 1.15))))(property "Value" "SS-12F49-G050" (at 64.77 66.57 0) (effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:G-Switch_SS-12F49-G050" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "${MYPARTS_DATASHEETS}/SS-12F49-G050.pdf" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "-25℃~+70℃ 10000 times 12.1mm 14mm 1A 24V 5.9mm Black PC Pin Rectangular Columnar SPDT Through Hole Plugin,12.1x5.9mm Slide Switches ROHS" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C2876010" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SS-12F49-G050" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "THT Slide switch" (at 64.77 77.47 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "4f01a722-210e-4bfc-9ab0-782c789ba2fb"))(pin "2"(uuid "e7fea6c4-8f3b-4883-816c-6e954f2dbabc"))(pin "3"(uuid "06f2a1f8-a378-426e-8391-6b3fe04f439b"))(pin "4"(uuid "0b470153-c3c1-4052-9f49-16db19502bae"))(pin "5"(uuid "1e8042c9-5f87-49e6-a5c6-8b15385f1ac5"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "SW4")(unit 1)))))
+(wire (pts (xy 171.45 80.01)(xy 171.45 83.82)) (stroke(width 0)(type default))(uuid "7918b170-462c-4910-ad58-fd5f653d8ae3"))
+(label "CAN_V+" (at 171.45 83.82 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "775a1730-9538-4be1-8d5c-1a29aead977f"))
+(wire (pts (xy 163.83 74.93)(xy 158.75 74.93)) (stroke(width 0)(type default))(uuid "7292541a-db63-4242-9215-8ba7350a346b"))
+(label "PWR_GATE" (at 158.75 74.93 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "a6d76120-61a8-4869-b25c-62deee5059f0"))
+(wire (pts (xy 171.45 69.85)(xy 171.45 66.04)) (stroke(width 0)(type default))(uuid "2552e59e-668e-4aaf-a884-66e6056b2189"))
+(label "CAN_V+_SW" (at 171.45 66.04 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "5efced97-0107-42de-8a9c-91aec308ae1b"))
+(symbol(lib_id "MyParts:SQJ457EP-T1_GE3")(at 168.91 74.93 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "7d0fd72c-a896-542c-a428-593ec9e51779")(property "Reference" "Q20" (at 158.91 65.93 0) (effects (font (size 1.15 1.15))))(property "Value" "SQJ457EP" (at 158.91 68.53 0) (effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:TO127P615X114-5N" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "${MYPARTS_DATASHEETS}/SQJ457EP-T1_GE3.pdf" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "P-channel MOSFET -60V 36A 25mOhm@-10V 35mOhm@-4.5V, Vgs +/-20V, AEC-Q101, PowerPAK SO-8L" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay Intertech" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SQJ457EP-T1_GE3" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C511548" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SMD PowerPAK SO-8L" (at 168.91 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "968a3d96-5096-4313-bca3-cf1af3193c8e"))(pin "2"(uuid "0992a5e6-a9e3-4b34-a5c6-d2ae1c2e3a19"))(pin "3"(uuid "de44fc76-2d71-4024-99bb-06dcd242d754"))(pin "4"(uuid "5a7dca32-7e73-4fa1-9510-7c6b34bb6b19"))(pin "5"(uuid "6fd9d9ec-7f17-4981-8c8b-27996bb5ee83"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "Q20")(unit 1)))))
+(wire (pts (xy 106.68 118.11)(xy 101.6 118.11)) (stroke(width 0)(type default))(uuid "6ee13496-ecb9-43ec-b469-13b11cda53b8"))
+(label "CAN_V+" (at 101.6 118.11 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "49edc9de-a553-440f-9006-5cf5ba7d69fc"))
+(wire (pts (xy 116.84 118.11)(xy 121.92 118.11)) (stroke(width 0)(type default))(uuid "7f977af1-55fc-403d-907d-6e002d183142"))
+(label "PWR_GATE" (at 121.92 118.11 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "d905b986-6b98-4247-961b-4c949170b374"))
+(symbol(lib_id "MyParts:BZT52C15")(at 111.76 118.11 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "63ea5f3b-ae15-5c04-8f0d-dbed5e1723bb")(property "Reference" "D20" (at 111.76 109.11 0) (effects (font (size 1.15 1.15))))(property "Value" "BZT52C15" (at 111.76 111.71 0) (effects (font (size 1.15 1.15))))(property "Footprint" "WX:SOD3716X135N" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "${MYPARTS_DATASHEETS}/BZT52C15.pdf" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "-55℃~+150℃ 350mW 14.25V~15.75V 15V 30Ω SOD-123 Zener Diodes ROHS" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "hongjiacheng" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "BZT52C15" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C19077412" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN_1" "BZT52C15" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SMD SOD-123" (at 111.76 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "d40b1570-645d-4524-abc9-b0e3444ed14a"))(pin "2"(uuid "46d813a8-3f97-475a-bddf-522b363f1e1a"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "D20")(unit 1)))))
+(wire (pts (xy 64.77 114.3)(xy 64.77 110.49)) (stroke(width 0)(type default))(uuid "e25a2f75-6c33-4d40-b309-805d42f51690"))
+(label "CAN_V+" (at 64.77 110.49 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "1751acbe-d355-4538-b2e4-431cb359378e"))
+(wire (pts (xy 64.77 121.92)(xy 64.77 125.73)) (stroke(width 0)(type default))(uuid "842e6f4a-afe3-4f13-90cf-843ec61533e1"))
+(label "PWR_GATE" (at 64.77 125.73 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "81dc0478-0947-4943-84d3-90dd538a1850"))
+(symbol(lib_id "MyParts:0603WAF1003T5E")(at 64.77 118.11 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "317f4344-d2e4-5aea-a551-75e6a8a48b5d")(property "Reference" "R20" (at 67.77 116.61 0) (effects (font (size 1.15 1.15))(justify left)))(property "Value" "100kΩ" (at 67.77 119.21 0) (effects (font (size 1.15 1.15))(justify left)))(property "Footprint" "WX:RESC1608X55N" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "${MYPARTS_DATASHEETS}/0603WAF1003T5E.pdf" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Tolerance" "±1%" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0603WAF1003T5E" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Voltage Rating" "75V" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25803" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SMD 0603" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Basic" (at 64.77 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "a3c83643-3cf2-4f85-8cc2-5135de9d3458"))(pin "2"(uuid "bd969137-b7be-458c-91db-c8bfb1c89282"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "R20")(unit 1)))))
+(wire (pts (xy 168.91 114.3)(xy 168.91 110.49)) (stroke(width 0)(type default))(uuid "a6d8d45e-eb4a-4a62-af0c-6dfdcc02f49c"))
+(label "PWR_GATE" (at 168.91 110.49 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "809b50a3-411f-4fc6-aff3-5cf9596a71a1"))
+(wire (pts (xy 168.91 121.92)(xy 168.91 125.73)) (stroke(width 0)(type default))(uuid "2233d3f4-f209-4624-9011-69da616d4001"))
+(global_label "GND_F" (shape bidirectional)(at 168.91 125.73 0)(effects(font(size 1.08 1.08))(justify left))(uuid "07a281a8-64c2-4d8a-bd88-6ed13cbd06ae"))
+(symbol(lib_id "WX:R47")(at 168.91 118.11 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "d1654102-a422-5470-8bfe-3e50d8105fe3")(property "Reference" "R21" (at 171.91 116.61 0) (effects (font (size 1.15 1.15))(justify left)))(property "Value" "47kΩ" (at 171.91 119.21 0) (effects (font (size 1.15 1.15))(justify left)))(property "Footprint" "WX:RESC1608X55N" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0603WAF4702T5E" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25819" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "RESC1608X55N" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25819.html" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "47kΩ" (at 168.91 118.11 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "66765557-3741-42c3-a8c1-c82d1a5d1751"))(pin "2"(uuid "7cbb4a27-3afb-403f-a431-f546d5c636ab"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "R21")(unit 1)))))
+(wire (pts (xy 238.76 71.12)(xy 238.76 67.31)) (stroke(width 0)(type default))(uuid "3d579d2a-e766-47a6-9540-8577549fee0b"))
+(label "CAN_V+_SW" (at 238.76 67.31 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "39ad6e3d-efba-485c-871b-613b751bfaa3"))
+(wire (pts (xy 238.76 78.74)(xy 238.76 82.55)) (stroke(width 0)(type default))(uuid "509d5696-3594-428a-ac9a-ad90f7698683"))
+(global_label "GND_F" (shape bidirectional)(at 238.76 82.55 0)(effects(font(size 1.08 1.08))(justify left))(uuid "267cb668-11ed-4849-8c1a-c59783c1b529"))
+(symbol(lib_id "MyParts:CC0603KRX7R9BB104")(at 238.76 74.93 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "15f23398-af02-5904-8040-747c52f6dc55")(property "Reference" "C47" (at 241.76 73.43 0) (effects (font (size 1.15 1.15))(justify left)))(property "Value" "100nF" (at 241.76 76.03 0) (effects (font (size 1.15 1.15))(justify left)))(property "Footprint" "WX:CAPC1608X95N" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "${MYPARTS_DATASHEETS}/CC0603KRX7R9BB104.pdf" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "YAGEO" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Tolerance" "±10%" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CC0603KRX7R9BB104" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Voltage Rating" "50V" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C14663" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SMD 0603" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Basic" (at 238.76 74.93 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "db3c8a06-5d88-420f-9be7-d634837de83f"))(pin "2"(uuid "2a307533-f236-4b27-bcb0-5ebc63a1eb76"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "C47")(unit 1)))))
+(wire (pts (xy 234.95 115.57)(xy 240.03 115.57)) (stroke(width 0)(type default))(uuid "eda89ce0-2529-4a61-a25c-47893de71f6f"))
+(label "CAN_V+_SW" (at 240.03 115.57 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "ba7878f9-e54d-4b6f-904c-c47f2722e0bc"))
+(symbol(lib_id "power:PWR_FLAG")(at 234.95 115.57 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "65ac5dfe-90b1-5973-a87f-3fbff23880a2")(property "Reference" "#FLG091" (at 234.95 110.07 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Value" "PWR_FLAG" (at 234.95 112.66999999999999 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "" (at 234.95 115.57 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 234.95 115.57 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Special symbol for telling ERC where power comes from" (at 234.95 115.57 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "7b971822-79eb-4182-9048-845897f08ffd"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "#FLG091")(unit 1)))))
+(text "FIELD TEST ACCESS" (at 25 155 0)(effects(font(size 1.95 1.95))(justify left top))(uuid "9bd04ec8-43c4-49ce-b273-b35d7a312ff5"))
+(wire (pts (xy 43.18 176.53)(xy 48.26 176.53)) (stroke(width 0)(type default))(uuid "c84ad4e9-1b66-4b1b-abfe-7bb49485f104"))
+(label "CAN_V+" (at 48.26 176.53 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "ae20e3b9-aee3-4db9-8e3b-57e6bc0fa15b"))
+(symbol(lib_id "Connector:TestPoint_Small")(at 43.18 176.53 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "e7b8ca95-2dff-5789-afe0-215ca089a04e")(property "Reference" "TP40" (at 43.18 171.03 0) (effects (font (size 1.15 1.15))))(property "Value" "TestPoint_Small" (at 43.18 173.63 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "test point" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 43.18 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "57a3cbf6-3761-458a-8ba4-6a58f160662b"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "TP40")(unit 1)))))
+(wire (pts (xy 105.41 176.53)(xy 110.49 176.53)) (stroke(width 0)(type default))(uuid "9d637837-60e6-4068-8b1a-8a33709db1c4"))
+(label "CAN_V+_SW" (at 110.49 176.53 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "607b9a8a-7176-4cf2-823b-38aadde42e67"))
+(symbol(lib_id "Connector:TestPoint_Small")(at 105.41 176.53 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "a86165c7-f457-51d1-b076-0062f1a1c177")(property "Reference" "TP41" (at 105.41 171.03 0) (effects (font (size 1.15 1.15))))(property "Value" "TestPoint_Small" (at 105.41 173.63 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "test point" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 105.41 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "8fc6d524-650f-4b47-8a6e-6d4b04d8429c"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "TP41")(unit 1)))))
+(wire (pts (xy 166.37 176.53)(xy 171.45 176.53)) (stroke(width 0)(type default))(uuid "3b0f3280-48e2-452f-8b33-59a9b2e8b7bf"))
+(label "PWR_GATE" (at 171.45 176.53 0)(effects(font(size 1.08 1.08))(justify left bottom))(uuid "831331bd-600c-4178-83b9-a5d928d31e70"))
+(symbol(lib_id "Connector:TestPoint_Small")(at 166.37 176.53 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "3f788004-781a-5299-91d0-dc426919b219")(property "Reference" "TP42" (at 166.37 171.03 0) (effects (font (size 1.15 1.15))))(property "Value" "TestPoint_Small" (at 166.37 173.63 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "test point" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 166.37 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "676957d5-a150-4bc0-8474-ed41b3286be5"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "TP42")(unit 1)))))
+(wire (pts (xy 228.6 176.53)(xy 233.68 176.53)) (stroke(width 0)(type default))(uuid "03a113a5-49ff-452f-98fa-8886303c4777"))
+(global_label "GND_F" (shape bidirectional)(at 233.68 176.53 0)(effects(font(size 1.08 1.08))(justify left))(uuid "911d8e4f-ceff-406a-a09b-4dd5d8c88251"))
+(symbol(lib_id "Connector:TestPoint_Small")(at 228.6 176.53 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "6d4c8619-7062-5116-aa8d-77a44e57e1c1")(property "Reference" "TP43" (at 228.6 171.03 0) (effects (font (size 1.15 1.15))))(property "Value" "TestPoint_Small" (at 228.6 173.63 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:TestPoint_Pad_D0.8mm" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "test point" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 228.6 176.53 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "cd6913fb-0593-4360-aaa5-751ddd13d2a6"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9"(reference "TP43")(unit 1)))))
+(text "Q20 drain feeds U1 IN, R3 and D3. Fit C47 at U1.1/2. D1, C2 and C3 remain on the trunk.\nTP43 is the field reference. Keep the logic-side test reference isolated." (at 25 200 0)(effects(font(size 1.35 1.35))(justify left top))(uuid "37695e9d-abd2-4328-b04d-4c6a2ebb3976"))
+(label "CAN_V+" (at 359.41 24.13 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "71c074b8-c768-4af7-95f1-531d15fa14f4"))
+(wire (pts (xy 359.41 24.13)(xy 369.57 24.13)) (stroke(width 0)(type default))(uuid "facd8294-dc17-42f7-a519-4cad2dcca743"))
+(hierarchical_label "CAN_V+" (shape input)(at 369.57 24.13 0)(effects(font(size 1.08 1.08))(justify left))(uuid "cb2cfc08-fc81-49f7-993b-ebf7cd1eea4d"))
+(label "CAN_V+_SW" (at 359.41 34.29 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "90b5e858-9661-465e-be7c-d110dcfb35f0"))
+(wire (pts (xy 359.41 34.29)(xy 369.57 34.29)) (stroke(width 0)(type default))(uuid "f069e2f8-4527-4b31-a808-eb55611dac2f"))
+(hierarchical_label "CAN_V+_SW" (shape output)(at 369.57 34.29 0)(effects(font(size 1.08 1.08))(justify left))(uuid "018ffb1a-e241-474c-a84b-441338dec61f"))
+)

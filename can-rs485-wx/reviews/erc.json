@@ -1,0 +1,66 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T16:53:34",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107",
+            "violations": []
+        },
+        {
+            "path": "/Bus_Power/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/94dc1aa5-e7a5-56ae-bef0-f1854880453a",
+            "violations": []
+        },
+        {
+            "path": "/CAN/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/fa5f8806-88dc-5277-83be-82c0178b3020",
+            "violations": []
+        },
+        {
+            "path": "/Iso_Power/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/42bc59ec-2a1d-59d2-815b-9c2d4b9bb387",
+            "violations": []
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/81d38188-e8a6-5da1-8f27-2767760a3a12",
+            "violations": []
+        },
+        {
+            "path": "/Weather/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/acd5eb6d-58fb-5aa0-86ee-82154aa002b6",
+            "violations": []
+        },
+        {
+            "path": "/Switch/",
+            "uuid_path": "/8c365b9e-7482-5201-9c90-b421784a7107/516ab1f2-1684-5a7c-9c47-a614d8bec2a9",
+            "violations": []
+        }
+    ],
+    "source": "can-rs485-wx.kicad_sch"
+}

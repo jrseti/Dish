@@ -1,0 +1,2355 @@
+(kicad_symbol_lib(version 20251024)(generator "kicad_symbol_editor")
+		(symbol "0402WGF1203TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 1.778 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "120kΩ"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 0.8 0.8)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC1005X40N"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C25750.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 120kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF1203TCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C25750"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF1203TCE_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0402WGF1203TCE_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "0402WGF2202TCE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "22kΩ"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC1005X40N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C25768.html"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 22kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF2202TCE"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C25768"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF2202TCE_0_1"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_1002"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "10kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF1002TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25744" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_1002_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1002_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_1003"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "100kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF1003TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25741" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_1003_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1003_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_2002"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "20kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF2002TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25765" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25765.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_2002_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_2002_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_2201"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "2.2kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF2201TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25879" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25879.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_2201_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_2201_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_6800"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "680Ω" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF6800TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25130" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25130.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_6800_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_6800_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_4702"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "47kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF4702TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25792" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25792.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_4702_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_4702_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_1203"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "120kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0402WGF1203TCE" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25750" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25750.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_1203_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1203_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_1054"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "1.05MΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "RC0402FR-071M05L" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "YAGEO" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C477184" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C477184.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1% 0402 resistor, 50 V, 62.5 mW" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R_1054_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1054_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_307331"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "100nF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CL05B104KB54PNC" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Samsung" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C307331" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "100nF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "C_307331_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_307331_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_52923"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "1µF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CL05A105KA5NQNC" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Samsung" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C52923" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "1µF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "C_52923_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_52923_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_86285"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "15pF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CL05C150JB5NNNC" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Samsung" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C86285" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C86285.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "15pF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "C_86285_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_86285_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_32949"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "10pF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CL05C100JB5NNNC" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Samsung" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C32949" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C32949.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "10pF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "C_32949_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_32949_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "C_23733"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7µF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CL05A475MP5NRNC" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Samsung" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C23733" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_0402_1005Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C23733.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "4.7µF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "C_23733_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.635) (xy 1.27 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_23733_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R47"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "47kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:RESC1608X55N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "0603WAF4702T5E" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C25819" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "RESC1608X55N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C25819.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "47kΩ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "R47_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R47_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RP"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "10Ω" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "CRCW080510R0FKEAHP" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C844598" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "R_0805_2012Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C844598.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Pulse proof 1%" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "RP_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RP_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RT"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "120Ω" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:RESC3216X70N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "1206W4F1200T5E" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "UNI-ROYAL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C17909" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "RESC3216X70N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C17909.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "120Ω" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "RT_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RT_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CY"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7nF Y2" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_THT:C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "VY2472M49Y5US63V7" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.vishay.com/docs/22235/vy2series.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Y2 250 VAC, 2.6 kVAC dielectric test 2 s" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "CY_0_1"
+				(polyline
+					(pts
+						(xy -0.51 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 -2.03) (xy -0.51 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 2.03) (xy 0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SHT45"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "SHT45-AD1B-R2" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MyParts:SON80P150X150X59-5N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SHT45-AD1B-R2" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Sensirion" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C5221601" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SON80P150X150X59-5N" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C5221601.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "SHT45-AD1B-R2" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "SHT45_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -5.08 2.54)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 8.89 -1.27 180)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 8.89 1.27 180)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "FB"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "600Ω@100MHz" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Inductor_SMD:L_0603_1608Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "BLM18AG601SN1D" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Murata" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C19330" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "L_0603_1608Metric" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C19330.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "600Ω@100MHz" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "FB_0_1"
+				(arc
+					(start -2.27 -0.02)
+					(mid -3.28 -1.1255)
+					(end -4.29 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.11 -0.02)
+					(mid -1.12 -1.1204)
+					(end -2.13 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.04 -0.02)
+					(mid 1.03 -1.1204)
+					(end 0.02 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 4.23 -0.02)
+					(mid 3.22 -1.1204)
+					(end 2.21 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 0.762)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 0.762)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "L10"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "10µH" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SRN4018-100M" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Bourns" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C503307" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "L_Bourns-SRN4018" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C503307.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "10µH" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "L10_0_1"
+				(arc
+					(start -2.27 -0.02)
+					(mid -3.28 -1.1255)
+					(end -4.29 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.11 -0.02)
+					(mid -1.12 -1.1204)
+					(end -2.13 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.04 -0.02)
+					(mid 1.03 -1.1204)
+					(end 0.02 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 4.23 -0.02)
+					(mid 3.22 -1.1204)
+					(end 2.21 -0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 0.762)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 0.762)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DTVS"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "SMAJ18A" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Diode_SMD:D_SMA" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SMAJ18A" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "hongjiacheng" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C19077538" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "D_SMA" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C19077538.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "SMAJ18A" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "DTVS_0_1"
+				(polyline
+					(pts
+						(xy -2.03 1.52) (xy -2.03 1.78) (xy -1.52 1.78) (xy -1.52 -2.03) (xy -1.02 -2.03) (xy -1.02 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.52) (xy -1.27 0) (xy 1.27 -1.78) (xy 1.27 1.52)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ID4"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "DSHP04TJGER" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx04_Slide_KingTek_DSHP04TJ_W5.25mm_P1.27mm_JPin" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "DSHP04TJGER" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Kingtek" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C3293150" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SW_DIP_SPSTx04_Slide_KingTek_DSHP04TJ_W5.25mm_P1.27mm_JPin" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C3293150.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "DSHP04TJGER" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "ID4_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 3.81) (xy -2.286 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -2.286 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -1.27) (xy -2.286 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -3.81) (xy -2.286 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.778 3.81)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.778 1.27)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.778 -1.27)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -1.778 -3.81)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 4.064) (xy 1.524 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.524) (xy 1.524 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.016) (xy 1.524 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -3.556) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 3.81)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 1.27)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 -1.27)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.778 -3.81)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 3.81) (xy 5.08 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 1.27) (xy 5.08 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.27) (xy 5.08 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -3.81) (xy 5.08 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "ID4_1_1"
+				(pin passive line
+					(at -7.62 3.81 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 1.27 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -1.27 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -3.81 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -3.81 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -1.27 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 1.27 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 3.81 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "U485" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "U" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "THVD1450DR" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/thvd1450.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "THVD1450DR" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C2671361" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "U485_0_1" (rectangle(start -10.16 11.43)(end 10.16 -11.43)(stroke(width 0.254)(type default))(fill(type background))))(symbol "U485_1_1"(pin output line (at -13.97 7.62 0)(length 3.81)(name "R" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin input line (at -13.97 2.54 0)(length 3.81)(name "~{RE}" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin input line (at -13.97 -2.54 0)(length 3.81)(name "DE" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))(pin input line (at -13.97 -7.62 0)(length 3.81)(name "D" (effects (font (size 1.15 1.15))))(number "4" (effects (font (size 1.15 1.15)))))(pin power_in line (at 13.97 7.62 180)(length 3.81)(name "VCC" (effects (font (size 1.15 1.15))))(number "8" (effects (font (size 1.15 1.15)))))(pin bidirectional line (at 13.97 2.54 180)(length 3.81)(name "B" (effects (font (size 1.15 1.15))))(number "7" (effects (font (size 1.15 1.15)))))(pin bidirectional line (at 13.97 -2.54 180)(length 3.81)(name "A" (effects (font (size 1.15 1.15))))(number "6" (effects (font (size 1.15 1.15)))))(pin power_in line (at 13.97 -7.62 180)(length 3.81)(name "GND" (effects (font (size 1.15 1.15))))(number "5" (effects (font (size 1.15 1.15)))))))
+(symbol "Uboost" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "U" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "TPS61040DBVR" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61040.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Texas Instruments" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "TPS61040DBVR" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C7722" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SOT-23-5" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Uboost_0_1" (rectangle(start -10.16 8.89)(end 10.16 -8.89)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Uboost_1_1"(pin power_in line (at -13.97 5.08 0)(length 3.81)(name "VIN" (effects (font (size 1.15 1.15))))(number "5" (effects (font (size 1.15 1.15)))))(pin input line (at -13.97 0.0 0)(length 3.81)(name "EN" (effects (font (size 1.15 1.15))))(number "4" (effects (font (size 1.15 1.15)))))(pin power_in line (at -13.97 -5.08 0)(length 3.81)(name "GND" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin open_collector line (at 13.97 2.54 180)(length 3.81)(name "SW" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin input line (at 13.97 -2.54 180)(length 3.81)(name "FB" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))))
+(symbol "Qpf" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "Q" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "AO3401A" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C15127.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Alpha & Omega" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "AO3401A" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C15127" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Qpf_0_1" (rectangle(start -10.16 6.35)(end 10.16 -6.35)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Qpf_1_1"(pin passive line (at -13.97 2.54 0)(length 3.81)(name "Source" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin input line (at -13.97 -2.54 0)(length 3.81)(name "Gate" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 0.0 180)(length 3.81)(name "Drain" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))))
+(symbol "Qnp" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "Q" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "MMBT3904(RANGE:100-300)" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C20526.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "CJ" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "MMBT3904(RANGE:100-300)" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C20526" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Qnp_0_1" (rectangle(start -10.16 6.35)(end 10.16 -6.35)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Qnp_1_1"(pin passive line (at -13.97 0.0 0)(length 3.81)(name "Base" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 2.54 180)(length 3.81)(name "Collector" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 -2.54 180)(length 3.81)(name "Emitter" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))))
+(symbol "D485" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "D" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "SM712" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.lcsc.com/product-detail/C7420375.html" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "hongjiacheng" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "SM712" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C7420375" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SOT-23" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "D485_0_1" (rectangle(start -10.16 6.35)(end 10.16 -6.35)(stroke(width 0.254)(type default))(fill(type background))))(symbol "D485_1_1"(pin passive line (at -13.97 2.54 0)(length 3.81)(name "A" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 -2.54 0)(length 3.81)(name "B" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 0.0 180)(length 3.81)(name "GND" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))))
+(symbol "Jsensor" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "J" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "MC 1,5/4-G-3,81" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_4-G-3.81_1x04_P3.81mm_Horizontal" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/1803293" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Phoenix Contact" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "1803293" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "PhoenixContact_MC_1,5_4-G-3.81_1x04_P3.81mm_Horizontal" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Jsensor_0_1" (rectangle(start -10.16 11.43)(end 10.16 -11.43)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Jsensor_1_1"(pin passive line (at -13.97 7.62 0)(length 3.81)(name "12V" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 2.54 0)(length 3.81)(name "RET" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 -2.54 0)(length 3.81)(name "A" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 -7.62 0)(length 3.81)(name "B" (effects (font (size 1.15 1.15))))(number "4" (effects (font (size 1.15 1.15)))))))
+(symbol "Jprobe" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "J" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "TC2030-CTX-NL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.tag-connect.com/solutions-target-devices/arm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Tag-Connect" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "TC2030-CTX-NL" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Jprobe_0_1" (rectangle(start -10.16 8.89)(end 10.16 -8.89)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Jprobe_1_1"(pin passive line (at -13.97 5.08 0)(length 3.81)(name "VTREF" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 0.0 0)(length 3.81)(name "SWDIO" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))(pin passive line (at -13.97 -5.08 0)(length 3.81)(name "NRST" (effects (font (size 1.15 1.15))))(number "3" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 5.08 180)(length 3.81)(name "SWCLK" (effects (font (size 1.15 1.15))))(number "4" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 0.0 180)(length 3.81)(name "GND" (effects (font (size 1.15 1.15))))(number "5" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 -5.08 180)(length 3.81)(name "SWO" (effects (font (size 1.15 1.15))))(number "6" (effects (font (size 1.15 1.15)))))))
+(symbol "JPopen" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "J" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "OPEN" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "Solder bridge" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "JPopen_0_1" (rectangle(start -10.16 3.81)(end 10.16 -3.81)(stroke(width 0.254)(type default))(fill(type background))))(symbol "JPopen_1_1"(pin passive line (at -13.97 0.0 0)(length 3.81)(name "A" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))(pin passive line (at 13.97 0.0 180)(length 3.81)(name "B" (effects (font (size 1.15 1.15))))(number "2" (effects (font (size 1.15 1.15)))))))
+(symbol "Hearth" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "H" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 chassis lug" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX:M3_chassis" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "M3 chassis lug" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "M3_chassis" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Hearth_0_1" (rectangle(start -10.16 3.81)(end 10.16 -3.81)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Hearth_1_1"(pin passive line (at -13.97 0.0 0)(length 3.81)(name "PE" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))))
+)

@@ -1,0 +1,484 @@
+(kicad_sch (version 20260306)(generator "eeschema")(uuid "8c365b9e-7482-5201-9c90-b421784a7107")(paper "A4")(title_block(title "WX-CAN | Isolated weather station node")(date "2026-12-14")(rev "B")(company "JRSETI"))
+(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+(symbol "WX:Hearth" (pin_names(offset 0.75))(in_bom yes)(on_board yes)(property "Reference" "H" (at 0 -10 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 chassis lug" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX:M3_chassis" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "M3 chassis lug" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "M3_chassis" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "Hearth_0_1" (rectangle(start -10.16 3.81)(end 10.16 -3.81)(stroke(width 0.254)(type default))(fill(type background))))(symbol "Hearth_1_1"(pin passive line (at -13.97 0.0 0)(length 3.81)(name "PE" (effects (font (size 1.15 1.15))))(number "1" (effects (font (size 1.15 1.15)))))))
+		(symbol "CANEncoder:RV1206FR-071ML"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1MΩ"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyParts:RESC3216X70N"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RV1206FR-071ML"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 1MΩ 500V 250mW High Voltage Thick Film Resistor ±1% ±200ppm/℃ 1206 Chip Resistor - Surface Mount ROHS"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "YAGEO"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "RV1206FR-071ML"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C706459"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "500V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pkg Type" "SMD 1206"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Status" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Resistors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RV1206FR-071ML_0_1"
+				(rectangle
+					(start -2.54 1.02)
+					(end 2.54 -1.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "WX:CY"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7nF Y2" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_THT:C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "VY2472M49Y5US63V7" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.vishay.com/docs/22235/vy2series.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Y2 250 VAC, 2.6 kVAC dielectric test 2 s" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "CY_0_1"
+				(polyline
+					(pts
+						(xy -0.51 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 -2.03) (xy -0.51 2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 2.03) (xy 0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		))
+(text "WX-CAN    /    ISOLATED WEATHER STATION NODE" (at 17 15 0)(effects(font(size 1.95 1.95))(justify left top))(uuid "f488d3e6-84db-4eed-9b29-aa688dc644f5"))
+(text "500 kbit/s CAN     •     21.6–26.4 V bus     •     SEN0657 via protected Modbus RTU     •     60 × 60 mm" (at 17 23 0)(effects(font(size 1.35 1.35))(justify left top))(uuid "3b6ca946-6e8b-422d-b060-5f33ae6768f0"))
+(wire (pts (xy 48.26 48.26)(xy 43.18 48.26)) (stroke(width 0)(type default))(uuid "7a100ee3-a948-4afe-a728-179f89f1545a"))
+(label "CAN_H" (at 43.18 48.26 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "a2fc8d4e-b151-4767-904d-45036353b440"))
+(wire (pts (xy 48.26 52.07)(xy 43.18 52.07)) (stroke(width 0)(type default))(uuid "c489f3aa-f120-4ecd-ad75-7dbaaa8ad550"))
+(label "CAN_L" (at 43.18 52.07 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "80af1a55-45aa-4f18-bae6-33a403056ef7"))
+(wire (pts (xy 48.26 55.88)(xy 43.18 55.88)) (stroke(width 0)(type default))(uuid "bc6e9eed-09fe-4f40-bbda-0c0cf9bf3246"))
+(label "CAN_V+" (at 43.18 55.88 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "9e71adb0-f631-44af-83d3-e01a2f8872cd"))
+(wire (pts (xy 48.26 59.69)(xy 43.18 59.69)) (stroke(width 0)(type default))(uuid "6db44faf-044d-4c62-905c-0c5859f6c0ca"))
+(label "CAN_V+_SW" (at 43.18 59.69 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "2719f46a-eb71-4f45-abbe-07f8eb6b833f"))
+(sheet(at 48.26 43.18)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "94dc1aa5-e7a5-56ae-bef0-f1854880453a")(property "Sheetname" "Bus_Power" (at 48.26 41.18 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "bus_power.kicad_sch" (at 48.26 80.74000000000001 0) (effects (font (size 1.15 1.15))(justify left)))(pin "CAN_H" bidirectional(at 48.26 48.26 180)(uuid "e7187582-481d-46e3-a71d-eb69515cfcbe")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_L" bidirectional(at 48.26 52.07 180)(uuid "0719b784-3caf-48cc-a679-c28d6827a132")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_V+" output(at 48.26 55.88 180)(uuid "c4ca796e-7533-494c-9e3d-c74f6067f5cd")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_V+_SW" input(at 48.26 59.69 180)(uuid "a1a6c74d-ac91-4ce8-8992-f94882fefc2e")(effects(font(size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "2")))))
+(wire (pts (xy 138.43 48.26)(xy 133.35 48.26)) (stroke(width 0)(type default))(uuid "a3723c84-7f36-4526-b40d-37a863646f0a"))
+(label "CAN_H" (at 133.35 48.26 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "9c409873-6285-4c55-bc5e-13b502434f7e"))
+(wire (pts (xy 138.43 52.07)(xy 133.35 52.07)) (stroke(width 0)(type default))(uuid "1b2aa823-4b06-4bf6-b16c-008bc2144741"))
+(label "CAN_L" (at 133.35 52.07 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "9d47fadc-440a-4a8a-8e2b-826eaaa418af"))
+(wire (pts (xy 138.43 55.88)(xy 133.35 55.88)) (stroke(width 0)(type default))(uuid "1bd68be9-704c-47af-b23c-2ee6334f1c13"))
+(label "CAN_TX" (at 133.35 55.88 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "7e6ee2bf-4e9f-4ef5-94f7-957ba5bf0c83"))
+(wire (pts (xy 138.43 59.69)(xy 133.35 59.69)) (stroke(width 0)(type default))(uuid "3345d1dc-5441-4e0e-b507-a2f9b5f06f58"))
+(label "CAN_RX" (at 133.35 59.69 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "dce00865-eb0f-4d65-aadf-e93cfca700c2"))
+(sheet(at 138.43 43.18)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "fa5f8806-88dc-5277-83be-82c0178b3020")(property "Sheetname" "CAN" (at 138.43 41.18 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "can.kicad_sch" (at 138.43 80.74000000000001 0) (effects (font (size 1.15 1.15))(justify left)))(pin "CAN_H" bidirectional(at 138.43 48.26 180)(uuid "d8696f70-42d3-49d0-b6ec-26b410a80e6a")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_L" bidirectional(at 138.43 52.07 180)(uuid "cc5bd693-7f4d-479e-9b0c-58dbb5ebb69a")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_TX" input(at 138.43 55.88 180)(uuid "8677f7e9-06cc-430e-8dd1-c58ed9281339")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_RX" output(at 138.43 59.69 180)(uuid "b59bb238-5d8d-41ac-8598-6d58c23c31a2")(effects(font(size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "3")))))
+(sheet(at 223.52 43.18)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "42bc59ec-2a1d-59d2-815b-9c2d4b9bb387")(property "Sheetname" "Iso_Power" (at 223.52 41.18 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "iso_power.kicad_sch" (at 223.52 80.74000000000001 0) (effects (font (size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "4")))))
+(wire (pts (xy 48.26 96.52)(xy 43.18 96.52)) (stroke(width 0)(type default))(uuid "45929cc6-bd00-4464-ae91-f05fcff1d392"))
+(label "CAN_TX" (at 43.18 96.52 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "9b855e7e-8c59-47c2-98ff-d0912188d449"))
+(wire (pts (xy 48.26 100.33)(xy 43.18 100.33)) (stroke(width 0)(type default))(uuid "043adeff-1267-4e14-9536-fb1285a0c7e6"))
+(label "CAN_RX" (at 43.18 100.33 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "599def33-debf-4254-b7b9-dac4e2560e2c"))
+(wire (pts (xy 48.26 104.14)(xy 43.18 104.14)) (stroke(width 0)(type default))(uuid "920acd3a-5e7f-43a8-8a20-11610efddc62"))
+(label "RS_TX" (at 43.18 104.14 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "02d26e11-f0ca-49b4-ac2a-e3ab652d1507"))
+(wire (pts (xy 48.26 107.95)(xy 43.18 107.95)) (stroke(width 0)(type default))(uuid "29c23bb8-40b1-47a6-9a76-c41df29cb935"))
+(label "RS_RX" (at 43.18 107.95 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "f28ac1bc-3128-470d-9977-e6fb71f8adef"))
+(wire (pts (xy 48.26 111.76)(xy 43.18 111.76)) (stroke(width 0)(type default))(uuid "f540fb72-62c0-4929-b1f6-0949607ba449"))
+(label "RS_DE" (at 43.18 111.76 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "e30934c4-1a58-4296-8615-c885d9a6384a"))
+(wire (pts (xy 48.26 115.57)(xy 43.18 115.57)) (stroke(width 0)(type default))(uuid "cfc58a99-6b62-4550-aca7-a954e81979c7"))
+(label "SENS_EN" (at 43.18 115.57 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "8a232601-56df-47f6-9eb8-67f985362da5"))
+(wire (pts (xy 48.26 119.38)(xy 43.18 119.38)) (stroke(width 0)(type default))(uuid "6afc8f66-1290-46cd-8580-f9ec6467b68c"))
+(label "SENS_ADC" (at 43.18 119.38 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "db52d533-015f-4ec7-aae8-3d802207200c"))
+(sheet(at 48.26 91.44)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "81d38188-e8a6-5da1-8f27-2767760a3a12")(property "Sheetname" "MCU" (at 48.26 89.44 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "mcu.kicad_sch" (at 48.26 129.0 0) (effects (font (size 1.15 1.15))(justify left)))(pin "CAN_TX" output(at 48.26 96.52 180)(uuid "e30aacdb-0fde-45c3-9df2-68d6e886d8bc")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_RX" input(at 48.26 100.33 180)(uuid "52679910-a8be-4e4a-b4d8-c35bc78eedca")(effects(font(size 1.15 1.15))(justify left)))(pin "RS_TX" output(at 48.26 104.14 180)(uuid "d244e0cc-f1d9-4582-8ba6-18fec3e8407e")(effects(font(size 1.15 1.15))(justify left)))(pin "RS_RX" input(at 48.26 107.95 180)(uuid "79a810d1-f124-4045-b6b7-78b749c03166")(effects(font(size 1.15 1.15))(justify left)))(pin "RS_DE" output(at 48.26 111.76 180)(uuid "c4fba0dd-417f-49bc-b039-30bfd666374c")(effects(font(size 1.15 1.15))(justify left)))(pin "SENS_EN" output(at 48.26 115.57 180)(uuid "f3394919-3202-4676-878c-0af57e77a816")(effects(font(size 1.15 1.15))(justify left)))(pin "SENS_ADC" input(at 48.26 119.38 180)(uuid "12303679-5778-45c6-bc5c-b5bef551f3e7")(effects(font(size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "5")))))
+(wire (pts (xy 138.43 96.52)(xy 133.35 96.52)) (stroke(width 0)(type default))(uuid "a1572621-c09b-4cec-ba78-8bc1f04b91b5"))
+(label "RS_TX" (at 133.35 96.52 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "aac8a764-73c1-482f-bd6f-06c994a29d45"))
+(wire (pts (xy 138.43 100.33)(xy 133.35 100.33)) (stroke(width 0)(type default))(uuid "ede40027-c46d-4d2a-966a-86209877c246"))
+(label "RS_RX" (at 133.35 100.33 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "2041a783-3415-4953-9624-546a4a1ec94c"))
+(wire (pts (xy 138.43 104.14)(xy 133.35 104.14)) (stroke(width 0)(type default))(uuid "eb666fb2-76ee-477a-b53e-155d0a7909ed"))
+(label "RS_DE" (at 133.35 104.14 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "050ad050-99c0-4e35-9f38-3244b29c77c0"))
+(wire (pts (xy 138.43 107.95)(xy 133.35 107.95)) (stroke(width 0)(type default))(uuid "b4425115-3a47-4085-849b-8896e1807f42"))
+(label "SENS_EN" (at 133.35 107.95 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "8b49bccd-d595-489f-91a5-0cba8019bb3a"))
+(wire (pts (xy 138.43 111.76)(xy 133.35 111.76)) (stroke(width 0)(type default))(uuid "615ec61c-6122-43d6-9d77-0fb246df3289"))
+(label "SENS_ADC" (at 133.35 111.76 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "12042a7e-fd7c-475f-b527-761adcdf37d2"))
+(sheet(at 138.43 91.44)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "acd5eb6d-58fb-5aa0-86ee-82154aa002b6")(property "Sheetname" "Weather" (at 138.43 89.44 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "weather.kicad_sch" (at 138.43 129.0 0) (effects (font (size 1.15 1.15))(justify left)))(pin "RS_TX" input(at 138.43 96.52 180)(uuid "95b4c115-b524-43f1-b4da-42f39a9259f2")(effects(font(size 1.15 1.15))(justify left)))(pin "RS_RX" output(at 138.43 100.33 180)(uuid "ca2a842d-dc99-4d48-bd29-4c80ee9b70f9")(effects(font(size 1.15 1.15))(justify left)))(pin "RS_DE" input(at 138.43 104.14 180)(uuid "900ce57f-c038-4ff7-b6c3-14d6f56a2424")(effects(font(size 1.15 1.15))(justify left)))(pin "SENS_EN" input(at 138.43 107.95 180)(uuid "a289dd2e-a5a5-42f2-bafa-4f410acac285")(effects(font(size 1.15 1.15))(justify left)))(pin "SENS_ADC" output(at 138.43 111.76 180)(uuid "05553e21-8622-409f-a364-e3ce792fa7bc")(effects(font(size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "6")))))
+(wire (pts (xy 223.52 96.52)(xy 218.44 96.52)) (stroke(width 0)(type default))(uuid "d1743683-d067-4cea-bfd3-1fb59025f81f"))
+(label "CAN_V+" (at 218.44 96.52 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "7563a243-1107-4d82-9029-f1e0a2b7245d"))
+(wire (pts (xy 223.52 100.33)(xy 218.44 100.33)) (stroke(width 0)(type default))(uuid "aedd68a4-35ad-4616-948e-87c28c3da2c0"))
+(label "CAN_V+_SW" (at 218.44 100.33 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "59add575-3c40-4def-b345-cc7c93c3a470"))
+(sheet(at 223.52 91.44)(size 52.07 35.56)(stroke(width 0.254)(type solid))(fill(color 0 0 0 0))(uuid "516ab1f2-1684-5a7c-9c47-a614d8bec2a9")(property "Sheetname" "Switch" (at 223.52 89.44 0) (effects (font (size 1.15 1.15))(justify left)))(property "Sheetfile" "switch.kicad_sch" (at 223.52 129.0 0) (effects (font (size 1.15 1.15))(justify left)))(pin "CAN_V+" input(at 223.52 96.52 180)(uuid "82027cce-a0e6-4d58-b5e1-0649b835b37e")(effects(font(size 1.15 1.15))(justify left)))(pin "CAN_V+_SW" output(at 223.52 100.33 180)(uuid "53673c4a-ae8f-4e27-a620-88bfba1aad07")(effects(font(size 1.15 1.15))(justify left)))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(page "7")))))
+(text "MOUNTING    /    CHASSIS RETURN" (at 17 139 0)(effects(font(size 1.95 1.95))(justify left top))(uuid "1f3543c4-6b0d-421e-b5a4-cfbadf8e8d81"))
+(symbol(lib_id "Mechanical:MountingHole")(at 25.4 157.48 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "4b11c695-680a-5c48-8fc6-49b35476522b")(property "Reference" "H1" (at 25.4 151.98 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 NPTH" (at 25.4 154.57999999999998 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Mounting Hole without connection" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 25.4 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "H1")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 44.45 157.48 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "eb6d481a-2ae3-515b-89ce-b4a388fbfb2c")(property "Reference" "H2" (at 44.45 151.98 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 NPTH" (at 44.45 154.57999999999998 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Mounting Hole without connection" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 44.45 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "H2")(unit 1)))))
+(symbol(lib_id "Mechanical:MountingHole")(at 62.23 157.48 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "3c9fcbe1-3bb7-5e39-ba5d-b5a938f1befa")(property "Reference" "H3" (at 62.23 151.98 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 NPTH" (at 62.23 154.57999999999998 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Mounting Hole without connection" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Footprint only" (at 62.23 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "H3")(unit 1)))))
+(wire (pts (xy 90.17 157.48)(xy 85.09 157.48)) (stroke(width 0)(type default))(uuid "a03c5515-1067-4a75-9880-1e8412d4e603"))
+(label "CHASSIS" (at 85.09 157.48 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "590c1379-bddc-41d7-a465-83aa0bc5fcfe"))
+(symbol(lib_id "WX:Hearth")(at 104.14 157.48 0)(unit 1)(exclude_from_sim no)(in_bom no)(on_board yes)(in_pos_files no)(dnp no)(uuid "9be40e82-5fa8-5450-be27-0ca2608e16d9")(property "Reference" "H4" (at 104.14 148.48 0) (effects (font (size 1.15 1.15))))(property "Value" "M3 chassis lug" (at 104.14 151.08 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX:M3_chassis" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "M3 chassis lug" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "M3_chassis" (at 104.14 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "dda7dda5-743c-4cfa-8c87-3d8ce6759fe7"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "H4")(unit 1)))))
+(wire (pts (xy 133.35 157.48)(xy 128.27 157.48)) (stroke(width 0)(type default))(uuid "62c34e08-b682-47f7-b56e-80b52088f923"))
+(label "CHASSIS" (at 128.27 157.48 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "e64f4fb2-aad9-4a77-b138-3574436b09ca"))
+(wire (pts (xy 143.51 157.48)(xy 148.59 157.48)) (stroke(width 0)(type default))(uuid "aa97861e-9fc3-49b5-8bf8-c495daffcd2c"))
+(global_label "GND_ISO" (shape bidirectional)(at 148.59 157.48 0)(effects(font(size 1.08 1.08))(justify left))(uuid "e22e4bfc-5f14-4204-9475-68bcf79575f6"))
+(symbol(lib_id "CANEncoder:RV1206FR-071ML")(at 138.43 157.48 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "dde9351f-60b0-54e8-bb97-be58ad564f91")(property "Reference" "R48" (at 141.43 155.98 0) (effects (font (size 1.15 1.15))(justify left)))(property "Value" "1MΩ" (at 141.43 158.57999999999998 0) (effects (font (size 1.15 1.15))(justify left)))(property "Footprint" "MyParts:RESC3216X70N" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RV1206FR-071ML" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "-55℃~+155℃ 1MΩ 500V 250mW High Voltage Thick Film Resistor ±1% ±200ppm/℃ 1206 Chip Resistor - Surface Mount ROHS" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "YAGEO" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "RV1206FR-071ML" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C706459" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Tolerance" "±1%" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Voltage Rating" "500V" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "SMD 1206" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Status" "Extended" (at 138.43 157.48 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "3564a058-6a73-4618-a602-d30b35ab85ea"))(pin "2"(uuid "059a6a73-43eb-4a84-9c7b-11332db8dc31"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "R48")(unit 1)))))
+(wire (pts (xy 189.23 154.94)(xy 184.15 154.94)) (stroke(width 0)(type default))(uuid "74aa81c7-deb2-4832-9177-ea3eb44e323f"))
+(label "CHASSIS" (at 184.15 154.94 180)(effects(font(size 1.08 1.08))(justify right bottom))(uuid "98c92c75-d28d-4f1e-aaef-2c3dddde57fb"))
+(wire (pts (xy 199.39 154.94)(xy 204.47 154.94)) (stroke(width 0)(type default))(uuid "558973b2-ce98-4635-b781-3367fc051c66"))
+(global_label "GND_ISO" (shape bidirectional)(at 204.47 154.94 0)(effects(font(size 1.08 1.08))(justify left))(uuid "9f38a813-099f-4153-9287-711fa8cec21a"))
+(symbol(lib_id "WX:CY")(at 194.31 154.94 0)(unit 1)(exclude_from_sim no)(in_bom yes)(on_board yes)(in_pos_files yes)(dnp no)(uuid "60bfc448-d109-5d31-8c3e-ea2ec99ad0de")(property "Reference" "C49" (at 194.31 149.44 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7nF Y2" (at 194.31 152.04 0) (effects (font (size 1.15 1.15))))(property "Footprint" "Capacitor_THT:C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "VY2472M49Y5US63V7" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "C_Disc_D12.5mm_W5.0mm_P7.50mm" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.vishay.com/docs/22235/vy2series.pdf" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Y2 250 VAC, 2.6 kVAC dielectric test 2 s" (at 194.31 154.94 0) (hide yes)(effects (font (size 1.15 1.15))))(pin "1"(uuid "f1f3e125-812d-4b89-b005-ec133ca285f6"))(pin "2"(uuid "b373b259-546b-4346-b068-5ce4e3ec682a"))(instances(project "can-rs485-wx"(path "/8c365b9e-7482-5201-9c90-b421784a7107"(reference "C49")(unit 1)))))
+(text "H4 uses a conductive standoff to protective earth. H1–H3 are unplated.\nCable shield terminates at the arrestor. C22, L2, R2, R25, R29 and R30 are DNP." (at 18 174 0)(effects(font(size 1.35 1.35))(justify left top))(uuid "ed918098-0014-49cc-a1c4-7e79d6399edd"))
+(sheet_instances(path "/"(page "1")))
+(text "J1 / J2   •   24 V trunk\nU1 eFuse   •   U2 buck" (at 68 65 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "7325c782-164c-4345-91b5-a9c3a607d3e5"))
+(text "U5   •   ISO1042\nSW3   •   termination" (at 157 65 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "51427a9f-d2fe-40bc-9f87-bd72cb208b08"))
+(text "U3   •   T1   •   U4\n5 V field to isolated 3.3 V" (at 229 56 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "06d846b2-a81f-4b08-9b28-4c20ff731b3a"))
+(text "U6   •   STM32G431\nSW1   •   node ID\nU12   •   SHT45" (at 68 108 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "615d9fc6-3da1-494a-9df3-7585927c9dc6"))
+(text "U10   •   RS485\nU11   •   12 V boost\nJ3   •   SEN0657" (at 158 108 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "9435b4d3-63f5-4f46-82e7-cb8bd168df5c"))
+(text "SW4   •   local power\nQ20   •   high-side switch" (at 231 111 0)(effects(font(size 1.2 1.2))(justify left top))(uuid "4f5a8453-039a-49cd-95c1-4f1bb6e208a6"))
+)

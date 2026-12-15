@@ -1,0 +1,5 @@
+(sym_lib_table (version 7)
+(lib (name "MyParts")(type "KiCad")(uri "${KIPRJMOD}/MyParts.kicad_sym")(options "")(descr ""))
+(lib (name "CANEncoder")(type "KiCad")(uri "${KIPRJMOD}/CANEncoder.kicad_sym")(options "")(descr ""))
+(lib (name "WX")(type "KiCad")(uri "${KIPRJMOD}/WX.kicad_sym")(options "")(descr ""))
+)
