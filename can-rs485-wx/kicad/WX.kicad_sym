@@ -1494,7 +1494,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7nF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX_KiCad:CAPRB750W60L1250T500H1650" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "VY2472M49Y5US63V7" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "THT radial disc, 7.5 mm pitch" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.vishay.com/docs/28535/vy2series.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Y2 300 VAC, ±20%, 7.5 mm pitch, 2.6 kVAC component test 2 s" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "CY_0_1"
+			(property "Reference" "C" (at 0 -4 0) (effects (font (size 1.15 1.15))))(property "Value" "4.7nF" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Footprint" "WX_KiCad:CAPRB750W60L1250T500H1650" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "MPN" "VY2472M49Y5US63V7" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Manufacturer" "Vishay" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "LCSC Part" "C3287114" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Pkg Type" "THT radial disc, 7.5 mm pitch" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Datasheet" "https://www.vishay.com/docs/28535/vy2series.pdf" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(property "Description" "Y2 300 VAC, ±20%, 7.5 mm pitch, 2.6 kVAC component test 2 s" (at 0 0 0) (hide yes)(effects (font (size 1.15 1.15))))(symbol "CY_0_1"
 				(polyline
 					(pts
 						(xy -0.51 0) (xy -2.54 0)
@@ -3183,4 +3183,258 @@
 		)
 		(embedded_fonts no)
 	)
+		(symbol "+3V3_ISO"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3_ISO"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Local isolated 3.3 V supply from the MCU sheet pin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_ISO_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_ISO_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "GND_ISO"
+			(power local)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND_ISO"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Local isolated ground supplied by the MCU sheet pin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "local power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_ISO_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_ISO_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 )

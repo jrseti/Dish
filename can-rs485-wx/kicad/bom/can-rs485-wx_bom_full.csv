@@ -40,7 +40,7 @@ C38,1,100nF,Samsung,CL05B104KB54PNC,C307331,WX:CAPC1005X55N,JLC,Front,https://ww
 C42,1,100nF,Samsung,CL05B104KB54PNC,C307331,WX:CAPC1005X55N,JLC,Front,https://www.lcsc.com/product-detail/C307331.html
 C46,1,4.7µF,Samsung,CL10A475KO8NNNC,C19666,WX:CAPC1608X95N,JLC,Front,${MYPARTS_DATASHEETS}/CL10A475KO8NNNC.pdf
 C47,1,100nF,YAGEO,CC0603KRX7R9BB104,C14663,WX:CAPC1608X95N,JLC,Front,${MYPARTS_DATASHEETS}/CC0603KRX7R9BB104.pdf
-C49,1,4.7nF,Vishay,VY2472M49Y5US63V7,,WX_KiCad:CAPRB750W60L1250T500H1650,External,Front,https://www.vishay.com/docs/28535/vy2series.pdf
+C49,1,4.7nF,Vishay,VY2472M49Y5US63V7,C3287114,WX_KiCad:CAPRB750W60L1250T500H1650,JLC,Front,https://www.vishay.com/docs/28535/vy2series.pdf
 D1,1,SMBJ28CA,Littelfuse,SMBJ28CA,C151259,WX:DIOM5436X244N,JLC,Front,${MYPARTS_DATASHEETS}/SMBJ28CA.pdf
 D2,1,Red,Hubei KENTO,KT-0603R,C2286,WX:LEDC1608X70N,JLC,Front,${MYPARTS_DATASHEETS}/KT-0603R.pdf
 D3,1,1N4148W,ST(Semtech),1N4148W,C81598,WX:SOD3716X115N,JLC,Front,${MYPARTS_DATASHEETS}/1N4148W.pdf
@@ -70,7 +70,7 @@ J2,1,X12ADGWA3DY1027,XKB Connection,X12ADGWA3DY1027,C2916453,WX:XKB_X12ADGWA3DY1
 J3,1,"MC 1,5/4-G-3,81",Phoenix Contact,1803293,,"WX:PhoenixContact_MC_1,5_4-G-3.81_1x04_P3.81mm_Horizontal",External,Front,https://www.phoenixcontact.com/en-us/products/1803293
 J4,1,TC2030-CTX-NL,Tag-Connect,TC2030-CTX-NL,,Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical,PCB feature,Front,https://www.tag-connect.com/solutions-target-devices/arm
 J7,1,Header-Male-2.54_1x3,BOOMELE,2.54-1*3PPin,C49257,MyParts:PinHeader_1x03_P2.54mm_Vertical,JLC,Front,${MYPARTS_DATASHEETS}/2.54-1_3PPin.pdf
-JP1,1,OPEN,,Solder bridge,,Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,PCB feature,Front,
+JP1,1,CLOSED,,Copper bridge,,Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm,PCB feature,Front,
 L1,1,33µH,SXN,SMNR6045-330MT,C135306,WX:INDM6060X450N,JLC,Front,${MYPARTS_DATASHEETS}/SMNR6045-330MT.pdf
 L2,1,51µH CMC,TDK,ACT45B-510-2P-TL003,C76584,MyParts:TDK_ACT45B,DNP,Front,https://lcsc.com/product-detail/Filters_TDK_ACT45B-510-2P-TL003_ACT45B-510-2P-TL003_C76584.html
 L3,1,10µH,Bourns,SRN4018-100M,C503307,WX_KiCad:INDM4040X180N,JLC,Front,https://www.lcsc.com/product-detail/C503307.html
@@ -100,7 +100,7 @@ R21,1,47kΩ,UNI-ROYAL,0603WAF4702T5E,C25819,WX:RESC1608X55N,JLC,Front,https://ww
 R22,1,10kΩ,UNI-ROYAL,0402WGF1002TCE,C25744,WX_KiCad:RESC1005X40N,JLC,Front,https://www.lcsc.com/product-detail/C25744.html
 R23,1,10Ω,Vishay,CRCW080510R0FKEAHP,C844598,WX_KiCad:RESC2012X60N,JLC,Front,https://www.lcsc.com/product-detail/C844598.html
 R24,1,10Ω,Vishay,CRCW080510R0FKEAHP,C844598,WX_KiCad:RESC2012X60N,JLC,Front,https://www.lcsc.com/product-detail/C844598.html
-R25,1,120Ω,UNI-ROYAL,1206W4F1200T5E,C17909,WX:RESC3216X70N,DNP,Front,https://www.lcsc.com/product-detail/C17909.html
+R25,1,120Ω,UNI-ROYAL,1206W4F1200T5E,C17909,WX:RESC3216X70N,JLC,Front,https://www.lcsc.com/product-detail/C17909.html
 R26,1,680Ω,UNI-ROYAL,0402WGF6800TCE,C25130,WX_KiCad:RESC1005X40N,JLC,Front,https://www.lcsc.com/product-detail/C25130.html
 R27,1,680Ω,UNI-ROYAL,0402WGF6800TCE,C25130,WX_KiCad:RESC1005X40N,JLC,Front,https://www.lcsc.com/product-detail/C25130.html
 R28,1,680Ω,UNI-ROYAL,0402WGF6800TCE,C25130,WX_KiCad:RESC1005X40N,JLC,Front,https://www.lcsc.com/product-detail/C25130.html
@@ -175,6 +175,8 @@ TP51,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
 TP52,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
 TP53,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
 TP54,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
+TP55,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
+TP56,1,TestPoint_Small,,,,MyParts:TestPoint_Pad_D0.8mm,PCB feature,Front,
 U1,1,TPS26600PWPR,Texas Instruments,TPS26600PWPR,C544399,WX:SOP65P640X120-17N,JLC,Front,${MYPARTS_DATASHEETS}/TPS26600PWPR.pdf
 U2,1,LMR51606XDBVR,Texas Instruments,LMR51606XDBVR,C21260865,MyParts:SOT95P280X145-6N,JLC,Front,${MYPARTS_DATASHEETS}/LMR51606XDBVR.pdf
 U3,1,SN6505BDBVR,Texas Instruments,SN6505BDBVR,C74518,MyParts:SOT95P280X145-6N,JLC,Front,${MYPARTS_DATASHEETS}/SN6505BDBVR.pdf
