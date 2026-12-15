@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "MyParts") (type "KiCad") (uri "${KIPRJMOD}/../../parts/myparts.pretty") (options "") (descr "Dish shared parts"))
 	(lib (name "WX") (type "KiCad") (uri "${KIPRJMOD}/WX.pretty") (options "") (descr "WX-CAN board variants"))
+	(lib (name "WX_KiCad") (type "KiCad") (uri "${KIPRJMOD}/WX_KiCad.pretty") (options "") (descr "WX-CAN KiCad land patterns with IPC names"))
 )

@@ -16,7 +16,7 @@ The goal is a board that works in its intended installation and a review that ca
 
 ## 1. Record the inputs that drive the analysis
 
-Keep a versioned file such as `reviews/tomachie-inputs.md`. Use one row per field and operating condition. Preserve previous decisions and explain changes. The [encoder input log](../reviews/tomachie-inputs.md) illustrates the format. Its numbers belong to that board.
+Keep a versioned file such as `reviews/tomachie-inputs.md`. Use one row per field and operating condition. Preserve previous decisions and explain changes. The [project input log](../reviews/tomachie-inputs.md) illustrates the format. Its numbers belong to that board.
 
 | Connector, pin or net | Field and units | Proposed value | Basis and conditions | Evidence | Status or next action |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@ Keep a versioned file such as `reviews/tomachie-inputs.md`. Use one row per fiel
 ### Symbols, footprints and BOM
 
 - [ ] Give every fitted component a stable reference, electrical value with units, exact manufacturer, orderable manufacturer part number (`MPN`), footprint, package type and datasheet. Keep distributor codes such as `LCSC Part` separate. Preserve suffixes for package, grade, tolerance and pinout.
+- [ ] For resistors, capacitors and inductors, put just the magnitude and unit in KiCad's `Value` field. Tomachie v5.232 could not parse `4.7nF Y2` on WX-CAN. Use `4.7nF` and preserve the safety class, voltage and tolerance in separate fields or the description. Keep critical ratings visible on the sheet and available to purchasing.
 - [ ] Include applicable voltage, power, tolerance, dielectric and temperature ratings. Check the selected part against its ordering table. A matching family name or nominal capacitance is insufficient for a substitution.
 - [ ] Verify every symbol pin and footprint pad against the package drawing. Name pins by function. Check pin 1, orientation, cathodes, exposed pads, shield tabs, duplicate pins, NC pins and pads the manufacturer requires you to omit.
 - [ ] Assign electrical types by function. An `OUT` pin can be a signal or a power output. Investigate library warnings before changing pin types, adding power flags or suppressing ERC.
@@ -76,6 +77,8 @@ For rail metadata, Tomachie v5.232 suggested `VOLTAGE_NOM`, `VOLTAGE_MIN`, `VOLT
 ## 3. Check the electrical design before routing
 
 - [ ] **Power path.** Trace every rail from the input through protection, switches, converters, transformers and rectifiers to its loads. Include quiescent current, efficiency, dropout, cable drop and losses. Estimate converter input current using `Iin ≈ Pout / (Vin × efficiency)` plus losses omitted from that efficiency figure. Check low input voltage and high load together.
+- [ ] **Unregulated rails.** Check the voltage at each downstream IC during cold start, maximum input and minimum load, including when a switched load is disconnected. Compare steady operation and transient peaks with the corresponding datasheet limits.
+- [ ] **Pull-up audit.** Trace the current path before adding a resistor. For a logic output, identify what sets the inactive level in each power state. An LED and its series resistor can already provide the load for a sinking output. A boost converter's `SW` pin can be the internal MOSFET drain connected to the inductor and diode. Check the application circuit before treating it as a logic output.
 - [ ] **Protection.** Compare legitimate load peaks with minimum trip limits and timing. Check worst fault energy against component survival using maximum trip delay. Include faults upstream of the local protector. A slow resettable fuse can protect wiring while an LED in the same path fails first.
 - [ ] **Capacitors and magnetics.** Use effective capacitance at operating bias and temperature. Check regulator stability, ESR, ripple, inductor saturation and transformer winding currents. Record missing data. Evaluation-board output current alone cannot establish winding RMS ratings.
 - [ ] **MCU and interfaces.** Verify exact package, alternate functions, boot straps, reset states, pin limits, aggregate GPIO currents and firmware configuration. Check power sequencing, unpowered peripherals, back-power paths and rail discharge. For I²C, calculate combined pull-ups, low-level voltage and rise time with the intended cable and peripheral.
@@ -90,6 +93,17 @@ For rail metadata, Tomachie v5.232 suggested `VOLTAGE_NOM`, `VOLTAGE_MIN`, `VOLT
 - [ ] Check creepage and clearance across every layer, pad, via, pour, mounting hole and metal enclosure feature. Document shield, drain, signal return and chassis connections separately. Include temporary ground paths through debuggers and test instruments.
 - [ ] Check access to rails, references, reset, programming and diagnostic nodes with the intended probe or fixture. Account for installed connectors and mechanical obstructions. Keep useful debug points even if they add little automated coverage. Avoid test stubs on sensitive signals.
 - [ ] Inspect the assembled orientation, silkscreen, polarity marks, connector mating space and mechanical clearances. Refill copper, save the board and inspect the resulting return paths after every routing change.
+
+### Plan test access before placement
+
+| Circuit | What to check |
+|---|---|
+| Power rails and returns | Map each rail to a probe and a return in the same domain. Include both sides of an isolation barrier. Where voltage drop or startup matters, plan measurements at the source and load. |
+| Controlled indicators | Identify the LED terminal Tomachie evaluates. For an active-high LED fed through a series resistor, reserve access between the resistor and anode. Exercise the driver and observe the pad with a high-impedance probe. Driving the pad directly bypasses the resistor. Verify always-on indicators separately. |
+| Protection and filters | Identify the exact joint a test must detect as open. A pad beyond a ferrite bead can show the expected voltage with a TVS cathode unsoldered. Agree on probe access, inspection or an unpowered test with the assembler and validate detection with a known fault. |
+| Feedback and clocks | Check whether the probe can reach an existing lead. Consider probe capacitance, leakage and stub length before adding a pad. Prefer an output measurement or a functional test when it answers the same question. |
+
+For exposed copper pads, verify mask openings, paste exclusion, probe diameter, pitch and clearance with the board assembled. Export a probe map with reference, net, measurement return, board side, coordinates and origin. Mark the viewing direction.
 
 ## 5. Prepare a consistent review package
 
@@ -118,20 +132,26 @@ Read the reports. A successful command alone does not establish a clean design. 
 
 1. Regenerate the full and assembly BOMs. Expand grouped references and compare each designator, quantity, value, MPN, supplier code, footprint and DNP status against the netlist and PCB. Account explicitly for mechanical items, fiducials and test points.
 2. Inspect the exported PDF at readable scale. Check note placement, label collisions, polarity, legibility and all hierarchical sheets. Compare changed nets pin by pin with the previous revision.
-3. Build a fresh ZIP from one saved revision. For KiCad, include the `.kicad_pro`, root and child `.kicad_sch` files, current `.kicad_pcb` for layout analysis and applicable `.kicad_dru` rules. Preserve relative paths and include the relevant BOMs. If Tomachie cannot retrieve a datasheet, put the exact PDF in the project's `datasheets/` folder when permitted. Exclude backups, alternate projects, stale analyses and confidential material outside the approved scope.
-4. Reopen the staged package and check the contents. Record the revision, variant, tool version and archive checksum. Check [Tomachie's current upload instructions](https://www.tomachie.com/en/index.html) before submitting. Obtain authorization before uploading a design or placing a paid order.
+3. For a single variant, submit **one fitted BOM** covering every installed part, including externally sourced and hand-fitted items. Exclude DNP parts and bare-board features. Keep the full inventory and supplier-specific order lists outside the ZIP. On WX-CAN, comparing those lists separately produced six DNP discrepancies and two apparent omissions.
+4. Build a fresh ZIP from one saved revision. For KiCad, include the `.kicad_pro`, root and child `.kicad_sch` files, current `.kicad_pcb` for layout analysis and applicable `.kicad_dru` rules. Preserve relative paths. If Tomachie cannot retrieve a datasheet, put the exact PDF in the project's `datasheets/` folder when permitted. Exclude backups, alternate projects, stale analyses and confidential material outside the approved scope.
+5. Extract the ZIP into a clean directory. Repeat ERC, DRC and schematic parity checks there. Compare the extracted netlist's reference, pin and net assignments with the approved design. Record the revision, variant, tool version and archive checksum. Check [Tomachie's current upload instructions](https://www.tomachie.com/en/index.html) before submitting. Obtain authorization before uploading a design or placing a paid order.
 
 ## 6. Read the preliminary report before ordering enrichment
 
 - [ ] Reconcile sheet names, device counts, DNP list, connector pinouts, rail sources, isolation boundaries and BOM differences. If counts differ, compare actual pin membership and counting conventions before declaring a wiring fault.
 - [ ] Check which notes Tomachie extracted. Confirm that the right component or net appears in each note. Look for missing datasheets, truncated MPNs, unrecognized packages and skipped checks.
-- [ ] Review the proposed test coverage and any modified files separately. Compare connectivity before accepting generated test points or markup into the design.
+- [ ] Cross-check the power coverage table against the full test-point inventory, KiCad netlist and PCB pads. On WX-CAN, v5.232 flagged two rails whose pads appeared in the inventory. Check how power symbols and global labels on different sheets were grouped. Add a second pad when it serves a measurement need. Document any remaining report discrepancy.
+- [ ] Review generated test points and markup separately. Compare each proposed reference and net with the final routed design before creating a fixture. On WX-CAN, Tomachie proposed `TP53` for `BOOST_FB`. The routed board uses `TP53` for `+5V_ISO`. Regenerate the probe map and retire stale test instructions whenever assignments change.
+- [ ] Check switch contact pairs against the manufacturer's drawing and footprint. Distinguish commons, throws and mechanical tabs. Trace each switch position with the selected DNP options. For grounded configuration inputs, test with the switch open before exercising each pole. Never drive a closed contact high.
+- [ ] Compare the protection table with every external port and service connector. List any omitted paths for manual review. Check which fitted packages the inspection model recognized and whether the assembler can see the joints it credits.
 - [ ] Recheck **every prefilled value** against the input log, including units, peaks, isolation, ambient temperature and derating. Capture the values actually submitted. Record outstanding assumptions and the review sections requested.
 - [ ] Correct material parsing or revision errors before commissioning analysis. Where appropriate, request power, functional, EMC/ESD and PCB analyses. Check that the returned results actually cover the intended rails and interfaces.
 
 ## 7. Evaluate findings and close the loop
 
 Save the report version and date with the reviewed design. Match repeat findings by circuit, device and failure mode because section numbers can change. Include separate layout and power-integrity results. Check modeled loads, missing rails, default values and unsolved cases before relying on a pass.
+
+Keep the preliminary score, solder-joint coverage and estimated defect escapes separate. Record the joint count, assumed defect rates and inspection methods behind each estimate. Check uncovered opens and shorts individually, even at 100/100. Report a locally corrected score item as **rescore pending** until a fresh run confirms it.
 
 For each finding, trace the actual pins and copper, read the exact device datasheet, reproduce the calculation and check the proposed remedy for side effects. For example, ST's [GPIO guidance, page 12](https://www.st.com/resource/en/application_note/an4899-stm32-microcontroller-gpio-hardware-settings-and-lowpower-consumption-stmicroelectronics.pdf#page=12) explains why assuming a diode to VDD on an STM32 FT input can invalidate a clamp-current calculation.
 
